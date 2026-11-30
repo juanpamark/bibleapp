@@ -20,6 +20,7 @@ import { NT_BOOKS, AVAILABLE_BOOKS, getBookMeta } from '@/lib/constants';
 import { NT_BOOK_INTROS } from '@/lib/book-intros';
 import { STUDY_PLANS, BIBLICAL_THEMES } from '@/lib/study-catalog';
 import { getNotes, getAllHighlights, getBookmarkItems, VerseHighlight, BookmarkMetaItem } from '@/lib/storage';
+import { getOfflineChapterFromIdb, searchOfflineVerses } from '@/lib/offline-bible';
 
 type SearchTab = 'todos' | 'biblia' | 'estudio' | 'notas';
 
@@ -173,6 +174,21 @@ export default function GlobalSearchModal({
       setSearchingVerses(true);
       try {
         if (parsedRef) {
+          if (typeof navigator !== 'undefined' && !navigator.onLine) {
+            const offlineCh = await getOfflineChapterFromIdb(
+              parsedRef.book,
+              parsedRef.chapter || 1
+            );
+            if (offlineCh && !cancelled) {
+              setVerseResults(
+                parsedRef.verse
+                  ? offlineCh.filter((v) => v.verse === parsedRef.verse)
+                  : offlineCh.slice(0, 12)
+              );
+              return;
+            }
+          }
+
           let refQuery = supabase
             .from('verses')
             .select('*')
@@ -184,8 +200,24 @@ export default function GlobalSearchModal({
           } else {
             refQuery = refQuery.limit(12);
           }
-          const { data } = await refQuery;
-          if (!cancelled) setVerseResults(data || []);
+          const { data, error } = await refQuery;
+          if (!error && data && data.length > 0) {
+            if (!cancelled) setVerseResults(data);
+          } else {
+            const offlineCh = await getOfflineChapterFromIdb(
+              parsedRef.book,
+              parsedRef.chapter || 1
+            );
+            if (!cancelled) {
+              setVerseResults(
+                offlineCh
+                  ? parsedRef.verse
+                    ? offlineCh.filter((v) => v.verse === parsedRef.verse)
+                    : offlineCh.slice(0, 12)
+                  : []
+              );
+            }
+          }
         } else {
           const safeTerm = trimmed
             .replace(/[^\p{L}\p{N}\s\-']/gu, ' ')
@@ -195,6 +227,12 @@ export default function GlobalSearchModal({
 
           if (safeTerm.length < 2) {
             if (!cancelled) setVerseResults([]);
+            return;
+          }
+
+          if (typeof navigator !== 'undefined' && !navigator.onLine) {
+            const offlineMatches = await searchOfflineVerses(safeTerm, bookFilter, 40);
+            if (!cancelled) setVerseResults(offlineMatches);
             return;
           }
 
@@ -208,11 +246,18 @@ export default function GlobalSearchModal({
             dbQuery = dbQuery.eq('book', bookFilter);
           }
 
-          const { data } = await dbQuery;
-          if (!cancelled) setVerseResults(data || []);
+          const { data, error } = await dbQuery;
+          if (!error && data) {
+            if (!cancelled) setVerseResults(data);
+          } else {
+            const offlineMatches = await searchOfflineVerses(safeTerm, bookFilter, 40);
+            if (!cancelled) setVerseResults(offlineMatches);
+          }
         }
       } catch (err) {
         console.error('Error en búsqueda global:', err);
+        const fallback = await searchOfflineVerses(trimmed, bookFilter, 40).catch(() => []);
+        if (!cancelled) setVerseResults(fallback);
       } finally {
         if (!cancelled) setSearchingVerses(false);
       }

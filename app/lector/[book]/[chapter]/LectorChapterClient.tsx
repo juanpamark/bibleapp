@@ -18,12 +18,15 @@ import {
   Bookmark,
   Eraser,
   Languages,
+  Volume2,
+  CheckCircle2,
 } from 'lucide-react';
 import { VerseRecord, UserNote } from '@/lib/supabase';
 import { fetchChapterWithCache } from '@/lib/chapter-cache';
-import { getBookMeta } from '@/lib/constants';
+import { AVAILABLE_BOOKS, getBookMeta } from '@/lib/constants';
 import { getBookIntro } from '@/lib/book-intros';
 import {
+  getLastRead,
   saveLastRead,
   getFontSize,
   setFontSize as persistFontSize,
@@ -46,11 +49,24 @@ import {
   getHighlightAccent,
   resolveHighlightSpec,
 } from '@/lib/highlights';
+import {
+  formatVerseNumbersCompact,
+  getExpandableRange,
+} from '@/lib/cross-references';
+import {
+  getPlanById,
+  getPlansProgressMap,
+  completePlanDay,
+  getNextPendingDay,
+  buildPlanReadingHref,
+} from '@/lib/reading-plans';
 import ExegesisDrawer from '@/components/ExegesisDrawer';
 import NoteModal from '@/components/NoteModal';
 import TranslationModal from '@/components/TranslationModal';
 import BookChapterSheet from '@/components/BookChapterSheet';
 import GlobalSearchModal from '@/components/GlobalSearchModal';
+import ChapterAudioPlayer from '@/components/ChapterAudioPlayer';
+import VerseShareModal from '@/components/VerseShareModal';
 
 interface LectorPageProps {
   params: {
@@ -77,13 +93,10 @@ function pickChapterGreekGem(verses: VerseRecord[]): VerseRecord | null {
     if (!notes || notes.length < 25) continue;
 
     let score = 0;
-    // Priorizar notas con escritura griega explícita
-    if (/[\u0370-\u03FF\u1F00-\u1FFF]/.test(notes)) score += 60;
-    // Términos propios de matices léxicos del original
-    if (/(griego|original|literalmente|verbo|término|expresión|matiz|raíz)/i.test(notes)) {
+    if (/[\u0370-\u03FF\u1F00-\u1FFF\u0590-\u05FF]/.test(notes)) score += 60;
+    if (/(griego|hebreo|arameo|original|literalmente|verbo|término|expresión|matiz|raíz)/i.test(notes)) {
       score += 25;
     }
-    // Longitud informativa equilibrada (ni demasiado corta ni excesiva)
     if (notes.length >= 70 && notes.length <= 520) score += 20;
     else if (notes.length > 520) score += 10;
 
@@ -112,7 +125,20 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   const [isExegesisOpen, setIsExegesisOpen] = useState(false);
   const [isNoteModalOpen, setIsNoteModalOpen] = useState(false);
   const [isTransModalOpen, setIsTransModalOpen] = useState(false);
+  const [isShareModalOpen, setIsShareModalOpen] = useState(false);
   const [showBookSheet, setShowBookSheet] = useState(false);
+
+  // Audio-Biblia sincronizada
+  const [audioOpen, setAudioOpen] = useState(false);
+  const [audioStartIndex, setAudioStartIndex] = useState(0);
+  const [activeAudioVerse, setActiveAudioVerse] = useState<number | null>(null);
+
+  // Contexto de plan de lectura activo (?plan=ID&day=N)
+  const [planContext, setPlanContext] = useState<{
+    planId: string;
+    day: number;
+    completed: boolean;
+  } | null>(null);
 
   const [fontSize, setFontSizeState] = useState<'sm' | 'md' | 'lg' | 'xl'>('md');
   const [theme, setThemeState] = useState<ReadingTheme>('light');
@@ -128,8 +154,9 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   const [copiedSuccess, setCopiedSuccess] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
   const [chromeVisible, setChromeVisible] = useState(true);
+  const currentVisibleVerseRef = useRef<number>(1);
 
-  // 1:1 Swipe tracking state (capítulos horizontal + dock griego vertical)
+  // 1:1 Swipe tracking state
   const [dragOffsetX, setDragOffsetX] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [dockDragY, setDockDragY] = useState(0);
@@ -156,6 +183,15 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   const bookIntro = getBookIntro(bookCode);
   const canGoPrev = chapterNum > 0;
   const canGoNext = chapterNum < bookMeta.chapters;
+
+  // Siguiente libro disponible para modo de lectura continua al terminar un libro
+  const nextAvailableBook = useMemo(() => {
+    const idx = AVAILABLE_BOOKS.findIndex((b) => b.code === bookCode);
+    if (idx >= 0 && idx + 1 < AVAILABLE_BOOKS.length) {
+      return AVAILABLE_BOOKS[idx + 1];
+    }
+    return null;
+  }, [bookCode]);
 
   // Sincronizar con visibilidad de GlobalNav al scrollear
   useEffect(() => {
@@ -213,14 +249,47 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     }
   };
 
-  // Cargar capítulo o contexto
+  // Cargar capítulo o contexto (preservando versículo guardado si retomamos el mismo capítulo)
   useEffect(() => {
     setSelectedVerseNums([]);
     setShowAppearanceMenu(false);
+    setAudioOpen(false);
+    setActiveAudioVerse(null);
     setChromeVisible(true);
-    if (knownBookMeta?.isAvailable) {
-      saveLastRead(bookCode, chapterNum);
+
+    let initialTargetVerse = 1;
+    if (typeof window !== 'undefined') {
+      const sp = new URLSearchParams(window.location.search);
+      const qVerse = parseInt(sp.get('verse') || '', 10);
+      const hashMatch = window.location.hash.match(/^#verse-(\d+)$/);
+      const hVerse = hashMatch ? parseInt(hashMatch[1], 10) : NaN;
+      const prevLast = getLastRead();
+
+      if (Number.isFinite(qVerse) && qVerse >= 1) {
+        initialTargetVerse = qVerse;
+      } else if (Number.isFinite(hVerse) && hVerse >= 1) {
+        initialTargetVerse = hVerse;
+      } else if (prevLast.book === bookCode && prevLast.chapter === chapterNum && prevLast.verse) {
+        initialTargetVerse = prevLast.verse;
+      }
+
+      // Detectar plan de lectura activo en URL (?plan=ID&day=N)
+      const planIdParam = sp.get('plan');
+      const dayParam = parseInt(sp.get('day') || '', 10);
+      if (planIdParam && Number.isFinite(dayParam) && getPlanById(planIdParam)) {
+        const map = getPlansProgressMap();
+        const isDone = Boolean(map[planIdParam]?.completedDays.includes(dayParam));
+        setPlanContext({ planId: planIdParam, day: dayParam, completed: isDone });
+      } else {
+        setPlanContext(null);
+      }
     }
+
+    currentVisibleVerseRef.current = initialTargetVerse;
+    if (knownBookMeta?.isAvailable) {
+      saveLastRead(bookCode, chapterNum, initialTargetVerse);
+    }
+
     setFontSizeState(getFontSize());
     setThemeState(getReadingTheme());
     setShowNoteIndicators(getShowNoteIndicators());
@@ -235,7 +304,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     }
 
     setHighlights(getHighlights(bookCode, chapterNum));
-    void recordDailyReading(bookCode, chapterNum);
+    void recordDailyReading(bookCode, chapterNum, initialTargetVerse);
 
     async function fetchChapter() {
       setLoading(true);
@@ -255,17 +324,21 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     }
 
     fetchChapter();
-  }, [bookCode, chapterNum]);
+  }, [bookCode, chapterNum, knownBookMeta?.isAvailable]);
 
-  // Deep link (?verse=N&note=1) desde Palabras del Original, Oración o Buscador
+  // Deep link (?verse=N&note=1 o #verse-N) desde Inicio, Perfil, Palabras del Original o Buscador
   useEffect(() => {
     if (loading || verses.length === 0 || typeof window === 'undefined') return;
     const sp = new URLSearchParams(window.location.search);
     const verseParam = sp.get('verse');
     const noteParam = sp.get('note');
-    if (!verseParam) return;
+    const hashMatch = window.location.hash.match(/^#verse-(\d+)$/);
 
-    const targetNum = parseInt(verseParam, 10);
+    const targetNum = verseParam
+      ? parseInt(verseParam, 10)
+      : hashMatch
+      ? parseInt(hashMatch[1], 10)
+      : NaN;
     if (!Number.isFinite(targetNum)) return;
 
     const targetVerse = verses.find((v) => v.verse === targetNum);
@@ -279,12 +352,65 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
       if (noteParam === '1') {
         openExegesis(targetVerse);
       }
-      // Limpiar query params para no reabrir al recargar
-      window.history.replaceState({}, '', window.location.pathname);
+      // Preservar ?plan=...&day=... si existe, limpiando solo ?verse y ?note
+      sp.delete('verse');
+      sp.delete('note');
+      const remaining = sp.toString();
+      window.history.replaceState(
+        {},
+        '',
+        `${window.location.pathname}${remaining ? `?${remaining}` : ''}`
+      );
     });
 
     return () => window.cancelAnimationFrame(raf);
   }, [loading, verses]);
+
+  // Seguimiento automático del versículo visible al hacer scroll para retomar posición exacta
+  useEffect(() => {
+    if (loading || chapterNum < 1 || verses.length === 0 || !knownBookMeta?.isAvailable) return;
+
+    let debounceTimer: ReturnType<typeof setTimeout> | null = null;
+    let rafPending = false;
+
+    const detectVisibleVerse = () => {
+      rafPending = false;
+      if (window.scrollY < 60) {
+        currentVisibleVerseRef.current = 1;
+      } else {
+        const anchorY = 150;
+        let bestVerse = currentVisibleVerseRef.current;
+        for (const v of verses) {
+          const el = document.getElementById(`verse-${v.verse}`);
+          if (!el) continue;
+          const rect = el.getBoundingClientRect();
+          if (rect.bottom >= anchorY) {
+            bestVerse = v.verse;
+            break;
+          }
+        }
+        currentVisibleVerseRef.current = bestVerse;
+      }
+
+      if (debounceTimer) clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => {
+        saveLastRead(bookCode, chapterNum, currentVisibleVerseRef.current);
+      }, 600);
+    };
+
+    const onScroll = () => {
+      if (!rafPending) {
+        rafPending = true;
+        window.requestAnimationFrame(detectVisibleVerse);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (debounceTimer) clearTimeout(debounceTimer);
+    };
+  }, [loading, chapterNum, verses, bookCode, knownBookMeta?.isAvailable]);
 
   // Ocultar GlobalNav mientras hay versículos seleccionados
   useEffect(() => {
@@ -297,7 +423,9 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   // SWIPE FÍSICO 1:1 ENTRE CAPÍTULOS (0 <-> 1 <-> N)
   // ==========================================
   const handleTouchStart = (e: React.TouchEvent) => {
-    if (showBookSheet || isExegesisOpen || isNoteModalOpen || isTransModalOpen) return;
+    if (showBookSheet || isExegesisOpen || isNoteModalOpen || isTransModalOpen || isShareModalOpen) {
+      return;
+    }
     const t = e.touches[0];
     swipeRef.current = {
       startX: t.clientX,
@@ -331,7 +459,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
       const blocked = (goingPrev && !canGoPrev) || (goingNext && !canGoNext);
 
       if (blocked) {
-        // Rubber-band resistance at chapter limits
         setDragOffsetX(dx * 0.22);
       } else {
         setDragOffsetX(Math.max(-140, Math.min(140, dx * 0.65)));
@@ -355,7 +482,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     const t = e.changedTouches[0];
     const dx = t.clientX - state.startX;
     const elapsed = Math.max(16, performance.now() - state.startTime);
-    const velocity = Math.abs(dx) / elapsed; // px/ms
+    const velocity = Math.abs(dx) / elapsed;
 
     const passedThreshold = Math.abs(dx) > 75 || (velocity > 0.45 && Math.abs(dx) > 36);
 
@@ -373,7 +500,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   };
 
   // ==========================================
-  // SELECCIÓN Y ACCIONES DE VERSÍCULOS
+  // SELECCIÓN Y ACCIONES DE VERSÍCULOS (INDIVIDUAL Y EN RANGO)
   // ==========================================
   const selectedVerses = useMemo(() => {
     const sortedNums = [...selectedVerseNums].sort((a, b) => a - b);
@@ -384,19 +511,34 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
 
   const primarySelectedVerse = selectedVerses.length === 1 ? selectedVerses[0] : null;
 
+  const expandableRange = useMemo(
+    () => getExpandableRange(selectedVerseNums),
+    [selectedVerseNums]
+  );
+
   const selectedRefLabel = useMemo(() => {
     if (selectedVerses.length === 0) return '';
-    if (selectedVerses.length === 1) {
-      return `${bookMeta.name} ${chapterNum}:${selectedVerses[0].verse}`;
-    }
-    const nums = selectedVerses.map((v) => v.verse);
-    return `${bookMeta.name} ${chapterNum}:${nums[0]}–${nums[nums.length - 1]} (${nums.length})`;
+    const compact = formatVerseNumbersCompact(selectedVerses.map((v) => v.verse));
+    return `${bookMeta.name} ${chapterNum}:${compact}`;
   }, [selectedVerses, bookMeta.name, chapterNum]);
+
+  const selectedPlainBody = useMemo(() => {
+    if (selectedVerses.length === 0) return '';
+    return selectedVerses
+      .map((v) => (selectedVerses.length > 1 ? `${v.verse} ${v.translation}` : v.translation))
+      .join(' ');
+  }, [selectedVerses]);
 
   const handleVerseClick = (v: VerseRecord) => {
     setSelectedVerseNums((prev) =>
       prev.includes(v.verse) ? prev.filter((n) => n !== v.verse) : [...prev, v.verse]
     );
+  };
+
+  const handleExpandRange = () => {
+    if (!expandableRange) return;
+    const valid = expandableRange.filter((num) => verses.some((v) => v.verse === num));
+    setSelectedVerseNums(valid);
   };
 
   const handleApplyColor = (color: string) => {
@@ -407,7 +549,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     });
     setHighlights(getHighlights(bookCode, chapterNum));
     void recordDailyReading(bookCode, chapterNum);
-    // Auto-cerrar el dock para seguir leyendo sin fricción
     setSelectedVerseNums([]);
     setDockDragY(0);
   };
@@ -430,7 +571,31 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     setBookmarkTick((t) => t + 1);
   };
 
-  // Gesto 1:1 deslizar hacia arriba en el dock para leer el griego y sus notas (solo 1 versículo)
+  const handleStartAudio = () => {
+    if (audioOpen) {
+      setAudioOpen(false);
+      setActiveAudioVerse(null);
+      return;
+    }
+    const targetVerseNum =
+      selectedVerseNums.length > 0
+        ? Math.min(...selectedVerseNums)
+        : currentVisibleVerseRef.current || 1;
+    const idx = Math.max(
+      0,
+      verses.findIndex((v) => v.verse === targetVerseNum)
+    );
+    setAudioStartIndex(idx);
+    setAudioOpen(true);
+  };
+
+  const handleCompletePlanDay = () => {
+    if (!planContext) return;
+    completePlanDay(planContext.planId, planContext.day);
+    setPlanContext({ ...planContext, completed: true });
+  };
+
+  // Gesto 1:1 deslizar hacia arriba en el dock para leer el original y sus notas
   const handleDockTouchStart = (e: React.TouchEvent) => {
     if (!primarySelectedVerse) return;
     e.stopPropagation();
@@ -472,15 +637,8 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
   };
 
   const buildShareText = () => {
-    if (selectedVerses.length === 0) return '';
-    const joined = selectedVerses
-      .map((v) => (selectedVerses.length > 1 ? `${v.verse} ${v.translation}` : v.translation))
-      .join(' ');
-    const ref =
-      selectedVerses.length === 1
-        ? `${bookMeta.name} ${chapterNum}:${selectedVerses[0].verse}`
-        : `${bookMeta.name} ${chapterNum}:${selectedVerses[0].verse}-${selectedVerses[selectedVerses.length - 1].verse}`;
-    return `«${joined}»\n— ${ref} (TDO)`;
+    if (!selectedPlainBody || !selectedRefLabel) return '';
+    return `«${selectedPlainBody}»\n— ${selectedRefLabel} (TDO)`;
   };
 
   const handleCopyVerse = async () => {
@@ -492,22 +650,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
       setTimeout(() => setCopiedSuccess(false), 1800);
     } catch (e) {
       console.error(e);
-    }
-  };
-
-  const handleShareVerse = async () => {
-    const text = buildShareText();
-    if (!text) return;
-    if (navigator.share) {
-      try {
-        await navigator.share({
-          title: selectedRefLabel,
-          text,
-          url: window.location.href,
-        });
-      } catch {}
-    } else {
-      handleCopyVerse();
     }
   };
 
@@ -526,11 +668,20 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
     [primarySelectedVerse]
   );
 
+  const activePlanObj = planContext ? getPlanById(planContext.planId) : undefined;
+  const nextPlanDayAfterComplete = useMemo(() => {
+    if (!activePlanObj || !planContext?.completed) return null;
+    const prog = getPlansProgressMap()[planContext.planId];
+    return getNextPendingDay(activePlanObj, prog);
+  }, [activePlanObj, planContext]);
+
   const anySelectedHasHighlight = selectedVerseNums.some((n) => Boolean(highlights[n]));
   const allSelectedBookmarked =
     selectedVerseNums.length > 0 &&
     bookmarkTick >= 0 &&
     selectedVerseNums.every((n) => isBookmarked(bookCode, chapterNum, n));
+
+  const originalLangWord = bookMeta.testament === 'AT' ? 'hebreo' : 'griego';
 
   return (
     <div
@@ -552,8 +703,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
             chromeVisible ? 'pointer-events-auto' : 'pointer-events-none'
           }`}
         >
-          <div className="liquid-glass rounded-full px-2 py-1.5 flex items-center justify-between gap-1.5 sm:gap-2">
-            {/* Píldoras estilo YouVersion: [ Libro Capítulo ] + [ TDO ] */}
+          <div className="liquid-glass rounded-full px-2 py-1.5 flex items-center justify-between gap-1 sm:gap-2">
             <div className="flex items-center gap-1 min-w-0">
               <button
                 type="button"
@@ -576,27 +726,27 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </button>
             </div>
 
-            {/* Herramientas de lectura: Modo Estudio (interruptor directo), Buscar, Aa */}
-            <div className="flex items-center gap-1 relative flex-shrink-0">
+            {/* Herramientas de lectura: Modo Estudio, Audio-Biblia, Buscar, Aa */}
+            <div className="flex items-center gap-0.5 sm:gap-1 relative flex-shrink-0">
               {chapterNum >= 1 && (
                 <button
                   type="button"
                   role="switch"
                   aria-checked={studyMode}
-                  aria-label="Modo estudio: mostrar puntos de notas del griego"
+                  aria-label="Modo estudio: mostrar puntos de notas del original"
                   title={
                     studyMode
                       ? 'Modo estudio activado (toca el punto dorado en los versículos)'
-                      : 'Activar modo estudio para leer notas del griego en un toque'
+                      : 'Activar modo estudio para leer notas del original en un toque'
                   }
                   onClick={handleToggleStudyMode}
-                  className={`inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1 rounded-full border transition-all active:scale-95 ${
+                  className={`inline-flex items-center gap-1.5 pl-2 sm:pl-2.5 pr-1.5 py-1 rounded-full border transition-all active:scale-95 ${
                     studyMode
                       ? 'bg-primary/10 border-primary/30 text-primary'
                       : 'bg-on-surface/[0.04] border-transparent text-on-surface-variant hover:bg-on-surface/[0.08]'
                   }`}
                 >
-                  <span className="text-[11px] font-semibold tracking-tight hidden min-[400px]:inline">
+                  <span className="text-[11px] font-semibold tracking-tight hidden min-[420px]:inline">
                     Estudio
                   </span>
                   <span
@@ -611,6 +761,22 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                       }`}
                     />
                   </span>
+                </button>
+              )}
+
+              {chapterNum >= 1 && verses.length > 0 && (
+                <button
+                  type="button"
+                  onClick={handleStartAudio}
+                  aria-label={audioOpen ? 'Detener lectura en audio' : 'Escuchar capítulo en audio'}
+                  title={audioOpen ? 'Cerrar audio' : 'Escuchar capítulo'}
+                  className={`w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center transition-all active:scale-95 ${
+                    audioOpen
+                      ? 'bg-primary text-on-primary shadow-xs'
+                      : 'text-on-surface-variant hover:bg-on-surface/[0.07]'
+                  }`}
+                >
+                  <Volume2 className="w-4 h-4" />
                 </button>
               )}
 
@@ -636,7 +802,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                 Aa
               </button>
 
-              {/* Menú Tamaño de letra (Claro/Oscuro ahora vive en Perfil -> Configuración) */}
               {showAppearanceMenu && (
                 <>
                   <div
@@ -747,9 +912,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
           /* CAPÍTULO 0: CONTEXTO DEL LIBRO */
           <article className="space-y-8 animate-fade-in">
             <header className="text-center space-y-2 pb-4 border-b border-outline-variant/30">
-              <span className="text-xs font-semibold uppercase tracking-widest text-primary block">
-                Contexto del libro
-              </span>
               <h1 className="font-serif text-3xl sm:text-4xl font-bold text-on-surface tracking-tight">
                 {bookIntro?.fullTitle || bookMeta.name}
               </h1>
@@ -824,7 +986,11 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </button>
 
               <Link
-                href={`/lector/${bookCode}/1`}
+                href={
+                  planContext
+                    ? `/lector/${bookCode}/1?plan=${encodeURIComponent(planContext.planId)}&day=${planContext.day}`
+                    : `/lector/${bookCode}/1`
+                }
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-primary hover:bg-tertiary text-on-primary text-xs sm:text-sm font-semibold shadow-sm active:scale-95 transition-all"
               >
                 <span>Comenzar capítulo 1</span>
@@ -897,6 +1063,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               <article className={`font-serif ${fontSizes[fontSize]} text-on-surface space-y-3`}>
                 {verses.map((v) => {
                   const isSelected = selectedVerseNums.includes(v.verse);
+                  const isAudioReading = activeAudioVerse === v.verse;
                   const verseHasNote = hasNote(v.verse);
                   const highlightColor = highlights[v.verse];
                   const hlBg = getHighlightBackground(highlightColor, theme);
@@ -908,17 +1075,19 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                       id={`verse-${v.verse}`}
                       onClick={() => handleVerseClick(v)}
                       className={`group relative rounded-xl px-3 py-1.5 -mx-3 transition-colors duration-150 cursor-pointer ${
-                        isSelected
+                        isAudioReading
+                          ? 'bg-primary/[0.11] ring-1 ring-primary/30'
+                          : isSelected
                           ? 'bg-primary/[0.09]'
                           : 'hover:bg-on-surface/[0.03]'
                       }`}
                       style={{
                         backgroundColor: hlBg,
-                        boxShadow: hlAccent ? `inset 3px 0 0 0 ${hlAccent}` : undefined,
+                        boxShadow: hlAccent ? `inset 1px 0 0 0 ${hlAccent}` : undefined,
                       }}
                     >
                       <p>
-                        <sup className="font-sans text-[11px] sm:text-xs text-primary font-bold mr-1.5 select-none inline-flex items-center gap-0.5 align-baseline">
+                        <sup className="font-sans text-[11px] sm:text-xs text-primary font-bold mr-1.5 select-none inline-flex items-center gap-0.5 align-baseline tabular-nums">
                           <span>{v.verse}</span>
                           {verseHasNote && showNoteIndicators && (
                             <Edit3
@@ -948,7 +1117,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                                 openExegesis(v);
                               }}
                               aria-label={`Leer nota del original de ${bookMeta.name} ${chapterNum}:${v.verse}`}
-                              title="Nota del griego original"
+                              title="Nota del idioma original"
                               className="inline-flex items-center justify-center align-middle ml-1 p-2 -m-1.5 rounded-full hover:bg-primary/10 active:scale-90 transition-transform focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                             >
                               <span
@@ -967,10 +1136,65 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </article>
             )}
 
-            {/* Cápsula editorial: Joya del Griego al final del capítulo (Idea 4) */}
+            {/* Tarjeta interactiva de progreso si el usuario abrió el capítulo desde un Plan de Lectura */}
+            {!loading && activePlanObj && planContext && (
+              <section className="mt-8 rounded-3xl bg-surface-container-lowest border border-outline-variant/40 shadow-warm p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="space-y-0.5 min-w-0">
+                  <p className="text-xs sm:text-sm font-bold text-on-surface truncate">
+                    {activePlanObj.title} · Día {planContext.day}
+                  </p>
+                  <p className="text-xs text-on-surface-variant">
+                    {planContext.completed
+                      ? 'Día marcado como completado en tu plan.'
+                      : 'Al terminar la lectura puedes marcar este día como completado.'}
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-2 flex-shrink-0">
+                  {planContext.completed ? (
+                    <>
+                      <span className="inline-flex items-center gap-1 px-3 py-2 rounded-full bg-emerald-500/12 text-emerald-700 dark:text-emerald-400 text-xs font-semibold">
+                        <CheckCircle2 className="w-4 h-4" />
+                        <span>Completado</span>
+                      </span>
+                      {nextPlanDayAfterComplete ? (
+                        <Link
+                          href={buildPlanReadingHref(
+                            activePlanObj.id,
+                            nextPlanDayAfterComplete
+                          )}
+                          className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-primary text-on-primary text-xs font-semibold active:scale-95 transition-all"
+                        >
+                          <span>Día {nextPlanDayAfterComplete.day}</span>
+                          <ChevronRight className="w-3.5 h-3.5" />
+                        </Link>
+                      ) : (
+                        <Link
+                          href="/estudio"
+                          className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-container text-on-surface text-xs font-semibold"
+                        >
+                          <span>Ver plan</span>
+                        </Link>
+                      )}
+                    </>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={handleCompletePlanDay}
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary hover:bg-tertiary text-on-primary text-xs font-semibold shadow-xs active:scale-95 transition-all"
+                    >
+                      <Check className="w-3.5 h-3.5" />
+                      <span>Completar día {planContext.day}</span>
+                    </button>
+                  )}
+                </div>
+              </section>
+            )}
+
+            {/* Cápsula editorial: Joya del Original al final del capítulo */}
             {!loading && chapterGreekGem && (
               <section
-                aria-label="Joya del griego en este capítulo"
+                aria-label={`Joya del ${originalLangWord} en este capítulo`}
                 className="mt-10 rounded-3xl bg-surface-container-low border border-outline-variant/40 p-5 sm:p-6 space-y-3"
               >
                 <div className="flex items-center justify-between gap-2">
@@ -984,16 +1208,19 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                       aria-hidden="true"
                     />
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
-                      Joya del griego en este capítulo
+                      Joya del {originalLangWord} en este capítulo
                     </span>
                   </div>
-                  <span className="text-xs font-semibold text-on-surface-variant">
+                  <span className="text-xs font-semibold text-on-surface-variant tabular-nums">
                     {bookMeta.name} {chapterNum}:{chapterGreekGem.verse}
                   </span>
                 </div>
 
                 {chapterGreekGem.greek_text && (
-                  <p className="font-serif text-sm sm:text-base text-primary/90 leading-relaxed line-clamp-2">
+                  <p
+                    dir={bookMeta.testament === 'AT' ? 'rtl' : 'ltr'}
+                    className="font-serif text-sm sm:text-base text-primary/90 leading-relaxed line-clamp-2"
+                  >
                     {chapterGreekGem.greek_text}
                   </p>
                 )}
@@ -1019,8 +1246,8 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </section>
             )}
 
-            {/* Navegación pie de capítulo */}
-            <div className="mt-12 pt-6 border-t border-outline-variant/30 flex items-center justify-between gap-3">
+            {/* Navegación pie de capítulo + Modo Lectura Continua hacia el siguiente libro */}
+            <div className="mt-12 pt-6 border-t border-outline-variant/30 flex items-center justify-between gap-3 flex-wrap">
               {chapterNum === 1 ? (
                 <Link
                   href={`/lector/${bookCode}/0`}
@@ -1032,7 +1259,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               ) : (
                 <Link
                   href={`/lector/${bookCode}/${chapterNum - 1}`}
-                  className="flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-xs sm:text-sm font-semibold text-on-surface active:scale-95 transition-all"
+                  className="flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-xs sm:text-sm font-semibold text-on-surface active:scale-95 transition-all tabular-nums"
                 >
                   <ChevronLeft className="w-4 h-4" />
                   <span>Capítulo {chapterNum - 1}</span>
@@ -1042,9 +1269,17 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               {chapterNum < bookMeta.chapters ? (
                 <Link
                   href={`/lector/${bookCode}/${chapterNum + 1}`}
-                  className="flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-primary hover:bg-tertiary text-xs sm:text-sm font-semibold text-on-primary active:scale-95 transition-all shadow-sm"
+                  className="flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-primary hover:bg-tertiary text-xs sm:text-sm font-semibold text-on-primary active:scale-95 transition-all shadow-sm tabular-nums"
                 >
                   <span>Capítulo {chapterNum + 1}</span>
+                  <ChevronRight className="w-4 h-4" />
+                </Link>
+              ) : nextAvailableBook ? (
+                <Link
+                  href={`/lector/${nextAvailableBook.code}/1`}
+                  className="flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-primary hover:bg-tertiary text-xs sm:text-sm font-semibold text-on-primary active:scale-95 transition-all shadow-sm"
+                >
+                  <span>Siguiente: {nextAvailableBook.name} 1</span>
                   <ChevronRight className="w-4 h-4" />
                 </Link>
               ) : (
@@ -1062,6 +1297,20 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
         )}
       </main>
 
+      {/* Reproductor flotante de Audio-Biblia sincronizada */}
+      <ChapterAudioPlayer
+        isOpen={audioOpen}
+        onClose={() => {
+          setAudioOpen(false);
+          setActiveAudioVerse(null);
+        }}
+        bookName={bookMeta.name}
+        chapter={chapterNum}
+        verses={verses}
+        initialVerseIndex={audioStartIndex}
+        onActiveVerseChange={setActiveAudioVerse}
+      />
+
       {/* ========================================================
           3. BARRA FLOTANTE CENTRADA DE ACCIONES DEL VERSÍCULO (LIQUID GLASS)
       ======================================================== */}
@@ -1078,7 +1327,6 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
             }}
             className="pointer-events-auto w-full max-w-md liquid-glass-elevated rounded-3xl p-3.5 animate-dock-in space-y-2.5 touch-none"
           >
-            {/* Mango deslizable hacia arriba SOLO cuando hay 1 versículo seleccionado + 1 línea de adelanto real (Idea 1) */}
             {primarySelectedVerse && (
               <button
                 type="button"
@@ -1088,7 +1336,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                 <span className="w-9 h-1 rounded-full bg-on-surface/20 group-hover:bg-primary/50 transition-colors" />
                 <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-primary">
                   <ChevronUp className="w-3.5 h-3.5" />
-                  <span>Desliza o toca para leer el griego y sus notas</span>
+                  <span>Desliza o toca para leer el {originalLangWord} y sus notas</span>
                 </span>
                 {dockNoteTeaser && (
                   <span className="w-full px-2 text-[11px] text-on-surface-variant truncate">
@@ -1098,11 +1346,23 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </button>
             )}
 
-            {/* Referencia seleccionada + Quitar resaltado + Cerrar */}
+            {/* Referencia seleccionada + Completar rango + Quitar resaltado + Cerrar */}
             <div className="flex items-center justify-between gap-2 px-1">
-              <span className="text-xs font-semibold text-on-surface truncate">
-                {selectedRefLabel}
-              </span>
+              <div className="flex items-center gap-1.5 min-w-0">
+                <span className="text-xs font-semibold text-on-surface truncate tabular-nums">
+                  {selectedRefLabel}
+                </span>
+                {expandableRange && (
+                  <button
+                    type="button"
+                    onClick={handleExpandRange}
+                    className="px-2.5 py-0.5 rounded-full bg-primary/12 hover:bg-primary hover:text-on-primary text-primary text-[11px] font-semibold tabular-nums active:scale-95 transition-all flex-shrink-0"
+                  >
+                    Completar {expandableRange[0]}–{expandableRange[expandableRange.length - 1]}
+                  </button>
+                )}
+              </div>
+
               <div className="flex items-center gap-1.5 flex-shrink-0">
                 {anySelectedHasHighlight && (
                   <button
@@ -1126,7 +1386,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
               </div>
             </div>
 
-            {/* Paleta calibrada de 10 colores dual-mode en 1 sola fila (10x1, cierra automáticamente al elegir) */}
+            {/* Paleta calibrada de 10 colores dual-mode en 1 sola fila (10x1) */}
             <div className="grid grid-cols-10 gap-1.5 sm:gap-2 px-0.5 py-0.5 items-center justify-items-center">
               {EDITORIAL_HIGHLIGHTS.map((c) => {
                 const activeSpec =
@@ -1196,11 +1456,11 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
 
               <button
                 type="button"
-                onClick={handleShareVerse}
+                onClick={() => setIsShareModalOpen(true)}
                 className="flex flex-col items-center justify-center py-2 px-1 rounded-2xl text-on-surface hover:bg-on-surface/[0.06] active:scale-95 transition-all min-h-[48px]"
               >
                 <Share2 className="w-4 h-4" />
-                <span className="text-[11px] font-medium mt-1">Enviar</span>
+                <span className="text-[11px] font-medium mt-1">Postal</span>
               </button>
 
               {primarySelectedVerse && (
@@ -1210,7 +1470,9 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
                   className="flex flex-col items-center justify-center py-2 px-1 rounded-2xl transition-all min-h-[48px] text-primary hover:bg-primary/10 active:scale-95 font-semibold"
                 >
                   <BookOpen className="w-4 h-4" />
-                  <span className="text-[11px] font-medium mt-1">Griego</span>
+                  <span className="text-[11px] font-medium mt-1 capitalize">
+                    {originalLangWord}
+                  </span>
                 </button>
               )}
             </div>
@@ -1225,7 +1487,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
         contextBookCode={bookCode}
       />
 
-      {/* Selector Acordeón de Libros y Capítulos estilo YouVersion */}
+      {/* Selector Acordeón de Libros y Capítulos */}
       <BookChapterSheet
         isOpen={showBookSheet}
         onClose={() => setShowBookSheet(false)}
@@ -1233,7 +1495,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
         currentChapter={chapterNum}
       />
 
-      {/* Drawer de Texto Original y Notas */}
+      {/* Drawer de Texto Original, Referencias Cruzadas y Notas */}
       <ExegesisDrawer
         verse={exegesisVerse || primarySelectedVerse}
         isOpen={isExegesisOpen}
@@ -1242,6 +1504,24 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
           setSelectedVerseNums([v.verse]);
           setIsNoteModalOpen(true);
         }}
+      />
+
+      {/* Generador de Postales Visuales (9:16 y 1:1) */}
+      <VerseShareModal
+        isOpen={isShareModalOpen}
+        onClose={() => setIsShareModalOpen(false)}
+        payload={
+          selectedVerses.length > 0
+            ? {
+                reference: selectedRefLabel,
+                text: selectedPlainBody,
+                shareUrl:
+                  typeof window !== 'undefined'
+                    ? `${window.location.origin}/lector/${bookCode}/${chapterNum}?verse=${selectedVerses[0].verse}`
+                    : undefined,
+              }
+            : null
+        }
       />
 
       {/* Modal de Añadir Nota */}
@@ -1260,7 +1540,7 @@ export default function LectorChapterPage({ params }: LectorPageProps) {
             book: selectedVerses[0].book,
             chapter: selectedVerses[0].chapter,
             verse: selectedVerses[0].verse,
-            text: selectedVerses.map((v) => v.translation).join(' '),
+            text: selectedPlainBody,
           }}
         />
       )}

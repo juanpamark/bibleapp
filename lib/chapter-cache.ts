@@ -1,4 +1,5 @@
 import { supabase, VerseRecord } from './supabase';
+import { getOfflineChapterFromIdb, saveOfflineChapterToIdb } from './offline-bible';
 
 const CACHE_VERSION = 'v3';
 const CACHE_PREFIX = `biblia_ch_${CACHE_VERSION}_`;
@@ -54,7 +55,6 @@ export function saveCachedChapter(book: string, chapter: number, verses: VerseRe
     localStorage.setItem(key, JSON.stringify(payload));
     localStorage.setItem(CACHE_INDEX_KEY, JSON.stringify(index));
   } catch {
-    // Si localStorage está lleno, liberar los 5 capítulos más antiguos y reintentar una vez
     try {
       const rawIdx = localStorage.getItem(CACHE_INDEX_KEY);
       const index: string[] = rawIdx ? JSON.parse(rawIdx) : [];
@@ -67,13 +67,16 @@ export function saveCachedChapter(book: string, chapter: number, verses: VerseRe
       localStorage.setItem(CACHE_INDEX_KEY, JSON.stringify(index));
     } catch {}
   }
+
+  void saveOfflineChapterToIdb(book, chapter, verses);
 }
 
 /**
- * Obtiene un capítulo con estrategia de 3 niveles ($0):
- * 1. Caché local LRU en el navegador (0 ms, funciona offline).
- * 2. Endpoint Edge-cacheado en Vercel `/api/chapters/[book]/[chapter]` (s-maxage=24h).
- * 3. Respaldo directo a Supabase si el endpoint fallara.
+ * Obtiene un capítulo con estrategia de 4 niveles ($0):
+ * 1. Caché rápida LRU en memoria/localStorage (0 ms).
+ * 2. Bóveda completa en IndexedDB (~1 ms, soporta los 260 capítulos 100 % offline).
+ * 3. Endpoint Edge-cacheado en Vercel `/api/chapters/[book]/[chapter]` (s-maxage=24h).
+ * 4. Respaldo directo a Supabase si el endpoint fallara.
  */
 export async function fetchChapterWithCache(
   book: string,
@@ -81,13 +84,19 @@ export async function fetchChapterWithCache(
 ): Promise<VerseRecord[]> {
   const normalizedBook = book.toUpperCase();
 
-  // 1. Caché local instantánea
+  // 1. Caché local instantánea (localStorage LRU)
   const cached = getCachedChapter(normalizedBook, chapter);
   if (cached) {
     return cached;
   }
 
-  // 2. API cacheada en el CDN de Vercel
+  // 2. Bóveda offline en IndexedDB (cuando el usuario descargó el NT sin conexión)
+  const idbCached = await getOfflineChapterFromIdb(normalizedBook, chapter);
+  if (idbCached && idbCached.length > 0) {
+    return idbCached;
+  }
+
+  // 3. API cacheada en el CDN de Vercel
   try {
     const res = await fetch(
       `/api/chapters/${encodeURIComponent(normalizedBook)}/${chapter}?v=${CACHE_VERSION}`
@@ -103,7 +112,7 @@ export async function fetchChapterWithCache(
     // Continúa al respaldo directo si estamos offline o si falla el fetch
   }
 
-  // 3. Respaldo directo a Supabase
+  // 4. Respaldo directo a Supabase
   const { data, error } = await supabase
     .from('verses')
     .select('id, book, chapter, verse, greek_text, translation, translation_notes')

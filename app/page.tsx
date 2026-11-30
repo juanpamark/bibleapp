@@ -15,6 +15,7 @@ import {
   Clock,
   Languages,
   CheckCircle2,
+  Compass,
 } from 'lucide-react';
 import { VerseRecord } from '@/lib/supabase';
 import {
@@ -38,6 +39,10 @@ import {
   getPrayerDateStr,
   getTodayPrayerTheme,
 } from '@/lib/prayers';
+import {
+  getActivePlansSummary,
+  buildPlanReadingHref,
+} from '@/lib/reading-plans';
 import TopHeader from '@/components/TopHeader';
 import TranslationModal from '@/components/TranslationModal';
 import NoteModal from '@/components/NoteModal';
@@ -45,6 +50,7 @@ import GlobalSearchModal from '@/components/GlobalSearchModal';
 import PrayerModal from '@/components/PrayerModal';
 import ExegesisDrawer from '@/components/ExegesisDrawer';
 import AppLaunchExperience from '@/components/AppLaunchExperience';
+import VerseShareModal from '@/components/VerseShareModal';
 
 function getGreeting(): string {
   const hour = new Date().getHours();
@@ -69,6 +75,7 @@ export default function InicioPage() {
     verse: 1,
     updatedAt: '',
   });
+  const [activePlans, setActivePlans] = useState<ReturnType<typeof getActivePlansSummary>>([]);
   const [streak, setStreak] = useState(0);
   const [userName, setUserName] = useState('');
   const [greeting, setGreeting] = useState('Bienvenido');
@@ -77,6 +84,7 @@ export default function InicioPage() {
   const [showSearchModal, setShowSearchModal] = useState(false);
   const [showPrayerModal, setShowPrayerModal] = useState(false);
   const [showDailyExegesis, setShowDailyExegesis] = useState(false);
+  const [showShareModal, setShowShareModal] = useState(false);
   const [prayerDateStr, setPrayerDateStr] = useState('');
   const [todayPrayer, setTodayPrayer] = useState<PrayerTheme>(PRAYER_THEMES[0]);
   const [prayerCompleted, setPrayerCompleted] = useState(false);
@@ -91,6 +99,7 @@ export default function InicioPage() {
   useEffect(() => {
     setGreeting(getGreeting());
     setLastRead(getLastRead());
+    setActivePlans(getActivePlansSummary());
     setStreak(getReadingStreak());
     setUserName(getDisplayName());
 
@@ -139,6 +148,7 @@ export default function InicioPage() {
       setStreak(state.currentStreak);
       setUserName(getDisplayName());
       setLastRead(getLastRead());
+      setActivePlans(getActivePlansSummary());
     }
 
     loadDailyVerse();
@@ -148,18 +158,26 @@ export default function InicioPage() {
       setStreak(getReadingStreak());
       setUserName(getDisplayName());
       setLastRead(getLastRead());
+      setActivePlans(getActivePlansSummary());
+    };
+    const handlePlansChange = () => {
+      setActivePlans(getActivePlansSummary());
     };
     const handleVisibilityOrFocus = () => {
       refreshPrayerState();
+      setLastRead(getLastRead());
+      setActivePlans(getActivePlansSummary());
     };
 
     window.addEventListener('biblia-user-data-change', handleUserDataChange);
+    window.addEventListener('biblia-plans-change', handlePlansChange);
     window.addEventListener('biblia-prayer-change', refreshPrayerState);
     window.addEventListener('focus', handleVisibilityOrFocus);
     document.addEventListener('visibilitychange', handleVisibilityOrFocus);
 
     return () => {
       window.removeEventListener('biblia-user-data-change', handleUserDataChange);
+      window.removeEventListener('biblia-plans-change', handlePlansChange);
       window.removeEventListener('biblia-prayer-change', refreshPrayerState);
       window.removeEventListener('focus', handleVisibilityOrFocus);
       document.removeEventListener('visibilitychange', handleVisibilityOrFocus);
@@ -198,22 +216,6 @@ export default function InicioPage() {
     }
   };
 
-  const handleShareDaily = async () => {
-    if (!dailyVerse) return;
-    const bookName = getBookMeta(dailyVerse.book)?.name || dailyVerse.book;
-    const text = `«${dailyVerse.translation}»\n— ${bookName} ${dailyVerse.chapter}:${dailyVerse.verse} (TDO)`;
-    if (navigator.share) {
-      try {
-        await navigator.share({
-          title: `${bookName} ${dailyVerse.chapter}:${dailyVerse.verse}`,
-          text,
-        });
-      } catch {}
-    } else {
-      handleCopyDaily();
-    }
-  };
-
   const handleBookmarkDaily = () => {
     if (!dailyVerse) return;
     const next = toggleBookmark(
@@ -227,12 +229,25 @@ export default function InicioPage() {
 
   const lastReadBookMeta = getBookMeta(lastRead.book);
   const lastReadBookName = lastReadBookMeta ? lastReadBookMeta.name : lastRead.book;
+  const lastReadHref =
+    lastRead.chapter >= 1 && lastRead.verse && lastRead.verse > 1
+      ? `/lector/${lastRead.book}/${lastRead.chapter}?verse=${lastRead.verse}`
+      : `/lector/${lastRead.book}/${lastRead.chapter}`;
+
+  const primaryActivePlan = activePlans.find((p) => p.nextReading !== null) || null;
 
   const formattedDate = new Intl.DateTimeFormat('es-ES', {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
   }).format(new Date());
+
+  const dailyBookLabel = dailyVerse
+    ? `${getBookMeta(dailyVerse.book)?.name || dailyVerse.book} ${dailyVerse.chapter}:${dailyVerse.verse}`
+    : 'Filipenses 4:6';
+  const dailyShareText =
+    dailyVerse?.translation ||
+    'Por nada estén afanosos; más bien, en todo, mediante oración y súplica con acción de gracias, sean dadas a conocer sus peticiones delante de Dios.';
 
   return (
     <div className="min-h-screen">
@@ -262,7 +277,7 @@ export default function InicioPage() {
 
           <Link
             href="/perfil"
-            className="inline-flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container text-on-surface px-3.5 py-2 rounded-full border border-outline-variant/40 active:scale-95 transition-all"
+            className="inline-flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container text-on-surface px-3.5 py-2 rounded-full border border-outline-variant/40 active:scale-95 transition-all tabular-nums"
             title="Racha de lectura diaria"
           >
             <Flame className="w-4 h-4 text-primary" strokeWidth={2.2} />
@@ -282,12 +297,10 @@ export default function InicioPage() {
               playIntro ? 'home-intro-clouds' : 'scale-[1.02]'
             }`}
           />
-          {/* Scrim suavizado para lucir más las nubes manteniendo contraste nítido en Claro y Oscuro */}
           <div
             aria-hidden="true"
             className="absolute inset-0 bg-gradient-to-b from-[#1A130E]/16 via-[#19120D]/32 to-[#120D0A]/64 pointer-events-none"
           />
-          {/* Destello cálido sutil de una sola vez al abrir la app */}
           {playIntro && (
             <div
               aria-hidden="true"
@@ -391,9 +404,9 @@ export default function InicioPage() {
 
                 <button
                   type="button"
-                  onClick={handleShareDaily}
-                  aria-label="Compartir versículo"
-                  title="Compartir"
+                  onClick={() => setShowShareModal(true)}
+                  aria-label="Crear postal o compartir versículo"
+                  title="Crear postal o compartir"
                   className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/22 hover:bg-black/35 backdrop-blur-md border border-white/20 text-[#FAF6F1] active:scale-95 transition-all"
                 >
                   <Share2 className="w-4 h-4" />
@@ -401,7 +414,11 @@ export default function InicioPage() {
               </div>
 
               <Link
-                href={`/lector/${dailyVerse?.book || 'PHP'}/${dailyVerse?.chapter || 4}`}
+                href={
+                  dailyVerse
+                    ? `/lector/${dailyVerse.book}/${dailyVerse.chapter}?verse=${dailyVerse.verse}`
+                    : '/lector/PHP/4?verse=6'
+                }
                 className="inline-flex items-center gap-1 px-4 py-2.5 rounded-full bg-[#FAF6F1] hover:bg-white text-[#231914] text-xs font-semibold shadow-sm active:scale-95 transition-all flex-shrink-0"
               >
                 <span>Leer capítulo</span>
@@ -428,7 +445,7 @@ export default function InicioPage() {
           </button>
         </section>
 
-        {/* 3. Seguir leyendo */}
+        {/* 3. Seguir leyendo (con posición exacta por versículo) + Plan en curso si existe */}
         <section className="home-intro-support space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="font-serif text-lg font-bold text-on-surface">Seguir leyendo</h2>
@@ -442,24 +459,24 @@ export default function InicioPage() {
           </div>
 
           <Link
-            href={`/lector/${lastRead.book}/${lastRead.chapter}`}
+            href={lastReadHref}
             className="bg-surface-container-lowest rounded-3xl p-4 sm:p-5 border border-outline-variant/40 flex items-center justify-between gap-3 shadow-warm hover:border-primary/40 active:scale-[0.99] transition-all"
           >
-            <div className="flex items-center gap-3.5">
-              <div className="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-primary">
+            <div className="flex items-center gap-3.5 min-w-0">
+              <div className="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
                 <BookOpen className="w-5 h-5" />
               </div>
-              <div>
-                <h3 className="font-serif text-base sm:text-lg font-bold text-on-surface">
+              <div className="min-w-0">
+                <h3 className="font-serif text-base sm:text-lg font-bold text-on-surface truncate">
                   {lastReadBookName}{' '}
                   {lastRead.chapter === 0 ? '· Contexto' : `capítulo ${lastRead.chapter}`}
                 </h3>
-                <p className="text-xs text-on-surface-variant">
+                <p className="text-xs text-on-surface-variant tabular-nums">
                   {lastRead.chapter === 0
                     ? 'Introducción y contexto histórico'
-                    : lastRead.verse
-                    ? `Retomar en el versículo ${lastRead.verse}`
-                    : 'Retomar lectura'}
+                    : lastRead.verse && lastRead.verse > 1
+                    ? `Retomar exactamente en el versículo ${lastRead.verse}`
+                    : 'Desde el inicio del capítulo'}
                 </p>
               </div>
             </div>
@@ -469,9 +486,48 @@ export default function InicioPage() {
               <ChevronRight className="w-3.5 h-3.5" />
             </span>
           </Link>
+
+          {primaryActivePlan && primaryActivePlan.nextReading && (
+            <div className="bg-surface-container-lowest rounded-3xl p-4 sm:p-5 border border-outline-variant/40 shadow-warm space-y-3">
+              <div className="flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+                    <Compass className="w-5 h-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <h3 className="font-serif text-sm sm:text-base font-bold text-on-surface truncate">
+                      {primaryActivePlan.plan.title}
+                    </h3>
+                    <p className="text-xs text-on-surface-variant tabular-nums truncate">
+                      Día {primaryActivePlan.nextReading.day} de {primaryActivePlan.plan.days} ·{' '}
+                      {primaryActivePlan.nextReading.title}
+                    </p>
+                  </div>
+                </div>
+
+                <Link
+                  href={buildPlanReadingHref(
+                    primaryActivePlan.plan.id,
+                    primaryActivePlan.nextReading
+                  )}
+                  className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-primary hover:bg-tertiary text-on-primary text-xs font-semibold active:scale-95 transition-all flex-shrink-0"
+                >
+                  <span>Día {primaryActivePlan.nextReading.day}</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+
+              <div className="h-1.5 w-full rounded-full bg-surface-container overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-primary transition-all duration-300"
+                  style={{ width: `${primaryActivePlan.percent}%` }}
+                />
+              </div>
+            </div>
+          )}
         </section>
 
-        {/* 4. Oración diaria guiada (abajo de Seguir leyendo, arriba de Empieza por el contexto) */}
+        {/* 4. Oración diaria guiada */}
         <section className="home-intro-tail space-y-3">
           <div className="flex items-center justify-between gap-2">
             <h2 className="font-serif text-lg font-bold text-on-surface">Oración</h2>
@@ -482,7 +538,7 @@ export default function InicioPage() {
                 <span>Completado</span>
               </span>
             ) : prayerLiveStatus ? (
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary font-mono tabular-nums">
+              <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary tabular-nums">
                 <Clock className="w-3.5 h-3.5" />
                 <span>
                   {prayerLiveStatus.remainingMs === 0
@@ -491,7 +547,7 @@ export default function InicioPage() {
                 </span>
               </span>
             ) : (
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary">
+              <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary tabular-nums">
                 <Clock className="w-3.5 h-3.5" />
                 <span>{todayPrayer.durationMinutes} min · Hoy</span>
               </span>
@@ -500,7 +556,6 @@ export default function InicioPage() {
 
           <div className="rounded-3xl bg-surface-container-lowest p-4 sm:p-5 border border-outline-variant/40 shadow-warm">
             <div className="grid grid-cols-[84px_1fr] gap-x-3.5 gap-y-3 items-center sm:grid-cols-[152px_1fr] sm:gap-x-5 sm:gap-y-2.5 sm:items-start">
-              {/* Imagen 1:1 editorial de oración */}
               <div className="sm:row-span-3 w-[84px] h-[84px] sm:w-[152px] sm:h-[152px] aspect-square rounded-2xl overflow-hidden border border-outline-variant/30 bg-surface-container flex-shrink-0">
                 <img
                   src={HOME_MEDIA.prayerCard}
@@ -510,22 +565,19 @@ export default function InicioPage() {
                 />
               </div>
 
-              {/* Encabezado compacto junto a la imagen en móvil */}
               <div className="space-y-1 min-w-0">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-primary block">
-                  Propósito de hoy · {todayPrayer.shortTitle}
-                </span>
                 <h3 className="font-serif text-base sm:text-lg font-bold text-on-surface leading-snug">
                   {todayPrayer.title}
                 </h3>
+                <p className="text-xs font-medium text-primary">
+                  Propósito de hoy · {todayPrayer.shortTitle}
+                </p>
               </div>
 
-              {/* Invitación a ancho completo en móvil y columna derecha en escritorio */}
               <p className="col-span-2 sm:col-span-1 sm:col-start-2 text-xs sm:text-[13px] text-on-surface-variant leading-relaxed">
                 {todayPrayer.shortIntro}
               </p>
 
-              {/* Frase contemplativa de cierre + Botón Empezar (siempre accesible incluso si completado) */}
               <div className="col-span-2 sm:col-span-1 sm:col-start-2 pt-3 sm:pt-1 border-t border-outline-variant/25 sm:border-t-0 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
                 <p className="font-serif italic text-xs sm:text-[13px] text-on-surface/85 leading-relaxed">
                   {todayPrayer.closingCall}
@@ -543,7 +595,7 @@ export default function InicioPage() {
           </div>
         </section>
 
-        {/* 5. Contexto antes de leer & Acerca de la traducción (imágenes 1:1 solo en vista previa de Inicio) */}
+        {/* 5. Contexto antes de leer & Acerca de la traducción */}
         <section className="home-intro-context space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="font-serif text-lg font-bold text-on-surface">
@@ -569,9 +621,6 @@ export default function InicioPage() {
                   />
                 </div>
                 <div className="space-y-1 min-w-0">
-                  <span className="text-[11px] font-semibold text-primary block">
-                    Contexto · 21 capítulos
-                  </span>
                   <h3 className="font-serif text-base font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
                     Evangelio según Juan
                   </h3>
@@ -581,7 +630,7 @@ export default function InicioPage() {
                 </div>
               </div>
               <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary pt-2 border-t border-outline-variant/20">
-                <span>Leer contexto</span>
+                <span>Leer contexto · 21 capítulos</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </span>
             </Link>
@@ -601,9 +650,6 @@ export default function InicioPage() {
                   />
                 </div>
                 <div className="space-y-1 min-w-0">
-                  <span className="text-[11px] font-semibold text-secondary block">
-                    Traducción Directa (TDO)
-                  </span>
                   <h3 className="font-serif text-base font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
                     Cómo traducimos los textos
                   </h3>
@@ -613,7 +659,7 @@ export default function InicioPage() {
                 </div>
               </div>
               <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary pt-2 border-t border-outline-variant/20">
-                <span>Ver criterios</span>
+                <span>Ver criterios TDO</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </span>
             </button>
@@ -634,6 +680,14 @@ export default function InicioPage() {
         isOpen={showDailyExegesis}
         onClose={() => setShowDailyExegesis(false)}
         onAddNote={() => setShowNoteModal(true)}
+      />
+      <VerseShareModal
+        isOpen={showShareModal}
+        onClose={() => setShowShareModal(false)}
+        payload={{
+          reference: dailyBookLabel,
+          text: dailyShareText,
+        }}
       />
       {dailyVerse && (
         <NoteModal

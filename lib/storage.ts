@@ -196,9 +196,11 @@ export function clearUserSessionLocalData(): void {
     STORAGE_KEYS.HIGHLIGHTS,
     STORAGE_KEYS.BOOKMARKS,
     STORAGE_KEYS.BOOKMARK_META,
+    'biblia_reading_plans_v1',
   ];
   userScopedKeys.forEach((k) => localStorage.removeItem(k));
   window.dispatchEvent(new CustomEvent('biblia-user-data-change'));
+  window.dispatchEvent(new CustomEvent('biblia-plans-change'));
 }
 
 export function ensureUserScope(userId: string | null): boolean {

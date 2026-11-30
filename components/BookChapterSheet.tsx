@@ -2,10 +2,25 @@
 
 import { useState, useEffect, useMemo, useRef } from 'react';
 import { useRouter } from 'next/navigation';
-import { X, Search, ChevronDown, ChevronRight, BookOpen, Clock } from 'lucide-react';
+import {
+  X,
+  Search,
+  ChevronDown,
+  ChevronRight,
+  BookOpen,
+  Clock,
+  Download,
+  CheckCircle2,
+} from 'lucide-react';
 import { NT_BOOKS, OT_BOOKS, BookMeta, getBookMeta } from '@/lib/constants';
 import { getRecentPassages, LastReadPosition } from '@/lib/storage';
 import { useSwipeToClose } from '@/lib/useSwipeToClose';
+import {
+  getOfflineBibleMeta,
+  downloadFullNTOffline,
+  OfflineBibleMeta,
+  OfflineDownloadProgress,
+} from '@/lib/offline-bible';
 
 interface BookChapterSheetProps {
   isOpen: boolean;
@@ -24,15 +39,26 @@ export default function BookChapterSheet({
   const [search, setSearch] = useState('');
   const [expandedBook, setExpandedBook] = useState<string>(currentBookCode);
   const [recents, setRecents] = useState<LastReadPosition[]>([]);
+  const [offlineMeta, setOfflineMeta] = useState<OfflineBibleMeta>({
+    downloadedBooks: [],
+    totalChapters: 0,
+    totalVerses: 0,
+    completedAt: null,
+  });
+  const [downloadingOffline, setDownloadingOffline] = useState(false);
+  const [offlineProgress, setOfflineProgress] = useState<OfflineDownloadProgress | null>(null);
   const activeBookRowRef = useRef<HTMLDivElement | null>(null);
+  const wasOpenRef = useRef(false);
 
   const { scrollContainerRef, headerTouchHandlers, bodyTouchHandlers, sheetStyle } =
     useSwipeToClose({ onClose });
 
   useEffect(() => {
     if (isOpen) {
+      wasOpenRef.current = true;
       setExpandedBook(currentBookCode.toUpperCase());
       setRecents(getRecentPassages());
+      setOfflineMeta(getOfflineBibleMeta());
       setSearch('');
       window.dispatchEvent(new CustomEvent('biblia-toggle-nav', { detail: { visible: false } }));
 
@@ -40,7 +66,8 @@ export default function BookChapterSheet({
         activeBookRowRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' });
       }, 90);
       return () => window.clearTimeout(timer);
-    } else {
+    } else if (wasOpenRef.current) {
+      wasOpenRef.current = false;
       window.dispatchEvent(new CustomEvent('biblia-toggle-nav', { detail: { visible: true } }));
     }
   }, [isOpen, currentBookCode]);
@@ -81,6 +108,20 @@ export default function BookChapterSheet({
 
   const handleToggleBook = (b: BookMeta) => {
     setExpandedBook((prev) => (prev === b.code ? '' : b.code));
+  };
+
+  const handleQuickOfflineDownload = async () => {
+    if (downloadingOffline) return;
+    setDownloadingOffline(true);
+    try {
+      const meta = await downloadFullNTOffline((p) => setOfflineProgress(p));
+      setOfflineMeta(meta);
+    } catch {
+      // Silencioso si falla red; el usuario puede reintentar
+    } finally {
+      setDownloadingOffline(false);
+      setOfflineProgress(null);
+    }
   };
 
   const renderBookRow = (b: BookMeta) => {
@@ -167,7 +208,7 @@ export default function BookChapterSheet({
                         key={c}
                         type="button"
                         onClick={() => navigateTo(b.code, c)}
-                        className={`h-11 rounded-xl flex items-center justify-center text-sm font-semibold transition-all active:scale-95 ${
+                        className={`h-11 rounded-xl flex items-center justify-center text-sm font-semibold tabular-nums transition-all active:scale-95 ${
                           isCurrentChapter
                             ? 'bg-primary text-on-primary shadow-xs font-bold'
                             : b.isAvailable
@@ -193,6 +234,7 @@ export default function BookChapterSheet({
   };
 
   const totalMatches = filteredOT.length + filteredNT.length;
+  const isNtOfflineReady = Boolean(offlineMeta.completedAt && offlineMeta.downloadedBooks.length >= 27);
 
   return (
     <div
@@ -214,18 +256,42 @@ export default function BookChapterSheet({
         <div {...headerTouchHandlers} className="touch-none select-none">
           <div className="w-10 h-1 bg-outline-variant rounded-full mx-auto mt-2.5 sm:hidden" />
 
-          {/* Header limpio sin orden alfabético ni pestañas AT/NT */}
           <div className="px-4 pt-3 pb-3 border-b border-outline-variant/30 space-y-3">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-2">
               <h2 className="font-serif text-lg font-bold text-on-surface">Libros</h2>
-              <button
-                type="button"
-                onClick={onClose}
-                aria-label="Cerrar selector"
-                className="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-colors"
-              >
-                <X className="w-5 h-5" />
-              </button>
+
+              <div className="flex items-center gap-1.5">
+                {isNtOfflineReady ? (
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/12 text-emerald-700 dark:text-emerald-400 text-[11px] font-semibold">
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    <span>Offline listo</span>
+                  </span>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => void handleQuickOfflineDownload()}
+                    disabled={downloadingOffline}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-xs font-semibold text-primary active:scale-95 transition-all tabular-nums"
+                    title="Guardar los 27 libros del Nuevo Testamento para leer sin internet"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>
+                      {downloadingOffline
+                        ? `Descargando ${offlineProgress?.percent || 0}%`
+                        : 'Guardar offline'}
+                    </span>
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  onClick={onClose}
+                  aria-label="Cerrar selector"
+                  className="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:scale-95 transition-colors"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
             </div>
 
             {/* Buscador rápido en todos los libros */}
@@ -252,7 +318,7 @@ export default function BookChapterSheet({
           </div>
         </div>
 
-        {/* Lista unificada en orden bíblico (AT + NT) sin líneas entre libros */}
+        {/* Lista unificada en orden bíblico (AT + NT) */}
         <div
           ref={scrollContainerRef}
           {...bodyTouchHandlers}

@@ -1,6 +1,6 @@
-const DATA_CACHE = 'biblia-data-v5';
-const STATIC_CACHE = 'biblia-static-v5';
-const PAGES_CACHE = 'biblia-pages-v5';
+const DATA_CACHE = 'biblia-data-v6';
+const STATIC_CACHE = 'biblia-static-v6';
+const PAGES_CACHE = 'biblia-pages-v6';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -23,6 +23,26 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = (event.notification.data && event.notification.data.url) || '/';
+
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientList) => {
+      for (const client of clientList) {
+        if ('focus' in client) {
+          client.navigate(targetUrl).catch(() => {});
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) {
+        return self.clients.openWindow(targetUrl);
+      }
+      return undefined;
+    })
+  );
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -41,8 +61,12 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 1. Datos públicos bíblicos (/api/chapters/* y /api/daily-verse): Stale-While-Revalidate
-  if (url.pathname.startsWith('/api/chapters/') || url.pathname.startsWith('/api/daily-verse')) {
+  // 1. Datos públicos bíblicos (/api/chapters/*, /api/offline/* y /api/daily-verse): Stale-While-Revalidate
+  if (
+    url.pathname.startsWith('/api/chapters/') ||
+    url.pathname.startsWith('/api/offline/') ||
+    url.pathname.startsWith('/api/daily-verse')
+  ) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(req);
@@ -55,10 +79,14 @@ self.addEventListener('fetch', (event) => {
           })
           .catch(() => null);
 
-        return cached || (await networkPromise) || new Response('{"verses":[]}', {
-          status: 503,
-          headers: { 'Content-Type': 'application/json' },
-        });
+        return (
+          cached ||
+          (await networkPromise) ||
+          new Response('{"verses":[]}', {
+            status: 503,
+            headers: { 'Content-Type': 'application/json' },
+          })
+        );
       })
     );
     return;
