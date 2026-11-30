@@ -444,6 +444,22 @@ export const NT_BOOK_INTROS: Record<string, BookIntro> = {
 };
 
 export const OT_BOOK_INTROS: Record<string, BookIntro> = {
+  GEN: {
+    book: 'GEN',
+    fullTitle: 'Libro de Génesis',
+    categoryLabel: 'Pentateuco (Torá) · 50 capítulos',
+    authorAndDate:
+      'En hebreo recibe su nombre de su primera palabra, Berēʾšît («En el principio»), mientras que «Génesis» proviene del título griego («origen / generación»). La tradición judía y cristiana lo encabeza dentro de la Torá asociada a Moisés, reuniendo memorias ancestrales de la época patriarcal (II milenio a. C.) articuladas en diez secciones marcadas por la fórmula hebrea ʾēlleh tôledôt («estas son las generaciones / historias de…»).',
+    audienceAndOccasion:
+      'Fue entregado al pueblo de Israel para revelar quién es el Dios que los rescató de la esclavitud, de dónde provienen el universo, la dignidad humana y la fractura moral del mundo, y por qué la familia de Abraham fue llamada como instrumento de bendición en medio de las naciones del Antiguo Oriente Próximo.',
+    centralTheme:
+      'Yahvé, Creador soberano y bueno de los cielos y la tierra, no abandona su creación herida por la rebelión humana, sino que abre un camino de rescate y bendición universal mediante su pacto fiel con Abraham, Isaac, Jacob y sus descendientes.',
+    readingKeys: [
+      'Dos grandes mitades: los capítulos 1–11 abarcan la historia primordial de toda la humanidad (Creación, Caída, Diluvio y Babel); los capítulos 12–50 se concentran en una sola familia portadora de la promesa (Abraham, Isaac, Jacob y José).',
+      'Las diez fórmulas tôledôt («estas son las generaciones de…»): funcionan como la columna vertebral literaria del libro (2:4; 5:1; 6:9; 10:1; 11:10, 27; 25:12, 19; 36:1; 37:2), estrechando progresivamente el foco desde el cosmos hasta la familia que desciende a Egipto.',
+      'Providencia en medio de la fragilidad humana: lejos de idealizar a los patriarcas, Génesis expone con honestidad sus temores, engaños y rivalidades, culminando en la confesión de José (50:20): «Ustedes pensaron hacerme mal, pero Dios lo encaminó para bien».',
+    ],
+  },
   RUT: {
     book: 'RUT',
     fullTitle: 'Libro de Rut',

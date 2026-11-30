@@ -238,6 +238,46 @@ export function tokenizeNoteWithRefs(text: string): NoteToken[] {
 
 // Pasajes paralelos y conexiones temáticas clave del NT (por capítulo o versículo)
 const CURATED_PARALLELS: Record<string, Array<{ book: string; chapter: number; verse: number }>> = {
+  'GEN_1_1': [
+    { book: 'JHN', chapter: 1, verse: 1 },
+    { book: 'COL', chapter: 1, verse: 16 },
+    { book: 'HEB', chapter: 11, verse: 3 },
+  ],
+  'GEN_1_27': [
+    { book: 'MAT', chapter: 19, verse: 4 },
+    { book: 'MRK', chapter: 10, verse: 6 },
+    { book: 'COL', chapter: 3, verse: 10 },
+  ],
+  'GEN_3_15': [
+    { book: 'ROM', chapter: 16, verse: 20 },
+    { book: 'GAL', chapter: 4, verse: 4 },
+    { book: 'REV', chapter: 12, verse: 9 },
+  ],
+  'GEN_12_3': [
+    { book: 'GAL', chapter: 3, verse: 8 },
+    { book: 'ACT', chapter: 3, verse: 25 },
+  ],
+  'GEN_15_6': [
+    { book: 'ROM', chapter: 4, verse: 3 },
+    { book: 'GAL', chapter: 3, verse: 6 },
+    { book: 'JAS', chapter: 2, verse: 23 },
+  ],
+  'GEN_22_2': [
+    { book: 'HEB', chapter: 11, verse: 17 },
+    { book: 'JHN', chapter: 3, verse: 16 },
+    { book: 'ROM', chapter: 8, verse: 32 },
+  ],
+  'GEN_28_12': [
+    { book: 'JHN', chapter: 1, verse: 51 },
+  ],
+  'GEN_49_10': [
+    { book: 'REV', chapter: 5, verse: 5 },
+    { book: 'HEB', chapter: 7, verse: 14 },
+  ],
+  'GEN_50_20': [
+    { book: 'ROM', chapter: 8, verse: 28 },
+    { book: 'GEN', chapter: 45, verse: 5 },
+  ],
   'RUT_1_16': [
     { book: 'MAT', chapter: 1, verse: 5 },
     { book: 'RUT', chapter: 2, verse: 12 },

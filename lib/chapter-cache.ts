@@ -1,7 +1,7 @@
 import { supabase, VerseRecord } from './supabase';
 import { getOfflineChapterFromIdb, saveOfflineChapterToIdb } from './offline-bible';
 
-const CACHE_VERSION = 'v4';
+const CACHE_VERSION = 'v5';
 const CACHE_PREFIX = `biblia_ch_${CACHE_VERSION}_`;
 const CACHE_INDEX_KEY = `biblia_ch_${CACHE_VERSION}_index`;
 const MAX_CACHED_CHAPTERS = 40;

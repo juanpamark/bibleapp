@@ -305,6 +305,62 @@ export const STUDY_PLANS: StudyPlanItem[] = [
     })),
   },
   {
+    id: 'ot-gen-25',
+    title: 'Génesis completo en 25 días',
+    subtitle:
+      'Recorre los 50 capítulos de Génesis (2 capítulos diarios) desde la Creación hasta José en Egipto, traducido directamente del hebreo.',
+    days: 25,
+    route: '/lector/GEN/0',
+    theme: 'FE',
+    readings: Array.from({ length: 25 }, (_, idx) => {
+      const ch1 = idx * 2 + 1;
+      const ch2 = idx * 2 + 2;
+      const focusMap: Record<number, string> = {
+        0: 'Creación del cosmos, el jardín de Edén y el diseño original de la humanidad.',
+        1: 'La caída, la promesa de redención y el inicio de la historia humana.',
+        2: 'Las generaciones desde Adán hasta Noé y el anuncio del diluvio.',
+        3: 'El diluvio, la preservación en el arca y el reinicio sobre la tierra.',
+        4: 'El pacto con Noé y la tabla de las naciones.',
+        5: 'La torre de Babel y el llamado soberano de Abram.',
+        6: 'Fe, generosidad y el encuentro con Melquisedec.',
+        7: 'El pacto de Yahvé con Abram («le fue contado por justicia») y Agar.',
+        8: 'Pacto de la circuncisión, Dios Todopoderoso y la visita en Mamre.',
+        9: 'Sodoma y Gomorra, y la preservación de la promesa.',
+        10: 'Nacimiento de Isaac y la prueba de fe en el monte Moriah.',
+        11: 'La sepultura de Sara y la providencia en el encuentro con Rebeca.',
+        12: 'Nacimiento de Jacob y Esaú, la primogenitura y los pozos de Isaac.',
+        13: 'La bendición disputada y la visión de Jacob en Betel.',
+        14: 'Jacob en Harán y el nacimiento de los hijos de Israel.',
+        15: 'El regreso a Canaán, la lucha en Peniel y el nombre Israel.',
+        16: 'Reconciliación con Esaú y crisis en Siquem.',
+        17: 'Renovación del pacto en Betel y las generaciones de Esaú.',
+        18: 'Los sueños de José, su venta a Egipto y la historia de Judá y Tamar.',
+        19: 'Fidelidad de José en casa de Potifar y en la cárcel.',
+        20: 'Los sueños del faraón, ascenso de José y llegada de sus hermanos.',
+        21: 'Regreso con Benjamín y la súplica sustitutiva de Judá.',
+        22: 'José se da a conocer y Jacob desciende a Egipto.',
+        23: 'Asentamiento en Gosén y la bendición sobre Efraín y Manasés.',
+        24: 'Las bendiciones poéticas sobre las doce tribus y «Dios lo encaminó para bien».',
+      };
+      return {
+        day: idx + 1,
+        title: `Génesis ${ch1}–${ch2}`,
+        passages:
+          idx === 0
+            ? [
+                { book: 'GEN', chapter: 0, label: 'Génesis · Contexto' },
+                { book: 'GEN', chapter: 1, label: 'Génesis 1' },
+                { book: 'GEN', chapter: 2, label: 'Génesis 2' },
+              ]
+            : [
+                { book: 'GEN', chapter: ch1, label: `Génesis ${ch1}` },
+                { book: 'GEN', chapter: ch2, label: `Génesis ${ch2}` },
+              ],
+        focus: focusMap[idx] || `Lectura directa del original de Génesis ${ch1}–${ch2}.`,
+      };
+    }),
+  },
+  {
     id: 'ot-0',
     title: 'Rut y Jonás: Lealtad y misericordia sin fronteras',
     subtitle:
@@ -382,6 +438,12 @@ export const STUDY_PLANS: StudyPlanItem[] = [
 ];
 
 export const BIBLICAL_THEMES: BookStudyHighlight[] = [
+  {
+    name: 'Libro de Génesis (AT)',
+    code: 'GEN',
+    desc: 'Creación, caída, pacto con los patriarcas y providencia en los 50 capítulos originales.',
+    chapter: 0,
+  },
   {
     name: 'Libro de Rut (AT)',
     code: 'RUT',

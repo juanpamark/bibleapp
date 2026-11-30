@@ -276,7 +276,7 @@ export const NT_BOOKS: BookMeta[] = [
 
 export const OT_BOOKS: BookMeta[] = [
   // Pentateuco
-  { code: 'GEN', name: 'Génesis', testament: 'AT', genre: 'Pentateuco', chapters: 50, isAvailable: false, theme: 'Creación y Promesa', description: 'El origen del mundo, la humanidad y el pacto con los patriarcas.' },
+  { code: 'GEN', name: 'Génesis', testament: 'AT', genre: 'Pentateuco', chapters: 50, isAvailable: true, theme: 'Creación y Promesa', description: 'El origen del mundo, la humanidad y el pacto con los patriarcas.' },
   { code: 'EXO', name: 'Éxodo', testament: 'AT', genre: 'Pentateuco', chapters: 40, isAvailable: false, theme: 'Liberación y Pacto', description: 'La salida de Egipto, la Pascua y el pacto en el Sinaí.' },
   { code: 'LEV', name: 'Levítico', testament: 'AT', genre: 'Pentateuco', chapters: 27, isAvailable: false, theme: 'Santidad y Expiación', description: 'El culto, los sacrificios y la vida santa delante de Dios.' },
   { code: 'NUM', name: 'Números', testament: 'AT', genre: 'Pentateuco', chapters: 36, isAvailable: false, theme: 'Travesía por el Desierto', description: 'El peregrinar de Israel desde el Sinaí hasta los llanos de Moab.' },

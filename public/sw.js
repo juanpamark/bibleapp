@@ -1,6 +1,6 @@
-const DATA_CACHE = 'biblia-data-v7';
-const STATIC_CACHE = 'biblia-static-v7';
-const PAGES_CACHE = 'biblia-pages-v7';
+const DATA_CACHE = 'biblia-data-v8';
+const STATIC_CACHE = 'biblia-static-v8';
+const PAGES_CACHE = 'biblia-pages-v8';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
