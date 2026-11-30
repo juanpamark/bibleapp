@@ -48,10 +48,10 @@ export async function GET(
       auth: { persistSession: false, autoRefreshToken: false },
     });
 
-    // Paginar de 1000 en 1000 para superar el límite por defecto de PostgREST en libros largos (Mateo 1071, Lucas 1151, Hechos 1006)
+    // Paginar de 1000 en 1000 para cubrir libros extensos del AT y NT (ej. Salmos 2461, Génesis 1533, Lucas 1151)
     const allVerses: unknown[] = [];
     const PAGE_SIZE = 1000;
-    for (let offset = 0; offset < 3000; offset += PAGE_SIZE) {
+    for (let offset = 0; offset < 4000; offset += PAGE_SIZE) {
       const { data, error } = await serverSupabase
         .from('verses')
         .select('id, book, chapter, verse, greek_text, translation, translation_notes')

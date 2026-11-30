@@ -1,0 +1,386 @@
+[
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 1,
+    "greek_text": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־יוֹנָ֥ה בֶן־אֲמִתַּ֖י לֵאמֹֽר׃",
+    "translation": "Vino la palabra de Yahvé a Jonás, hijo de Amitay, diciendo:",
+    "translation_notes": "Fórmula clásica de investidura profética וַיְהִי דְּבַר־יְהוָה (wayhî dĕbar-Yhwh, Qal wayyiqtol de הָיָה). Entre los Doce Profetas Menores, solo Jonás comienza con una secuencia narrativa en lugar de un encabezamiento nominal, enmarcando el libro como relato profético didáctico (cf. 1 Reyes 17:2, 8). Hay fina ironía en su genealogía: יוֹנָה (Yônâ) significa «paloma» (ave asociada en Os 7:11 con la insensatez huidiza de Efraín), e «hijo de אֲמִתַּי» (ʾĂmittay, de אֱמֶת ʾĕmet, «fidelidad/verdad»). Históricamente, Jonás hijo de Amitay, oriundo de Gat-jéfer en Galilea, profetizó bajo Jeroboam II de Israel (ca. 786–746 a. C.; cf. 2 Reyes 14:25)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 2,
+    "greek_text": "ק֠וּם לֵ֧ךְ אֶל־נִֽינְוֵ֛ה הָעִ֥יר הַגְּדוֹלָ֖ה וּקְרָ֣א עָלֶ֑יהָ כִּֽי־עָלְתָ֥ה רָעָתָ֖ם לְפָנָֽי׃",
+    "translation": "«Levántate, ve a Nínive, la gran ciudad, y proclama contra ella, porque su maldad ha subido hasta mi presencia».",
+    "translation_notes": "La cadena asindética de imperativos Qal קוּם לֵךְ (qûm lēk, «levántate, ve») expresa movilización inmediata. נִינְוֵה (Nînĕwēh, acadio Ninua, junto al río Tigris frente a la actual Mosul) era una metrópoli ancestral de Asiria (Gn 10:11–12) y posterior capital imperial célebre por su crueldad bélica (Nah 3:1). El epíteto הָעִיר הַגְּדוֹלָה (hāʿîr haggĕdôlâ, «la gran ciudad») introduce el adjetivo clave גָּדוֹל (gādôl, «grande»), que aparece catorce veces en la obra. Nótese וּקְרָא עָלֶיהָ (ûqĕrāʾ ʿālêhā, «proclama contra ella», con matiz judicial adversativo frente a אֵלֶיהָ en Jon 3:2) y el verbo עָלְתָה (ʿālĕtâ, Qal perfecto de עָלָה, «ha subido» el clamor de רָעָתָם rāʿātām, «su maldad», cf. Gn 18:20–21), que prepara el contraste espacial con el descenso de Jonás en el v. 3."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 3,
+    "greek_text": "וַיָּ֤קָם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָ֑ה וַיֵּ֨רֶד יָפ֜וֹ וַיִּמְצָ֥א אָנִיָּ֣ה ׀ בָּאָ֣ה תַרְשִׁ֗ישׁ וַיִּתֵּ֨ן שְׂכָרָ֜הּ וַיֵּ֤רֶד בָּהּ֙ לָב֤וֹא עִמָּהֶם֙ תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י יְהוָֽה׃",
+    "translation": "Pero Jonás se levantó para huir hacia Tarsis, lejos de la presencia de Yahvé; bajó a Jope, halló una embarcación que se dirigía a Tarsis, pagó su pasaje y bajó a ella para ir con ellos hacia Tarsis, lejos de la presencia de Yahvé.",
+    "translation_notes": "Ruptura irónica de expectativa: וַיָּקָם יוֹנָה (wayyāqām Yônâ, «se levantó Jonás») parece iniciar la obediencia al mandato קוּם (v. 2), pero gira bruscamente con לִבְרֹחַ תַּרְשִׁישָׁה (librōaḥ Taršîšâ, Qal infinitivo de בָּרַח más ה direccional, «para huir hacia Tarsis»). Mientras Nínive estaba al noreste en Mesopotamia, תַּרְשִׁישׁ (asociada con Tartessos en el suroeste ibérico o el extremo occidental del Mediterráneo, cf. Is 66:19; Sal 139:7–9) representaba el confín opuesto del mundo conocido; יָפוֹ (Yāpô, Jope, actual Jaffa) servía de puerto costero. Aquí se inaugura el leitmotiv descendente del verbo יָרַד (yārad, Qal wayyiqtol וַיֵּרֶד wayyēred): «bajó a Jope» y «bajó a ella» (cf. v. 5; Jon 2:6). La doble cláusula מִלִּפְנֵי יְהוָה (millipnê Yhwh, «lejos de la presencia de Yahvé», modismo de dimisión del servicio profético, cf. 1 Reyes 17:1) forma una inclusio que subraya la futilidad de su huida."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 4,
+    "greek_text": "וַֽיהוָ֗ה הֵטִ֤יל רֽוּחַ־גְּדוֹלָה֙ אֶל־הַיָּ֔ם וַיְהִ֥י סַֽעַר־גָּד֖וֹל בַּיָּ֑ם וְהָ֣אֳנִיָּ֔ה חִשְּׁבָ֖ה לְהִשָּׁבֵֽר׃",
+    "translation": "Pero Yahvé arrojó un gran viento hacia el mar, y hubo una gran tempestad en el mar, de modo que la embarcación estaba a punto de hacerse pedazos.",
+    "translation_notes": "Cláusula disyuntiva con sujeto antepuesto וַיהוָה הֵטִיל (waYhwh hēṭîl) que contrapone la intervención soberana de Dios a la fuga del profeta. El Hiphil perfecto הֵטִיל (de טוֹל ṭûl, «arrojar/lanzar» con violencia balística como una jabalina, cf. 1 Sam 18:11) abre un cuádruple leitmotiv en el capítulo (vv. 4, 5, 12, 15), acompañado de dos usos de גָּדוֹל («gran viento», «gran tempestad»). Destaca la audaz personificación y paronomasia hebrea וְהָאֳנִיָּה חִשְּׁבָה לְהִשָּׁבֵר (wĕhāʾŏniyyâ ḥiššĕbâ lĕhiššābēr): literalmente «la embarcación pensaba quebrarse» (Piel perfecto de חָשַׁב, «pensar/calcular», seguido del infinitivo Niphal de שָׁבַר, «romperse»); hasta el navío de madera acusa el peligro divino al que Jonás permanece ajeno."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 5,
+    "greek_text": "וַיִּֽירְא֣וּ הַמַּלָּחִ֗ים וַֽיִּזְעֲקוּ֮ אִ֣ישׁ אֶל־אֱלֹהָיו֒ וַיָּטִ֨לוּ אֶת־הַכֵּלִ֜ים אֲשֶׁ֤ר בָּֽאֳנִיָּה֙ אֶל־הַיָּ֔ם לְהָקֵ֖ל מֵֽעֲלֵיהֶ֑ם וְיוֹנָ֗ה יָרַד֙ אֶל־יַרְכְּתֵ֣י הַסְּפִינָ֔ה וַיִּשְׁכַּ֖ב וַיֵּרָדַֽם׃",
+    "translation": "Los marineros tuvieron miedo y clamaron cada uno a su dios, y arrojaron al mar los enseres que había en la embarcación para aligerar el peso sobre ellos. Pero Jonás había bajado al fondo de la nave, se había acostado y dormía profundamente.",
+    "translation_notes": "Contraste intencional entre la tripulación pagana (הַמַּלָּחִים hammallāḥîm, préstamo náutico sumerio-acadio malāḥu), que teme, ora y actúa arrojando הַכֵּלִים («los enseres/el cargamento», וַיָּטִלוּ wayyāṭîlû, Hiphil de טוֹל; cf. Hch 27:18–19), y la apatía del profeta. La oración disyuntiva con Qal perfecto וְיוֹנָה יָרַד (wĕYônâ yārad, con valor pluscuamperfecto: «había bajado») marca el tercer descenso de Jonás hacia יַרְכְּתֵי הַסְּפִינָה (yarkĕtê hassĕpînâ, constructo dual «lo más recóndito de la nave techada»; סְפִינָה es hápax legómenon en el AT, de סָפַן, «cubrir con tablas»). Resalta la paronomasia acústica entre יָרַד (yārad, «bajó») y וַיֵּרָדַם (wayyērādam, Niphal de רָדַם, «sumirse en letargo profundo», raíz de תַּרְדֵּמָה; la LXX vierte vívidamente que «roncaba», cf. el contraste cristológico en Mr 4:38)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 6,
+    "greek_text": "וַיִּקְרַ֤ב אֵלָיו֙ רַ֣ב הַחֹבֵ֔ל וַיֹּ֥אמֶר ל֖וֹ מַה־לְּךָ֣ נִרְדָּ֑ם ק֚וּם קְרָ֣א אֶל־אֱלֹהֶ֔יךָ אוּלַ֞י יִתְעַשֵּׁ֧ת הָאֱלֹהִ֛ים לָ֖נוּ וְלֹ֥א נֹאבֵֽד׃",
+    "translation": "Entonces se le acercó el capitán del barco y le dijo: «¿Qué haces tú durmiendo profundamente? ¡Levántate, clama a tu Dios! Quizás Dios piense en nosotros y no perezcamos».",
+    "translation_notes": "El título náutico רַב הַחֹבֵל (rab haḥōbēl, lit. «jefe de los que manejan las cuerdas/aparejos», de חֶבֶל, cf. Ez 27:8, 27–29) designa al capitán. Con punzante ironía dramática, el pagano despierta al profeta —participio Niphal נִרְדָּם (nirdām, «sumido en sopor»)— repitiéndole exactamente los dos imperativos de Yahvé en Jon 1:2: קוּם קְרָא (qûm qĕrāʾ, «¡levántate, clama!»). El verbo יִתְעַשֵּׁת (yitʿaššēt, Hithpael imperfecto de עָשַׁת, hápax legómenon en el hebreo bíblico, afín al arameo imperial de Dn 6:4) significa «pensar con benevolencia en / fijar su atención en nosotros». Su cauteloso אוּלַי («quizás... y no perezcamos») anticipa la confesión del rey de Nínive en Jon 3:9."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 7,
+    "greek_text": "וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־רֵעֵ֗הוּ לְכוּ֙ וְנַפִּ֣ילָה גֽוֹרָל֔וֹת וְנֵ֣דְעָ֔ה בְּשֶׁלְּמִ֛י הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ וַיַּפִּ֨לוּ֙ גּֽוֹרָל֔וֹת וַיִּפֹּ֥ל הַגּוֹרָ֖ל עַל־יוֹנָֽה׃",
+    "translation": "Y se dijeron cada uno a su compañero: «Vengan, echemos suertes para saber por culpa de quién nos ha sobrevenido esta calamidad». Echaron, pues, suertes, y la suerte cayó sobre Jonás.",
+    "translation_notes": "Tras el imperativo exhortativo plural לְכוּ (lĕkû, «vengan»), dos cohortativos de primera persona plural expresan resolución colectiva: וְנַפִּילָה (wĕnappîlâ, Hiphil de נָפַל, lit. «hagamos caer suertes») y וְנֵדְעָה (wĕnēdĕʿâ, Qal de יָדַע, «para saber»). En Israel y el antiguo Cercano Oriente el sorteo (גּוֹרָלוֹת gôrālôt) servía para señalar judicialmente al responsable de una ofensa oculta contra la divinidad (cf. Jos 7:14; 1 Sam 14:41–42; Pr 16:33). El compuesto coloquial בְּשֶׁלְּמִי (bĕšellĕmî: בְּ + relativo שֶׁ־ + לְ + מִי, «por causa de quién») refleja un rasgo dialectal septentrional o fenicio-cananeo propio de marineros mediterráneos (retomado por el norteño Jonás en בְּשֶׁלִּי, v. 12), frente a la sintaxis clásica בַּאֲשֶׁר לְמִי del v. 8."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 8,
+    "greek_text": "וַיֹּאמְר֣וּ אֵלָ֔יו הַגִּידָה־נָּ֣א לָ֔נוּ בַּאֲשֶׁ֛ר לְמִי־הָרָעָ֥ה הַזֹּ֖את לָ֑נוּ מַה־מְּלַאכְתְּךָ֙ וּמֵאַ֣יִן תָּב֔וֹא מָ֣ה אַרְצֶ֔ךָ וְאֵֽי־מִזֶּ֥ה עַ֖ם אָֽתָּה׃",
+    "translation": "Entonces le dijeron: «Decláranos, por favor, por culpa de quién nos ha sobrevenido esta calamidad: ¿cuál es tu oficio y de dónde vienes?, ¿cuál es tu tierra y de qué pueblo eres tú?».",
+    "translation_notes": "Ráfaga apremiante de preguntas encabezada por el imperativo Hiphil con ה paragógica y partícula rogativa הַגִּידָה־נָּא (haggîdâ-nnāʾ, de נָגַד, «declara ahora, por favor»). La cláusula בַּאֲשֶׁר לְמִי (baʾăšer lĕmî, equivalente clásico de בְּשֶׁלְּמִי en el v. 7, conservada en el Códice de Leningrado aunque ausente en algunos manuscritos) insta al culpable señalado por la suerte a confesar de viva voz su falta (cf. Jos 7:19). Destaca la ironía de מַה־מְּלַאכְתְּךָ (mah-mmĕlaʾktĕkā, «¿cuál es tu oficio/misión?»): מְלָאכָה comparte raíz semítica con מַלְאָךְ («mensajero/enviado»), tocando la llaga del encargo profético abandonado que Jonás evita mencionar directamente en el v. 9."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 9,
+    "greek_text": "וַיֹּ֥אמֶר אֲלֵיהֶ֖ם עִבְרִ֣י אָנֹ֑כִי וְאֶת־יְהוָ֞ה אֱלֹהֵ֤י הַשָּׁמַ֨יִם֙ אֲנִ֣י יָרֵ֔א אֲשֶׁר־עָשָׂ֥ה אֶת־הַיָּ֖ם וְאֶת־הַיַּבָּשָֽׁה׃",
+    "translation": "Él les respondió: «Soy hebreo, y temo a Yahvé, el Dios de los cielos, quien hizo el mar y la tierra firme».",
+    "translation_notes": "Jonás contesta primero a la última pregunta anteponiendo el predicado gentilicio עִבְרִי אָנֹכִי (ʿibrî ʾānōkî, «hebreo soy yo», etnónimo habitual de los israelitas ante extranjeros, cf. Gn 40:15; Éx 3:18) y antepone enfáticamente el objeto directo וְאֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם («y a Yahvé, el Dios de los cielos», título solemne frente al politeísmo gentil, cf. Esd 1:2; Neh 1:4). La contradicción entre credo y conducta es devastadora: Jonás afirma «yo temo» (אֲנִי יָרֵא ʾănî yārēʾ) a quien hizo «el mar y la tierra firme» (אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה, ʾet-hayyām wĕʾet-hayyabbāšâ; cf. Sal 95:5; Sal 146:6) en el preciso instante en que intenta escapar por mar del Creador de ambos."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 10,
+    "greek_text": "וַיִּֽירְא֤וּ הָֽאֲנָשִׁים֙ יִרְאָ֣ה גְדוֹלָ֔ה וַיֹּאמְר֥וּ אֵלָ֖יו מַה־זֹּ֣את עָשִׂ֑יתָ כִּֽי־יָדְע֣וּ הָאֲנָשִׁ֗ים כִּֽי־מִלִּפְנֵ֤י יְהוָה֙ ה֣וּא בֹרֵ֔חַ כִּ֥י הִגִּ֖יד לָהֶֽם׃",
+    "translation": "Entonces aquellos hombres sintieron un gran temor y le dijeron: «¿Qué es esto que has hecho?»; pues aquellos hombres sabían que él huía de la presencia de Yahvé, porque él mismo se lo había declarado.",
+    "translation_notes": "Construcción de acusativo interno (cognado) וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה (wayyîrĕʾû hāʾănāšîm yirʾâ gĕdôlâ, lit. «temieron los hombres un gran temor»), eslabón intermedio en la progresión del temor dentro del cap. 1: del miedo instintivo ante la tempestad (v. 5), al pavor ante el Dios creador agraviado (v. 10), hasta la adoración reverente a Yahvé (v. 16). El grito retórico מַה־זֹּאת עָשִׂיתָ (mah-zzōʾt ʿāśîtā, «¿qué es esto que has hecho?», cf. Gn 3:13; Gn 12:18) expresa horror moral, seguido de una triple cadena con כִּי (kî): causal explicativa (כִּי־יָדְעוּ), completiva con participio durativo (הוּא בֹרֵחַ, «estaba huyendo») y causal retrospectiva con Hiphil perfecto de valor pluscuamperfecto (כִּי הִגִּיד, «porque se lo había declarado»)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 11,
+    "greek_text": "וַיֹּאמְר֤וּ אֵלָיו֙ מַה־נַּ֣עֲשֶׂה לָּ֔ךְ וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעָלֵ֑ינוּ כִּ֥י הַיָּ֖ם הוֹלֵ֥ךְ וְסֹעֵֽר׃",
+    "translation": "Le dijeron entonces: «¿Qué haremos contigo para que el mar se aquiete y se aparte de nosotros?». Porque el mar iba embraveciéndose cada vez más.",
+    "translation_notes": "Expresión pregnante וְיִשְׁתֹּק הַיָּם מֵעָלֵינוּ (wĕyištōq hayyām mēʿālênû): el imperfecto Qal con waw final וְיִשְׁתֹּק (de שָׁתַק, «aquietarse/calmarse», cf. Sal 107:30) se construye con la preposición compuesta מֵעַל («de sobre»), pintando las masas de agua que se ciernen amenazantes encima de los navegantes (nótese la vocalización pausal clásica לָּךְ lāk con qāmeṣ para el sufijo masculino singular tras zāqēp qāṭōn, GKC §103g). El giro participial הוֹלֵךְ וְסֹעֵר (hôlēk wĕsōʿēr, participio de הָלַךְ coordinado con סָעַר, «agitarse tempestuosamente», cf. Gn 8:3; Éx 19:19) denota progresión incesante y creciente."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 12,
+    "greek_text": "וַיֹּ֣אמֶר אֲלֵיהֶ֗ם שָׂא֨וּנִי֙ וַהֲטִילֻ֣נִי אֶל־הַיָּ֔ם וְיִשְׁתֹּ֥ק הַיָּ֖ם מֵֽעֲלֵיכֶ֑ם כִּ֚י יוֹדֵ֣עַ אָ֔נִי כִּ֣י בְשֶׁלִּ֔י הַסַּ֧עַר הַגָּד֛וֹל הַזֶּ֖ה עֲלֵיכֶֽם׃",
+    "translation": "Él les dijo: «Levántenme y arrójenme al mar, y el mar se aquietará y se apartará de ustedes; porque yo sé que por mi culpa ha venido sobre ustedes esta gran tempestad».",
+    "translation_notes": "Jonás responde con dos imperativos de segunda persona masculino plural más sufijo de primera persona: שָׂאוּנִי (śāʾûnî, Qal de נָשָׂא, «levántenme») y וַהֲטִילֻנִי (wahăṭîlunî, Hiphil de טוֹל, «arrójenme», tercera ocurrencia del leitmotiv en el capítulo). Con יוֹדֵעַ אָנִי כִּי בְשֶׁלִּי (yôdēaʿ ʾānî kî bĕšellî, retomando el coloquialismo norteño בְּשֶׁלִּי en eco directo del v. 7) admite sin rodeos su culpa por הַסַּעַר הַגָּדוֹל הַזֶּה («esta gran tempestad»); sin embargo, en su obstinación prefiere morir tragado por el mar antes que clamar a Yahvé o encaminarse a Nínive (cf. Jon 4:3, 8)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 13,
+    "greek_text": "וַיַּחְתְּר֣וּ הָאֲנָשִׁ֗ים לְהָשִׁ֛יב אֶל־הַיַּבָּשָׁ֖ה וְלֹ֣א יָכֹ֑לוּ כִּ֣י הַיָּ֔ם הוֹלֵ֥ךְ וְסֹעֵ֖ר עֲלֵיהֶֽם׃",
+    "translation": "Con todo, aquellos hombres remaron con todas sus fuerzas para hacer volver la nave a tierra firme, pero no pudieron, porque el mar iba embraveciéndose cada vez más contra ellos.",
+    "translation_notes": "Vigorosa metáfora náutica en וַיַּחְתְּרוּ (wayyaḥtĕrû, Qal wayyiqtol de חָתַר ḥātar): fuera de este pasaje, el verbo significa «cavar/horadar un muro» (cf. Ez 8:8; Ez 12:5; Am 9:2), de modo que aquí describe plásticamente a los marineros «cavando» las paredes de agua con los remos. El infinitivo Hiphil elíptico לְהָשִׁיב (lĕhāšîb, de שׁוּב, «hacer volver [la embarcación]» hacia הַיַּבָּשָׁה, «la tierra firme») realza la admirable humanidad de estos gentiles, que luchan hasta el agotamiento por salvar la vida de un profeta culpable, anticipando por contraste la falta de misericordia de Jonás hacia Nínive en el cap. 4."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 14,
+    "greek_text": "וַיִּקְרְא֨וּ אֶל־יְהוָ֜ה וַיֹּאמְר֗וּ אָנָּ֤ה יְהוָה֙ אַל־נָ֣א נֹאבְדָ֗ה בְּנֶ֨פֶשׁ֙ הָאִ֣ישׁ הַזֶּ֔ה וְאַל־תִּתֵּ֥ן עָלֵ֖ינוּ דָּ֣ם נָקִ֑יא כִּֽי־אַתָּ֣ה יְהוָ֔ה כַּאֲשֶׁ֥ר חָפַ֖צְתָּ עָשִֽׂיתָ׃",
+    "translation": "Entonces clamaron a Yahvé y dijeron: «¡Te rogamos, oh Yahvé, que no perezcamos por la vida de este hombre, ni pongas sobre nosotros sangre inocente; porque tú, Yahvé, has hecho como has querido!».",
+    "translation_notes": "Transformación espiritual notable: los marineros que en el v. 5 invocaban cada cual a su dios claman ahora tres veces directamente a יְהוָה («Yahvé»), abriendo su oración con la intensa partícula litúrgica de ruego אָנָּה (ʾānnâ, cf. Sal 116:4; Sal 118:25; empleada luego por Jonás en sentido opuesto en Jon 4:2). Con el cohortativo negado אַל־נָא נֹאבְדָה בְּנֶפֶשׁ («no perezcamos, por favor, por la vida de...», beth de precio o causa, cf. 2 Sam 14:7) y la fórmula legal deuteronómica אַל־תִּתֵּן עָלֵינוּ דָּם נָקִיא («no pongas/imputes sobre nosotros sangre inocente», cf. Dt 21:8; Jer 26:15; con la rara grafía plena נָקִיא nāqîʾ con א final quiescente, única junto con Jl 3:19 [TM 4:19]), reconocen humildemente el designio soberano de Dios (כַּאֲשֶׁר חָפַצְתָּ עָשִׂיתָ, cf. Sal 115:3; Sal 135:6)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 15,
+    "greek_text": "וַיִּשְׂאוּ֙ אֶת־יוֹנָ֔ה וַיְטִלֻ֖הוּ אֶל־הַיָּ֑ם וַיַּעֲמֹ֥ד הַיָּ֖ם מִזַּעְפּֽוֹ׃",
+    "translation": "Levantaron, pues, a Jonás y lo arrojaron al mar; y el mar se detuvo de su furia.",
+    "translation_notes": "Ejecución literal de la instrucción del v. 12 mediante וַיִּשְׂאוּ ... וַיְטִלֻהוּ (wayyiśʾû ... wayṭiluhû, grafía defectiva del Hiphil de טוֹל), cuarta y última aparición de «arrojar» en el cap. 1. La cláusula וַיַּעֲמֹד הַיָּם מִזַּעְפּוֹ (wayyaʿămōd hayyām mizzaʿpô, Qal wayyiqtol de עָמַד, «detenerse en seco») personifica nuevamente al océano mediante זַעַף (zaʿap, infinitivo o sustantivo que denota «furor/rabia ardiente», dicho de la cólera regia o divina en Pr 19:12 y Mi 7:9): apenas ejecutada la sentencia soberana, la furia marina cesa al instante (cf. Mr 4:39)."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 16,
+    "greek_text": "וַיִּֽירְא֧וּ הָאֲנָשִׁ֛ים יִרְאָ֥ה גְדוֹלָ֖ה אֶת־יְהוָ֑ה וַיִּֽזְבְּחוּ־זֶ֨בַח֙ לַֽיהוָ֔ה וַֽיִּדְּר֖וּ נְדָרִֽים׃",
+    "translation": "Entonces aquellos hombres temieron a Yahvé con gran temor, ofrecieron un sacrificio a Yahvé e hicieron votos.",
+    "translation_notes": "Desenlace cultual del cap. 1 articulado con una solemne tríada de acusativos internos (cognados): (1) וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה («temieron los hombres un gran temor a Yahvé»), donde el objeto explícito אֶת־יְהוָה corona el tránsito del miedo natural (v. 5) y el espanto (v. 10) a la adoración reverente (eco verbal directo en Mr 4:41); (2) וַיִּזְבְּחוּ־זֶבַח לַיהוָה (wayyizbĕḥû-zebaḥ laYhwh, «sacrificaron sacrificio a Yahvé»); y (3) וַיִּדְּרוּ נְדָרִים (wayyiddĕrû nĕdārîm, «votaron votos», cf. Sal 107:22, 29–31; Jon 2:9). Los marineros paganos rinden a Yahvé la devoción obediente que el profeta israelita le había negado."
+  },
+  {
+    "book": "JON",
+    "chapter": 1,
+    "verse": 17,
+    "greek_text": "וַיְמַ֤ן יְהוָה֙ דָּ֣ג גָּד֔וֹל לִבְלֹ֖עַ אֶת־יוֹנָ֑ה וַיְהִ֤י יוֹנָה֙ בִּמְעֵ֣י הַדָּ֔ג שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת׃",
+    "translation": "Entonces Yahvé dispuso un gran pez para que se tragara a Jonás; y estuvo Jonás en las entrañas del pez tres días y tres noches.",
+    "translation_notes": "Divergencia de versificación: en el Texto Masorético (WLC 2:1; BHS), este versículo abre el capítulo 2, mientras que la Septuaginta, la Vulgata y las biblias modernas lo sitúan como cierre del capítulo 1 (1:17). El verbo וַיְמַן (wayman, Piel wayyiqtol apocopado de מָנָה mānâ, «asignar/disponer soberanamente») inaugura una serie cuádruple de designios providenciales de Dios sobre la naturaleza (cf. Jon 4:6, 7, 8): el animal marino no es un monstruo autónomo del caos, sino siervo de Yahvé para preservar con vida al profeta. El hebreo usa aquí el masculino genérico דָּג גָּדוֹל (dāg gādôl, «un gran pez», vertido en la LXX como κῆτος μέγα, «gran cetáceo/monstruo marino», sin precisar especie; véase el cambio al femenino דָּגָה en Jon 2:1). El lapso שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת («tres días y tres noches») es citado por Jesús en Mt 12:39–40 (cf. Lc 11:29–30) como «la señal del profeta Jonás», tipo profético de su sepultura y resurrección."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 1,
+    "greek_text": "וַיִּתְפַּלֵּ֣ל יוֹנָ֔ה אֶל־יְהוָ֖ה אֱלֹהָ֑יו מִמְּעֵ֖י הַדָּגָֽה׃",
+    "translation": "Entonces oró Jonás a Yahvé su Dios desde las entrañas del pez,",
+    "translation_notes": "Divergencia de versificación: este versículo corresponde a WLC 2:2 en el Texto Masorético (de modo que los vv. 1–10 equivalen a WLC 2:2–11 en BHS). El verbo וַיִּתְפַּלֵּל (wayyitpallēl, Hithpael wayyiqtol de פָּלַל, «orar/interceder») aparece en Jonás únicamente aquí y en su airada queja de Jon 4:2; recién desde el abismo atiende Jonás la exhortación del capitán pagano de invocar a «su Dios» (אֶל־יְהוָה אֱלֹהָיו, cf. Jon 1:6). Llama la atención el cambio gramatical del masculino דָּג (Jon 1:17; Jon 2:10) al femenino con artículo anafórico הַדָּגָה (haddāgâ): lejos de suponer dos peces distintos, alterna dobletes nominales hebreos (cf. Dt 4:18) y aporta una sugerente resonancia materna o uterina a מִמְּעֵי הַדָּגָה («desde las entrañas del pez»), preparando el paralelo con «el vientre del Seol» en el v. 2."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 2,
+    "greek_text": "וַיֹּ֗אמֶר קָ֠רָאתִי מִצָּ֥רָה לִ֛י אֶל־יְהוָ֖ה וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן שְׁא֛וֹל שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ קוֹלִֽי׃",
+    "translation": "y dijo: «Desde mi angustia clamé a Yahvé, y él me respondió; desde el vientre del Seol pedí auxilio, y tú escuchaste mi voz.",
+    "translation_notes": "Comienzo del salmo individual de acción de gracias (תּוֹדָה tôdâ, vv. 2–9 [WLC 2:3–10]), compuesto en paralelismo poético clásico con frecuente metro qînâ (3+2 acentos) y rico fraseo del Salterio: Jonás celebra que ser tragado por el pez ya fue la respuesta salvadora que lo libró de perecer ahogado. El primer dístico (קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי, cf. Sal 18:6; Sal 120:1) pasa en el segundo de la tercera persona a la apóstrofe directa en segunda persona (שָׁמַעְתָּ קוֹלִי, šāmaʿtā qôlî, «tú escuchaste mi voz»). La metáfora única מִבֶּטֶן שְׁאוֹל (mibbeṭen šĕʾôl, «desde el vientre del Seol», con Piel שִׁוַּעְתִּי šîwwaʿtî, «grité pidiendo socorro») personifica el reino de los muertos como fauces voraces (cf. Is 5:14; Hab 2:5), fundiendo el abismo marino con la cavidad del pez."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 3,
+    "greek_text": "וַתַּשְׁלִיכֵ֤נִי מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים וְנָהָ֖ר יְסֹבְבֵ֑נִי כָּל־מִשְׁבָּרֶ֥יךָ וְגַלֶּ֖יךָ עָלַ֥י עָבָֽרוּ׃",
+    "translation": "Tú me lanzaste a la profundidad, en el corazón de los mares, y la corriente me rodeaba; todas tus rompientes y tus olas pasaron sobre mí.",
+    "translation_notes": "En WLC 2:4, Jonás mira más allá del acto instrumental de los marineros (Jon 1:15) y confiesa directamente ante Dios וַתַּשְׁלִיכֵנִי (wattašlîkēnî, Hiphil wayyiqtol 2ms de שָׁלַךְ, «tú me lanzaste») hacia מְצוּלָה בִּלְבַב יַמִּים (mĕṣûlâ bilbab yammîm, acusativo adverbial de dirección «a la profundidad, en el corazón de los mares», cf. Éx 15:8; Ez 27:4; Mi 7:19). El sustantivo נָהָר (nāhār) designa aquí la gran corriente cósmica submarina —par poético cananeo-ugarítico de יָם («mar»), cf. Sal 24:2— acompañada del imperfecto Polel descriptivo יְסֹבְבֵנִי (yĕsōbĕbēnî, «me rodeaba/envolvía»). El segundo hemistiquio כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ («todas tus rompientes y tus olas pasaron sobre mí») reproduce literalmente Sal 42:7 (TM 42:8), evocando en מִשְׁבָּרֶיךָ (de שָׁבַר, «quebrar») la fractura inminente del barco en Jon 1:4."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 4,
+    "greek_text": "וַאֲנִ֣י אָמַ֔רְתִּי נִגְרַ֖שְׁתִּי מִנֶּ֣גֶד עֵינֶ֑יךָ אַ֚ךְ אוֹסִ֣יף לְהַבִּ֔יט אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃",
+    "translation": "Yo dije entonces: “¡He sido expulsado de delante de tus ojos! Con todo, volveré a contemplar tu santo templo”.",
+    "translation_notes": "En WLC 2:5, la fórmula típica de lamento וַאֲנִי אָמַרְתִּי (waʾănî ʾāmartî, «y yo dije [en mi desamparo]», paralelo directo de Sal 31:22 [TM 31:23]) introduce el Niphal perfecto נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ (nigraštî minneged ʿênêkā, de גָּרַשׁ, «ser expulsado/desterrado», cf. Gn 4:14): honda ironía para quien había pretendido huir «de la presencia de Yahvé» (Jon 1:3) y ahora siente el terror de verse excluido de su vista. La partícula adversativa-asertiva אַךְ (ʾak, «con todo / no obstante»; la LXX leyó interrogativamente אֵיךְ ʾêk, «¿cómo...?», pero el TM expresa confianza suplicante) encabeza la perífrasis verbal Hiphil אוֹסִיף לְהַבִּיט (ʾôsîp lĕhabbîṭ, «volveré a mirar») hacia הֵיכַל קָדְשֶׁךָ («tu santo templo», morada de la presencia divina en Jerusalén y en los cielos, cf. 1 Reyes 8:38; Sal 5:7)."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 5,
+    "greek_text": "אֲפָפ֤וּנִי מַ֨יִם֙ עַד־נֶ֔פֶשׁ תְּה֖וֹם יְסֹבְבֵ֑נִי ס֖וּף חָב֥וּשׁ לְרֹאשִֽׁי׃",
+    "translation": "Las aguas me cercaron hasta la garganta, el abismo me rodeaba, las algas se enredaron en mi cabeza.",
+    "translation_notes": "En WLC 2:6, el poeta describe con vívido realismo físico la asfixia submarina: אֲפָפוּנִי מַיִם עַד־נֶפֶשׁ (ʾăpāpûnî mayim ʿad-nepeš, Qal perfecto del verbo poético אָפַף, «cercar/estrechar», cf. Sal 18:4; 2 Sam 22:5). Aquí נֶפֶשׁ conserva su acepción anatómica semítica primaria (ugarítico npš, acadio napištu: «garganta/cuello/aliento vital», cf. Sal 69:1): el agua llega hasta la boca y corta el resuello. תְּהוֹם (tĕhôm, sin artículo definido, el abismo oceánico primordial de Gn 1:2) lo envuelve, mientras סוּף חָבוּשׁ לְרֹאשִׁי (sûp ḥābûš lĕrōʾšî, participio pasivo Qal de חָבַשׁ, «ceñir como turbante o venda», cf. Éx 29:9; Ez 24:17) retrata los juncos o algas marinas (סוּף, eco léxico del יַם־סוּף o Mar de los Juncos en Éx 15:4) atados como mortaja alrededor de su cabeza."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 6,
+    "greek_text": "לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי׃",
+    "translation": "Hasta los cimientos de las montañas bajé; la tierra cerró sus cerrojos tras de mí para siempre; pero tú hiciste subir mi vida de la fosa, oh Yahvé, Dios mío.",
+    "translation_notes": "En WLC 2:7 se alcanza el nadir espacial y el punto de inflexión teológico de todo el libro. לְקִצְבֵי הָרִים יָרַדְתִּי (lĕqiṣbê hārîm yāradtî, «hasta los cimientos/extremos inferiores de las montañas bajé») culmina la cuádruple trayectoria descendente del verbo יָרַד (Jon 1:3a, 3b, 5; 2:6), situando a Jonás en las raíces abisales donde la cosmología del antiguo Cercano Oriente ubicaba la entrada al inframundo. En la cláusula nominal הָאָרֶץ בְּרִחֶיהָ בַעֲדִי לְעוֹלָם, הָאָרֶץ (hāʾāreṣ, paralelo al acadio erṣetu, «la tierra del no retorno») designa el reino de los muertos como ciudadela cuyos cerrojos (בְּרִיחִים bĕrîḥîm, cf. Job 38:10) se corrían tras él «para siempre». De súbito, el descenso es revertido por el Hiphil וַתַּעַל (wattaʿal, de עָלָה, «hiciste subir»): Yahvé rescata su vida de שַׁחַת (šaḥat, «la fosa/sepulcro», cf. Sal 16:10; Sal 30:3; Sal 103:4)."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 7,
+    "greek_text": "בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֨יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃",
+    "translation": "Cuando mi alma desfallecía dentro de mí, me acordé de Yahvé, y mi oración llegó hasta ti, hasta tu santo templo.",
+    "translation_notes": "En WLC 2:8, la cláusula temporal con infinitivo constructo Hithpael בְּהִתְעַטֵּף עָלַי נַפְשִׁי (bĕhitʿaṭṭēp ʿālay napšî, de עָטַף, «desfallecer/apagarse de extenuación», con עָלַי de interioridad afectiva, cf. Sal 142:3; Sal 143:4; Lm 2:12) retrata el último aliento de conciencia antes de perecer. El objeto directo antepuesto אֶת־יְהוָה זָכָרְתִּי (ʾet-Yhwh zākārtî, Qal perfecto pausal, «a Yahvé recordé») señala el retorno espiritual del fugitivo, cuya oración (תְּפִלָּתִי tĕpillātî) atraviesa las profundidades del mar y llega (וַתָּבוֹא wattābôʾ) hasta הֵיכַל קָדְשֶׁךָ («tu santo templo», cerrando la inclusio con el v. 4; cf. 2 Cr 30:27; Sal 18:6)."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 8,
+    "greek_text": "מְשַׁמְּרִ֖ים הַבְלֵי־שָׁ֑וְא חַסְדָּ֖ם יַעֲזֹֽבוּ׃",
+    "translation": "Los que veneran vanidades ilusorias abandonan su amor leal;",
+    "translation_notes": "En WLC 2:9 aparece una máxima sapiencial-litúrgica de cinco palabras hebreas: מְשַׁמְּרִים הַבְלֵי־שָׁוְא חַסְדָּם יַעֲזֹבוּ (mĕšammĕrîm hablê-šāwʾ ḥasdām yaʿăzōbû). El participio Piel מְשַׁמְּרִים (único uso del binyan Piel de שָׁמַר en el AT, intensificando el Qal de Sal 31:6 [TM 31:7]) denota devoción asidua hacia הַבְלֵי־שָׁוְא («vapores de falsedad / ídolos vacíos», cf. Dt 32:21; Jer 2:5). El sintagma condensado חַסְדָּם («su חֶסֶד ḥesed / amor leal») admite doble resonancia pactual: como genitivo objetivo o metonimia de Dios mismo en cuanto fuente de gracia fiel para ellos (cf. Sal 144:2, חַסְדִּי), o como la fidelidad al pacto que debían guardar. Resulta irónico que en el cap. 1 los marineros paganos abandonaron sus ídolos para adorar a Yahvé, mientras en Jon 4:2 Jonás se irritará precisamente contra el רַב־חֶסֶד («abundante amor leal») de Dios hacia Nínive."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 9,
+    "greek_text": "וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהוָֽה׃",
+    "translation": "pero yo, con voz de acción de gracias, te ofreceré sacrificio; cumpliré lo que prometí en voto. ¡La salvación pertenece a Yahvé!».",
+    "translation_notes": "En WLC 2:10, el pronombre adversativo וַאֲנִי («pero yo») introduce dos cohortativos de promesa litúrgica: אֶזְבְּחָה־לָּךְ (ʾezbĕḥâ-llāk, Qal de זָבַח con sufijo masculino pausal לָּךְ, acompañado de בְּקוֹל תּוֹדָה, «con voz de acción de gracias») y אֲשַׁלֵּמָה (ʾăšallēmâ, Piel de שָׁלַם, «cumplir/pagar» lo prometido en voto, cf. Sal 50:14; Sal 116:17–18, eco de los sacrificios y votos ya realizados por los marineros en Jon 1:16). La aclamación cumbre יְשׁוּעָתָה לַיהוָה (yĕšûʿātâ laYhwh) emplea el sustantivo יְשׁוּעָה ampliado con la terminación poética enfática arcaica -āh (cf. Sal 3:2 [TM 3:3]) y el lamed posesivo de prerrogativa soberana (cf. Sal 3:8 [TM 3:9]; Ap 7:10): la salvación es potestad libre y exclusiva de Yahvé, confesión que dejará sin excusa el resentimiento de Jonás cuando Dios salve también a los ninivitas."
+  },
+  {
+    "book": "JON",
+    "chapter": 2,
+    "verse": 10,
+    "greek_text": "וַיֹּ֥אמֶר יְהוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה׃",
+    "translation": "Entonces habló Yahvé al pez, y este vomitó a Jonás en tierra firme.",
+    "translation_notes": "En WLC 2:11 concluye el primer gran ciclo del libro (caps. 1–2): una sola orden divina וַיֹּאמֶר יְהוָה לַדָּג (wayyōʾmer Yhwh laddāg, retomando el masculino דָּג de Jon 1:17) basta para que la bestia marina obedezca al instante. El crudo verbo וַיָּקֵא (wayyāqēʾ, Hiphil wayyiqtol de קוֹא qôʾ, «vomitar», el mismo verbo usado en Lv 18:25, 28 para la tierra que expulsa a quienes la contaminan) produce un deliberado anticlímax irónico tras la elevada retórica cultual del v. 9, arrojando sin pompa al profeta sobre הַיַּבָּשָׁה («la tierra firme», cerrando el arco léxico con Jon 1:9 y 1:13)."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 1,
+    "greek_text": "וַיְהִ֧י דְבַר־יְהוָ֛ה אֶל־יוֹנָ֖ה שֵׁנִ֥ית לֵאמֹֽר׃",
+    "translation": "Vino la palabra de Yahvé por segunda vez a Jonás, diciendo:",
+    "translation_notes": "Apertura del segundo panel simétrico del libro (caps. 3–4 en paralelismo estructural con caps. 1–2): reproduce palabra por palabra Jon 1:1, reemplazando el patronímico por el ordinal femenino en función adverbial שֵׁנִית (šēnît, «por segunda vez»). Esta sobria adición condensa toda una teología de la gracia restauradora: Yahvé no descarta al profeta fugitivo tras rescatarlo del abismo, sino que le concede un nuevo comienzo y reafirma su comisión."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 2,
+    "greek_text": "ק֛וּם לֵ֥ךְ אֶל־נִֽינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה וִּקְרָ֤א אֵלֶ֨יהָ֙ אֶת־הַקְּרִיאָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר אֵלֶֽיךָ׃",
+    "translation": "«Levántate, ve a Nínive, la gran ciudad, y proclama a ella la proclamación que yo te hablaré».",
+    "translation_notes": "Aunque retoma קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה de Jon 1:2, introduce tres matices significativos: (1) la preposición pasa del adversativo עָלֶיהָ («contra ella») a אֵלֶיהָ (ʾêlêhā, «a ella»), orientando el mensaje hacia sus habitantes; (2) emplea el acusativo interno וּקְרָא ... אֶת־הַקְּרִיאָה (ûqĕrāʾ ... ʾet-haqqĕrîʾâ, donde קְרִיאָה, «proclamación/pregón», es hápax legómenon en el AT; el Códice de Leningrado presenta aquí la peculiar vocalización mixta וִּקְרָא registrada en BHS); y (3) el participio activo אָנֹכִי דֹּבֵר אֵלֶיךָ (ʾānōkî dōbēr ʾêlêkā, futurum instans: «que yo te voy a hablar») exige que Jonás se ponga en camino confiando en recibir palabra por palabra el mensaje divino al llegar (cf. Gn 12:1; Gn 22:2)."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 3,
+    "greek_text": "וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֶ֖ה כִּדְבַ֣ר יְהוָ֑ה וְנִֽינְוֵ֗ה הָיְתָ֤ה עִיר־גְּדוֹלָה֙ לֵֽאלֹהִ֔ים מַהֲלַ֖ךְ שְׁלֹ֥שֶׁת יָמִֽים׃",
+    "translation": "Se levantó entonces Jonás y fue a Nínive, conforme a la palabra de Yahvé. Y Nínive era una ciudad grande en extremo ante Dios, de tres días de recorrido.",
+    "translation_notes": "A diferencia de la fuga de Jon 1:3, la secuencia וַיָּקָם יוֹנָה וַיֵּלֶךְ (wayyāqām Yônâ wayyēlek) ejecuta fielmente el doble imperativo קוּם לֵךְ. La cláusula circunstancial וְנִינְוֵה הָיְתָה introduce la notable expresión עִיר־גְּדוֹלָה לֵאלֹהִים (ʿîr-gĕdôlâ lēʾlōhîm, lit. «ciudad grande para Dios»), que en sintaxis hebrea une valor superlativo idiomático («extraordinariamente grande», cf. Gn 10:9; Sal 36:6; Hch 7:20) y sentido teológico directo: Nínive es objeto del interés soberano de Dios (Jon 4:11). El giro מַהֲלַךְ שְׁלֹשֶׁת יָמִים (mahălak šĕlōšet yāmîm, «recorrido de tres días») alude sea a la conurbación administrativa de la Gran Nínive en la llanura del Tigris (cf. Gn 10:11–12), sea al protocolo mesopotámico de tres jornadas para recorrer oficialmente las plazas y distritos de una gran metrópoli."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 4,
+    "greek_text": "וַיָּ֤חֶל יוֹנָה֙ לָב֣וֹא בָעִ֔יר מַהֲלַ֖ךְ י֣וֹם אֶחָ֑ד וַיִּקְרָא֙ וַיֹּאמַ֔ר ע֚וֹד אַרְבָּעִ֣ים י֔וֹם וְנִֽינְוֵ֖ה נֶהְפָּֽכֶת׃",
+    "translation": "Comenzó Jonás a adentrarse en la ciudad un día de recorrido, y proclamaba diciendo: «¡Aún cuarenta días, y Nínive será trastornada!».",
+    "translation_notes": "Con וַיָּחֶל (wayyāḥel, Hiphil wayyiqtol de חָלַל, «comenzó») Jonás recorre apenas una jornada cuando lanza un oráculo de extrema concisión —cinco palabras en hebreo: עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת (ʿôd ʾarbāʿîm yôm wĕNînĕwēh nehpāket)— sin invocar el nombre de Yahvé ni detallar condición alguna (el plazo de cuarenta días, atestiguado por el TM, Qumrán [MurXII] y la Vulgata frente a «tres días» en la LXX, evoca el tiempo bíblico de prueba y conversión, cf. Gn 7:17; Éx 24:18; 1 Reyes 19:8). La clave literaria reside en la magistral anfibología del participio femenino Niphal pausal נֶהְפָּכֶת (de הָפַךְ hāpak): designa tanto el cataclismo destructor de Sodoma y Gomorra («ser arrasada/volcada», Gn 19:21, 25, 29) como un vuelco interior o transformación radical («cambiar/convertirse», cf. 1 Sam 10:6; Os 11:8; Est 9:22). La profecía se cumplirá irónicamente en este segundo sentido."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 5,
+    "greek_text": "וַֽיַּאֲמִ֛ינוּ אַנְשֵׁ֥י נִֽינְוֵ֖ה בֵּֽאלֹהִ֑ים וַיִּקְרְאוּ־צוֹם֙ וַיִּלְבְּשׁ֣וּ שַׂקִּ֔ים מִגְּדוֹלָ֖ם וְעַד־קְטַנָּֽם׃",
+    "translation": "Y los hombres de Nínive creyeron en Dios, proclamaron ayuno y se vistieron de cilicio, desde el mayor hasta el menor de ellos.",
+    "translation_notes": "La reacción inmediata se expresa mediante la fórmula clásica de la fe salvífica en el AT: וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים (wayyaʾămînû ʾanšê Nînĕwēh bēʾlōhîm, Hiphil de אָמַן con בְּ, «creyeron/se apoyaron confiadamente en Dios», idéntica construcción a Gn 15:6 y Éx 14:31; el texto emplea אֱלֹהִים porque Jonás no les anunció el nombre pactual יְהוָה). Antes incluso del edicto real, toda la población —abarcada por el merismo מִגְּדוֹלָם וְעַד־קְטַנָּם («desde el mayor hasta el menor de ellos», eco de גָּדוֹל; cf. Jer 31:34)— convoca ayuno (צוֹם) y viste שַׂקִּים (śaqqîm, burda tela oscura de pelo de cabra propia del duelo penitencial). En Mt 12:41 y Lc 11:32, Jesús exalta esta fe penitente de los ninivitas ante el pregón de Jonás como testimonio escatológico frente a quienes rechazan a «uno mayor que Jonás»."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 6,
+    "greek_text": "וַיִּגַּ֤ע הַדָּבָר֙ אֶל־מֶ֣לֶך נִֽינְוֵ֔ה וַיָּ֨קָם֙ מִכִּסְא֔וֹ וַיַּעֲבֵ֥ר אַדַּרְתּ֖וֹ מֵֽעָלָ֑יו וַיְכַ֣ס שַׂ֔ק וַיֵּ֖שֶׁב עַל־הָאֵֽפֶר׃",
+    "translation": "Cuando el anuncio llegó al rey de Nínive, este se levantó de su trono, se despojó de su manto real, se cubrió de cilicio y se sentó sobre ceniza.",
+    "translation_notes": "Al tocar (וַיִּגַּע wayyiggaʿ, Qal de נָגַע) הַדָּבָר («la palabra/el suceso») a מֶלֶךְ נִינְוֵה (título centrado en la urbe, afín a «rey de Samaria» en 1 Reyes 21:1), el soberano protagoniza un cuádruple descenso simbólico que invierte la fastuosa iconografía imperial asiria (cf. Ez 26:16): se levanta (וַיָּקָם) de su trono (מִכִּסְאוֹ), retira de sobre sí אַדַּרְתּוֹ (ʾaddartô, su manto regio de esplendor, cf. Jos 7:21), se cubre (וַיְכַס, Piel de כָּסָה) de שַׂק (cilicio) y se sienta sobre הָאֵפֶר (ceniza, cf. Job 2:8; Job 42:6; Est 4:1–3), ofreciendo un agudo contraste con monarcas de Judá como Joacim ante la palabra profética (Jer 36:23–24)."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 7,
+    "greek_text": "וַיַּזְעֵ֗ק וַיֹּ֨אמֶר֙ בְּנִֽינְוֵ֔ה מִטַּ֧עַם הַמֶּ֛לֶךְ וּגְדֹלָ֖יו לֵאמֹ֑ר הָאָדָ֨ם וְהַבְּהֵמָ֜ה הַבָּקָ֣ר וְהַצֹּ֗אן אַֽל־יִטְעֲמוּ֙ מְא֔וּמָה אַ֨ל־יִרְע֔וּ וּמַ֖יִם אַל־יִשְׁתּֽוּ׃",
+    "translation": "E hizo pregonar y anunciar en Nínive, por decreto del rey y de sus grandes, diciendo: «Que ni hombres ni animales, ni ganado mayor ni menor, prueben cosa alguna; que no pasten ni beban agua;",
+    "translation_notes": "El Hiphil וַיַּזְעֵק (wayyazʿēq, de זָעַק, «hacer proclamar por heraldos») encabeza la fórmula administrativa מִטַּעַם הַמֶּלֶךְ וּגְדֹלָיו (miṭṭaʿam hammelek ûgĕdōlāyw, «por decreto del rey y de sus grandes/nobles»): aquí טַעַם refleja el vocabulario cancilleresco del acadio ṭēmu y del arameo oficial טְעֵם («orden/decreto», cf. Esd 6:14; Dn 3:10), mientras וּגְדֹלָיו retoma la raíz גָּדוֹל. Destaca el ingenioso juego paronomástico sobre la raíz ט־ע־ם: por מִטַּעַם («decreto») soberano, hombres y bestias (הַבָּקָר וְהַצֹּאן, ganado vacuno y rebaños menores que desglosan הַבְּהֵמָה) reciben el mandato yusivo אַל־יִטְעֲמוּ מְאוּמָה (ʾal-yiṭʿămû mĕʾûmâ, «no prueben bocado alguno»), reforzado por אַל־יִרְעוּ («no pasten») y וּמַיִם אַל־יִשְׁתּוּ («ni beban agua»). Documentos mesopotámicos atestiguan ayunos públicos colectivos decretados por la corte asiria ante presagios de juicio divino."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 8,
+    "greek_text": "וְיִתְכַּסּ֣וּ שַׂקִּ֗ים הָֽאָדָם֙ וְהַבְּהֵמָ֔ה וְיִקְרְא֥וּ אֶל־אֱלֹהִ֖ים בְּחָזְקָ֑ה וְיָשֻׁ֗בוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וּמִן־הֶחָמָ֖ס אֲשֶׁ֥ר בְּכַפֵּיהֶֽם׃",
+    "translation": "sino que se cubran de cilicio hombres y animales, y clamen a Dios con fuerza; y que cada uno se vuelva de su mal camino y de la violencia que hay en sus manos.",
+    "translation_notes": "El Hithpael וְיִתְכַּסּוּ שַׂקִּים (wĕyitkassû śaqqîm, «que se cubran de cilicio») extiende los signos de duelo a הָאָדָם וְהַבְּהֵמָה («hombres y animales», par solidario que reaparece en la conclusión divina de Jon 4:11). Esta costumbre de enlutar también a los animales de tiro y monta en duelos nacionales está documentada en el mundo persa y próximo-oriental antiguo (Heródoto, Historias 9.24, describe cómo el ejército persa enlutó sus caballos y acémilas; cf. Judit 4:10). Pero el edicto no se detiene en el rito ni en el clamor intenso (בְּחָזְקָה, «con fuerza»), sino que exige reforma moral concreta: וְיָשֻׁבוּ (Qal de שׁוּב, «volverse», cf. Jer 18:11; Jer 25:5) de דַּרְכּוֹ הָרָעָה («su mal camino») y de הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם («la violencia que hay en las palmas de sus manos», cf. Gn 6:11; Is 59:6), señalamiento directo de la notoria crueldad bélica y rapacidad imperial asiria (cf. Nah 3:1)."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 9,
+    "greek_text": "מִֽי־יוֹדֵ֣עַ יָשׁ֔וּב וְנִחַ֖ם הָאֱלֹהִ֑ים וְשָׁ֛ב מֵחֲר֥וֹן אַפּ֖וֹ וְלֹ֥א נֹאבֵֽד׃",
+    "translation": "¿Quién sabe si Dios se volverá y desistirá, y se apartará del ardor de su ira, de modo que no perezcamos?».",
+    "translation_notes": "La interrogación reverente מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים (mî-yôdēaʿ yāšûb wĕniḥam hāʾĕlōhîm, idéntica letra por letra a Jl 2:14; cf. 2 Sam 12:22) expresa auténtica humildad penitencial: lejos de dar por descontado el perdón mediante ritos mágicos, el rey reconoce la libre soberanía de Dios (en simetría verbal con el אוּלַי ... וְלֹא נֹאבֵד del capitán en Jon 1:6). El versículo teje una correspondencia sobre שׁוּב: al volverse el hombre de su violencia (v. 8), quizá Dios «se vuelva» (יָשׁוּב), se apiade deponiendo la sentencia (וְנִחַם, Niphal de נָחַם) y «se aparte del ardor de su ira» (וְשָׁב מֵחֲרוֹן אַפּוֹ, wĕšāb mēḥărôn ʾappô, eco exacto de la súplica de Moisés por Israel en Éx 32:12)."
+  },
+  {
+    "book": "JON",
+    "chapter": 3,
+    "verse": 10,
+    "greek_text": "וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה׃",
+    "translation": "Y vio Dios sus obras, que se habían vuelto de su mal camino; y desistió Dios del mal que había dicho que les haría, y no lo hizo.",
+    "translation_notes": "Magistral simetría verbal articulada sobre las raíces עָשָׂה («hacer») y רָעָה («mal/calamidad»): Dios mira ante todo אֶת־מַעֲשֵׂיהֶם («sus obras», frutos éticos verificables más allá del ayuno) al comprobar que se apartaron de דַּרְכָּם הָרָעָה («su mal camino», רָעָה moral); en consecuencia, וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה (wayyinnāḥem hāʾĕlōhîm ʿal-hārāʿâ, Niphal de נָחַם, desistir compasivamente de ejecutar un castigo condicional, en plena coherencia con su carácter misericordioso) respecto a הָרָעָה («el mal/desastre punitivo») que había anunciado hacerles (לַעֲשׂוֹת־לָהֶם וְלֹא עָשָׂה). Se cumple así en una metrópoli gentil la ley profética de Jer 18:7–8, empleando la misma fórmula literal con que Yahvé perdonó a Israel tras el pecado del becerro de oro en Éx 32:14."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 1,
+    "greek_text": "וַיֵּ֥רַע אֶל־יוֹנָ֖ה רָעָ֣ה גְדוֹלָ֑ה וַיִּ֖חַר לֽוֹ׃",
+    "translation": "Pero esto desagradó a Jonás con gran disgusto, y se encendió en ira.",
+    "translation_notes": "Choque léxico deliberado con Jon 3:10 mediante el acusativo interno וַיֵּרַע אֶל־יוֹנָה רָעָה גְדוֹלָה (wayyēraʿ ʾel-Yônâ rāʿâ gĕdôlâ, Qal wayyiqtol de רָעַע más el sustantivo cognado רָעָה y el leitmotiv גָּדוֹל): literalmente «y fue malo para Jonás con un gran mal». Mientras Nínive abandonó su רָעָה («maldad») y Dios desistió de הָרָעָה («la calamidad»), la misericordia misma de Dios le parece al profeta una רָעָה גְדוֹלָה («un gran mal/disgusto»). Asimismo, וַיִּחַר לוֹ (wayyiḥar lô, impersonal de חָרָה, «se le encendió [el furor]») contrasta irónicamente con Jon 3:9: cuando Dios apaga el ardor de su ira (חֲרוֹן אַפּוֹ), Jonás enciende la suya."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 2,
+    "greek_text": "וַיִּתְפַּלֵּ֨ל אֶל־יְהוָ֜ה וַיֹּאמַ֗ר אָנָּ֤ה יְהוָה֙ הֲלוֹא־זֶ֣ה דְבָרִ֗י עַד־הֱיוֹתִי֙ עַל־אַדְמָתִ֔י עַל־כֵּ֥ן קִדַּ֖מְתִּי לִבְרֹ֣חַ תַּרְשִׁ֑ישָׁה כִּ֣י יָדַ֗עְתִּי כִּ֤י אַתָּה֙ אֵֽל־חַנּ֣וּן וְרַח֔וּם אֶ֤רֶךְ אַפַּ֨יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה׃",
+    "translation": "Oró entonces a Yahvé y dijo: «¡Ah, Yahvé! ¿No era esto lo que yo decía cuando aún estaba en mi tierra? Por eso me apresuré a huir hacia Tarsis, porque sabía que tú eres un Dios clemente y compasivo, lento para la ira y grande en amor leal, y que desistes del mal.",
+    "translation_notes": "Con brillante maestría narrativa, el autor había retenido desde Jon 1:3 el motivo secreto de la fuga hasta revelarlo ahora por boca del propio Jonás (usando por segunda y última vez וַיִּתְפַּלֵּל, «oró», cf. Jon 2:1, y la exclamación אָנָּה יְהוָה de los marineros en Jon 1:14, aquí teñida de reproche). El modismo verbal Piel קִדַּמְתִּי לִבְרֹחַ (qiddamtî librōaḥ, «me adelanté/apresuré a huir») conduce a una paradoja sin parangón en el AT: Jonás cita el credo litúrgico fundamental de Israel en Éx 34:6–7 —en su variante profética idéntica a Jl 2:13 (cf. Nm 14:18; Neh 9:17; Sal 86:15; Sal 103:8; Sal 145:8)— no para alabar, sino para quejarse: אֵל־חַנּוּן וְרַחוּם («Dios clemente y entrañablemente compasivo», de רֶחֶם, entrañas maternas), אֶרֶךְ אַפַּיִם (lit. «largo de aliento/narices», paciente), וְרַב־חֶסֶד («abundante en amor leal») וְנִחָם עַל־הָרָעָה («y que desiste del mal/castigo»). Jonás no huyó por temor a fracasar, sino por temor a que Dios perdonara al imperio enemigo."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 3,
+    "greek_text": "וְעַתָּ֣ה יְהוָ֔ה קַח־נָ֥א אֶת־נַפְשִׁ֖י מִמֶּ֑נִּי כִּ֛י ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃",
+    "translation": "Ahora pues, Yahvé, te ruego que me quites la vida, porque mejor me es la muerte que la vida».",
+    "translation_notes": "La petición וְעַתָּה יְהוָה קַח־נָא אֶת־נַפְשִׁי מִמֶּנִּי (wĕʿattâ Yhwh qaḥ-nāʾ ʾet-napšî mimmennî, Qal imperativo de לָקַח con partícula rogativa נָא) calca deliberadamente la súplica de Elías en el desierto en 1 Reyes 19:4 (cf. también Moisés en Nm 11:15), pero invirtiendo irónicamente su causa: Elías ansiaba morir porque el pueblo del pacto rechazaba volver a Dios, mientras Jonás ansía morir porque una capital pagana se ha convertido y ha alcanzado gracia. En כִּי טוֹב מוֹתִי מֵחַיָּי (kî ṭôb môtî mēḥayyāy, con מִן comparativo), el mismo orante que en Jon 2:6 dio gracias porque Dios sacó חַיַּי («mi vida») de la fosa desdeña ahora vivir si Asiria no es destruida."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 4,
+    "greek_text": "וַיֹּ֣אמֶר יְהוָ֔ה הַהֵיטֵ֖ב חָ֥רָה לָֽךְ׃",
+    "translation": "Y Yahvé le dijo: «¿Haces bien en enojarte así?».",
+    "translation_notes": "Sobria y penetrante réplica divina de apenas tres palabras tras la fórmula introductoria: הַהֵיטֵב חָרָה לָךְ (hăhêṭēb ḥārâ lāk, con sufijo masculino en forma pausal לָךְ). Combina la partícula interrogativa הֲ־ con el infinitivo absoluto Hiphil הֵיטֵב (de יָטַב, en función adverbial, jugando sutilmente con el adjetivo טוֹב que Jonás acaba de emplear en el v. 3) y el perfecto impersonal חָרָה («encenderse de cólera»). La concisa expresión abarca en hebreo tanto legitimidad ética («¿es justo/recto que te enojes?») como intensidad («¿tan hondamente tienes razón para airarte?»), dejando a Jonás ante el espejo de su propio corazón."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 5,
+    "greek_text": "וַיֵּצֵ֤א יוֹנָה֙ מִן־הָעִ֔יר וַיֵּ֖שֶׁב מִקֶּ֣דֶם לָעִ֑יר וַיַּעַשׂ֩ ל֨וֹ שָׁ֜ם סֻכָּ֗ה וַיֵּ֤שֶׁב תַּחְתֶּ֨יהָ֙ בַּצֵּ֔ל עַ֚ד אֲשֶׁ֣ר יִרְאֶ֔ה מַה־יִּהְיֶ֖ה בָּעִֽיר׃",
+    "translation": "Salió entonces Jonás de la ciudad y se sentó al oriente de la ciudad; allí se hizo una enramada y se sentó debajo de ella a la sombra, hasta ver qué sucedería en la ciudad.",
+    "translation_notes": "En lugar de responder a Yahvé, Jonás se atrinchera en el silencio, sale de la urbe y toma asiento מִקֶּדֶם לָעִיר (miqqedem lāʿîr, «al oriente de la ciudad», sobre las lomas orientales que dominan visualmente el recinto de Nínive; קֶדֶם anticipa el רוּחַ קָדִים o viento del este del v. 8). Allí se fabrica una סֻכָּה (sukkâ, cabaña precaria de ramas tejidas cuyas hojas pronto se marchitan al sol estepario) para resguardarse בַּצֵּל («a la sombra»), aguardando obstinadamente עַד אֲשֶׁר יִרְאֶה מַה־יִּהְיֶה בָעִיר («hasta ver qué sucedería en la ciudad»), aferrado aún al deseo de presenciar su ruina."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 6,
+    "greek_text": "וַיְמַ֣ן יְהוָֽה־אֱ֠לֹהִים קִיקָי֞וֹן וַיַּ֣עַל ׀ מֵעַ֣ל לְיוֹנָ֗ה לִֽהְי֥וֹת צֵל֙ עַל־רֹאשׁ֔וֹ לְהַצִּ֥יל ל֖וֹ מֵרָֽעָת֑וֹ וַיִּשְׂמַ֥ח יוֹנָ֛ה עַל־הַקִּֽיקָי֖וֹן שִׂמְחָ֥ה גְדוֹלָֽה׃",
+    "translation": "Entonces Yahvé Dios dispuso un ricino, el cual creció por encima de Jonás para darle sombra sobre su cabeza y librarlo de su malestar. Y Jonás se alegró por el ricino con gran alegría.",
+    "translation_notes": "Segunda ocurrencia del Piel וַיְמַן (wayman, de מָנָה, «disponer soberanamente», cf. Jon 1:17), acompañada aquí del nombre compuesto יְהוָה־אֱלֹהִים («Yahvé Dios», único en los Doce Profetas y evocador del relato creacional de Gn 2–3), que enlaza intencionalmente al יְהוָה invocado por Jonás (vv. 2–4) con el אֱלֹהִים compasivo hacia Nínive (Jon 3:10; 4:7–9). El vocablo קִיקָיוֹן (qîqāyôn, exclusivo de Jon 4:6–10; afín al egipcio k3k3 y al griego κίκι de Heródoto 2.94) designa botánicamente el ricino o higuera infernal (Ricinus communis), planta perenne de hojas anchas y rápido desarrollo en climas cálidos (traducida en la LXX por «calabacera» y en la Vulgata de Jerónimo por «hiedra»). Destaca la ambivalencia magistral de לְהַצִּיל לוֹ מֵרָעָתוֹ («para librarlo de su mal/malestar»): alude tanto a su penuria física insolada como a la «maldad/amargura» interior de su enojo (v. 1). Por primera y única vez en el libro Jonás se regocija —acusativo cognado וַיִּשְׂמַח ... שִׂמְחָה גְדוֹלָה («se alegró con gran alegría», antítesis exacta de רָעָה גְדוֹלָה en el v. 1)—, y lo hace exclusivamente por su propia comodidad."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 7,
+    "greek_text": "וַיְמַ֤ן הָֽאֱלֹהִים֙ תּוֹלַ֔עַת בַּעֲל֥וֹת הַשַּׁ֖חַר לַֽמָּחֳרָ֑ת וַתַּ֥ךְ אֶת־הַקִּֽיקָי֖וֹן וַיִּיבָֽשׁ׃",
+    "translation": "Pero al despuntar el alba del día siguiente, Dios dispuso un gusano, el cual hirió al ricino, y este se secó.",
+    "translation_notes": "Tercera aparición de וַיְמַן («dispuso»): el mismo Soberano que movilizó un cetáceo gigantesco (Jon 1:17) comisiona ahora una diminuta תּוֹלַעַת (tôlaʿat, «larva/gusano») בַּעֲלוֹת הַשַּׁחַר לַמָּחֳרָת («al subir el alba del día siguiente»), desplegando idéntico señorío sobre lo colosal y lo minúsculo. El Hiphil femenino apocopado וַתַּךְ (wattak, de נָכָה, «herir/atacar») desemboca en el Qal pausal וַיִּיבָשׁ (wayyîbāš, de יָבֵשׁ, «secarse/marchitarse»), preparando la lección objetiva que expondrá la desproporción moral del profeta."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 8,
+    "greek_text": "וַיְהִ֣י ׀ כִּזְרֹ֣חַ הַשֶּׁ֗מֶשׁ וַיְמַ֨ן אֱלֹהִ֜ים ר֤וּחַ קָדִים֙ חֲרִישִׁ֔ית וַתַּ֥ךְ הַשֶּׁ֛מֶשׁ עַל־רֹ֥אשׁ יוֹנָ֖ה וַיִּתְעַלָּ֑ף וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֕אמֶר ט֥וֹב מוֹתִ֖י מֵחַיָּֽי׃",
+    "translation": "Y aconteció que, al salir el sol, Dios dispuso un viento solano abrasador, y el sol hirió la cabeza de Jonás, de modo que él desfalleció; entonces pidió la muerte para sí y dijo: «Mejor me es la muerte que la vida».",
+    "translation_notes": "Cuarta y última aparición de וַיְמַן («dispuso»): Dios ordena un רוּחַ קָדִים חֲרִישִׁית (rûaḥ qādîm ḥărîšît, «viento del este / solano», el ardiente y reseco siroco desértico o sharqiya de Mesopotamia y Siria-Palestina, cf. Ez 17:10; Os 13:15). El adjetivo femenino חֲרִישִׁית es hápax legómenon en el AT: las versiones antiguas y la lexicografía semítica lo entienden como «abrasador/sofocante» (calor bochornoso e implacable, Vulgata urentem) o «penetrante/cortante» (de חָרַשׁ, surcar). Al herir (וַתַּךְ, mismo verbo del v. 7; cf. el contraste con Sal 121:6) el sol su cabeza descubierta, Jonás sufre un golpe de calor (וַיִּתְעַלָּף wayyitʿallāp, Hithpael de עָלַף, «desmayarse/desfallecer», cf. Am 8:13), repite al pie de la letra el giro de Elías en 1 Reyes 19:4 (וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת, lit. «pidió para su alma morir») y reitera su lamento del v. 3b."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 9,
+    "greek_text": "וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־יוֹנָ֔ה הַהֵיטֵ֥ב חָרָֽה־לְךָ֖ עַל־הַקִּֽיקָי֑וֹן וַיֹּ֕אמֶר הֵיטֵ֥ב חָֽרָה־לִ֖י עַד־מָֽוֶת׃",
+    "translation": "Entonces dijo Dios a Jonás: «¿Haces bien en enojarte por el ricino?». Y él respondió: «¡Sí, hago bien en enojarme hasta la muerte!».",
+    "translation_notes": "Pedagogía dialéctica consumada: Dios formula exactamente la misma pregunta del v. 4 (הַהֵיטֵב חָרָה־לְךָ), especificando ahora el objeto עַל־הַקִּיקָיוֹן («por el ricino»). Roto por fin su mutismo anterior, Jonás responde con hipérbole desafiante: הֵיטֵב חָרָה־לִי עַד־מָוֶת (hêṭēb ḥārâ-llî ʿad-māwet, «¡hago bien en enojarme hasta la muerte!»). Sin advertirlo, al defender como legítimo su duelo apasionado por la muerte de un simple vegetal, Jonás queda atrapado en su propia lógica y deja servida la demostración final de Yahvé."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 10,
+    "greek_text": "וַיֹּ֣אמֶר יְהוָ֔ה אַתָּ֥ה חַ֨סְתָּ֙ עַל־הַקִּ֣יקָי֔וֹן אֲשֶׁ֛ר לֹא־עָמַ֥לְתָּ בּ֖וֹ וְלֹ֣א גִדַּלְתּ֑וֹ שֶׁבִּן־לַ֥יְלָה הָיָ֖ה וּבִן־לַ֥יְלָה אָבָֽד׃",
+    "translation": "Dijo entonces Yahvé: «Tú tuviste compasión del ricino, por el cual no trabajaste ni lo hiciste crecer, que en una noche llegó a existir y en una noche pereció.",
+    "translation_notes": "Reaparece con toda solemnidad el nombre pactual יְהוָה («Yahvé») para pronunciar el epílogo teológico mediante un impecable argumento qal waḥōmer («de lo leve a lo grave», a fortiori), articulado por la contraposición de pronombres independientes enfáticos: אַתָּה («tú», v. 10) frente a וַאֲנִי («¿y yo...?», v. 11). El verbo חַסְתָּ (ḥastā, Qal perfecto de חוּס ḥûs, «sentir lástima compasiva / dolerse por la pérdida de algo») subraya tres contrastes implícitos: Jonás no trabajó (עָמַלְתָּ) en la planta ni la hizo crecer (גִדַּלְתּוֹ, Piel de גָּדַל, eco verbal de גָּדוֹל), mientras que Dios sí formó y sustentó a los ninivitas; además, el ricino era בִּן־לַיְלָה (bin-laylâ, hebraísmo idiomático «hijo de una noche», introducido con relativo שֶׁ־) que «pereció» (אָבָד ʾābād, el mismo verbo de perdición que angustiaba a marineros y ninivitas en Jon 1:6, 14 y Jon 3:9)."
+  },
+  {
+    "book": "JON",
+    "chapter": 4,
+    "verse": 11,
+    "greek_text": "וַֽאֲנִי֙ לֹ֣א אָח֔וּס עַל־נִינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה אֲשֶׁ֣ר יֶשׁ־בָּ֡הּ הַרְבֵּה֩ מִֽשְׁתֵּים־עֶשְׂרֵ֨ה רִבּ֜וֹ אָדָ֗ם אֲשֶׁ֤ר לֹֽא־יָדַע֙ בֵּין־יְמִינ֣וֹ לִשְׂמֹאל֔וֹ וּבְהֵמָ֖ה רַבָּֽה׃",
+    "translation": "¿Y no habré yo de tener compasión de Nínive, la gran ciudad, en la que hay más de ciento veinte mil personas que no saben discernir entre su mano derecha y su mano izquierda, y muchos animales?».",
+    "translation_notes": "Aunque carece de partícula interrogativa inicial, la cláusula וַאֲנִי לֹא אָחוּס (waʾănî lōʾ ʾāḥûs, Qal imperfecto de חוּס, pregunta retórica entonativa, GKC §150a; Joüon-Muraoka §161a) culmina el argumento a fortiori y cierra la gran inclusio del libro con נִינְוֵה הָעִיר הַגְּדוֹלָה (Jon 1:2; decimocuarta ocurrencia de גָּדוֹל). El cómputo הַרְבֵּה מִשְׁתֵּים־עֶשְׂרֵה רִבּוֹ אָדָם («más de doce miríadas [120 000] de seres humanos», con רִבּוֹ ribbô = diez mil) va acompañado de אֲשֶׁר לֹא־יָדַע בֵּין־יְמִינוֹ לִשְׂמֹאלוֹ («que no sabe distinguir entre su derecha y su izquierda»), expresión referida sea al conjunto de sus moradores gentiles desprovistos de discernimiento revelado, sea específicamente a los niños pequeños aún inocentes (cf. Dt 1:39; Is 7:15–16). El toque final וּבְהֵמָה רַבָּה («y muchos animales», eco de Jon 3:7–8; cf. Sal 36:6 [TM 36:7]; Sal 145:9) abraza en la piedad del Creador hasta a las criaturas irracionales. En toda la Biblia hebrea solo Jonás y Nahúm (Nah 3:19) terminan con una pregunta, y ambos sobre Nínive: si Nahúm vindica la justicia de Dios ante el opresor impenitente, Jonás deja vibrando sin respuesta escrita —para que responda el lector— el abismo de la misericordia universal de Yahvé."
+  }
+]

@@ -305,6 +305,71 @@ export const STUDY_PLANS: StudyPlanItem[] = [
     })),
   },
   {
+    id: 'ot-0',
+    title: 'Rut y Jonás: Lealtad y misericordia sin fronteras',
+    subtitle:
+      'Dos joyas narrativas del Antiguo Testamento traducidas directamente del hebreo masorético.',
+    days: 8,
+    route: '/lector/RUT/1',
+    theme: 'AMOR',
+    readings: [
+      {
+        day: 1,
+        title: 'El regreso a Belén y el voto de Rut',
+        passages: [
+          { book: 'RUT', chapter: 0, label: 'Rut · Contexto' },
+          { book: 'RUT', chapter: 1, label: 'Rut 1' },
+        ],
+        focus: '«Tu pueblo será mi pueblo y tu Dios mi Dios»: fidelidad en medio del duelo.',
+      },
+      {
+        day: 2,
+        title: 'Bajo las alas de Yahvé en los campos de Booz',
+        passages: [{ book: 'RUT', chapter: 2, label: 'Rut 2' }],
+        focus: 'Providencia silenciosa, trabajo digno y generosidad hacia el extranjero.',
+      },
+      {
+        day: 3,
+        title: 'El pariente redentor en la era',
+        passages: [{ book: 'RUT', chapter: 3, label: 'Rut 3' }],
+        focus: 'Integridad, protección y petición de rescate conforme a la ley.',
+      },
+      {
+        day: 4,
+        title: 'Redención en la puerta de Belén y linaje de David',
+        passages: [{ book: 'RUT', chapter: 4, label: 'Rut 4' }],
+        focus: 'Yahvé restaura la vida de Noemí y prepara la genealogía mesiánica.',
+      },
+      {
+        day: 5,
+        title: 'La huida a Tarsis y la tormenta en el mar',
+        passages: [
+          { book: 'JON', chapter: 0, label: 'Jonás · Contexto' },
+          { book: 'JON', chapter: 1, label: 'Jonás 1' },
+        ],
+        focus: 'El contraste entre el profeta que huye y los marineros paganos que claman a Yahvé.',
+      },
+      {
+        day: 6,
+        title: 'Oración desde el vientre del gran pez',
+        passages: [{ book: 'JON', chapter: 2, label: 'Jonás 2' }],
+        focus: 'Clamor desde el Seol y confesión central: «¡La salvación pertenece a Yahvé!».',
+      },
+      {
+        day: 7,
+        title: 'Segunda oportunidad y arrepentimiento de Nínive',
+        passages: [{ book: 'JON', chapter: 3, label: 'Jonás 3' }],
+        focus: 'La ciudad violenta que se humilla y halla clemencia delante de Dios.',
+      },
+      {
+        day: 8,
+        title: 'El enojo del profeta y la compasión de Yahvé',
+        passages: [{ book: 'JON', chapter: 4, label: 'Jonás 4' }],
+        focus: 'La lección del ricino y la pregunta abierta de Dios sobre su misericordia.',
+      },
+    ],
+  },
+  {
     id: 'd-7',
     title: 'Nuevo Testamento completo en 90 días',
     subtitle:
@@ -317,6 +382,18 @@ export const STUDY_PLANS: StudyPlanItem[] = [
 ];
 
 export const BIBLICAL_THEMES: BookStudyHighlight[] = [
+  {
+    name: 'Libro de Rut (AT)',
+    code: 'RUT',
+    desc: 'Amor leal (ḥesed), el pariente redentor y la bisabuela moabita de David.',
+    chapter: 0,
+  },
+  {
+    name: 'Libro de Jonás (AT)',
+    code: 'JON',
+    desc: 'La compasión soberana de Yahvé más allá de las fronteras de Israel.',
+    chapter: 0,
+  },
   {
     name: 'Evangelio de Juan',
     code: 'JHN',

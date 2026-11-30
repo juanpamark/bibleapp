@@ -284,7 +284,7 @@ export const OT_BOOKS: BookMeta[] = [
   // Históricos
   { code: 'JOS', name: 'Josué', testament: 'AT', genre: 'Históricos', chapters: 24, isAvailable: false, theme: 'Herencia de la Tierra', description: 'La entrada y asentamiento de Israel en la tierra prometida.' },
   { code: 'JDG', name: 'Jueces', testament: 'AT', genre: 'Históricos', chapters: 21, isAvailable: false, theme: 'Ciclos de Infidelidad y Rescate', description: 'La historia de los libertadores levantados en tiempos de crisis.' },
-  { code: 'RUT', name: 'Rut', testament: 'AT', genre: 'Históricos', chapters: 4, isAvailable: false, theme: 'Lealtad y Redención', description: 'Una historia de fidelidad familiar en el linaje de David.' },
+  { code: 'RUT', name: 'Rut', testament: 'AT', genre: 'Históricos', chapters: 4, isAvailable: true, theme: 'Lealtad y Redención', description: 'Una historia luminosa de fidelidad familiar y rescate en el linaje de David.' },
   { code: '1SA', name: '1 Samuel', testament: 'AT', genre: 'Históricos', chapters: 31, isAvailable: false, theme: 'Origen de la Monarquía', description: 'El ministerio de Samuel, el reinado de Saúl y el ascenso de David.' },
   { code: '2SA', name: '2 Samuel', testament: 'AT', genre: 'Históricos', chapters: 24, isAvailable: false, theme: 'El Reino de David', description: 'El pacto davídico, los triunfos y las crisis de la casa real.' },
   { code: '1KI', name: '1 Reyes', testament: 'AT', genre: 'Históricos', chapters: 22, isAvailable: false, theme: 'Salomón y la División', description: 'La construcción del templo, la división del reino y el profeta Elías.' },
@@ -311,7 +311,7 @@ export const OT_BOOKS: BookMeta[] = [
   { code: 'JOL', name: 'Joel', testament: 'AT', genre: 'Profetas Menores', chapters: 3, isAvailable: false, theme: 'El Día y el Espíritu', description: 'Llamado al arrepentimiento y promesa del derramamiento del Espíritu.' },
   { code: 'AMO', name: 'Amós', testament: 'AT', genre: 'Profetas Menores', chapters: 9, isAvailable: false, theme: 'Justicia Social', description: 'Denuncia profética contra la opresión y la religión vacía.' },
   { code: 'OBA', name: 'Abdías', testament: 'AT', genre: 'Profetas Menores', chapters: 1, isAvailable: false, theme: 'Soberanía sobre las Naciones', description: 'El libro más breve del AT sobre la justicia de Dios ante la soberbia.' },
-  { code: 'JON', name: 'Jonás', testament: 'AT', genre: 'Profetas Menores', chapters: 4, isAvailable: false, theme: 'Misericordia Universal', description: 'La compasión de Dios que alcanza incluso a Nínive.' },
+  { code: 'JON', name: 'Jonás', testament: 'AT', genre: 'Profetas Menores', chapters: 4, isAvailable: true, theme: 'Misericordia sin Fronteras', description: 'La compasión soberana de Yahvé que alcanza incluso a Nínive.' },
   { code: 'MIC', name: 'Miqueas', testament: 'AT', genre: 'Profetas Menores', chapters: 7, isAvailable: false, theme: 'Justicia, Misericordia y Humildad', description: 'Anuncio del gobernante nacido en Belén y la restauración venidera.' },
   { code: 'NAM', name: 'Nahúm', testament: 'AT', genre: 'Profetas Menores', chapters: 3, isAvailable: false, theme: 'Consuelo ante el Opresor', description: 'Juicio sobre la crueldad imperial de Nínive.' },
   { code: 'HAB', name: 'Habacuc', testament: 'AT', genre: 'Profetas Menores', chapters: 3, isAvailable: false, theme: 'El Justo Vivirá por Fe', description: 'Diálogo sincero con Dios ante la injusticia histórica.' },
@@ -323,7 +323,9 @@ export const OT_BOOKS: BookMeta[] = [
 
 export const ALL_BOOKS: BookMeta[] = [...OT_BOOKS, ...NT_BOOKS];
 
-export const AVAILABLE_BOOKS = NT_BOOKS.filter(b => b.isAvailable);
+export const AVAILABLE_OT_BOOKS = OT_BOOKS.filter((b) => b.isAvailable);
+export const AVAILABLE_NT_BOOKS = NT_BOOKS.filter((b) => b.isAvailable);
+export const AVAILABLE_BOOKS = ALL_BOOKS.filter((b) => b.isAvailable);
 
 export function getBookMeta(code: string): BookMeta | undefined {
   return ALL_BOOKS.find(b => b.code.toUpperCase() === code.toUpperCase());

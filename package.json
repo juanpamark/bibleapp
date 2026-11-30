@@ -14,7 +14,10 @@
     "translate:pilot": "tsx scripts/translate-book.ts data/2JN.json",
     "translate:mat": "tsx scripts/translate-book.ts data/MAT.json",
     "insert:gal": "tsx scripts/insert-translated.ts data/GAL_translated.json",
-    "insert:act": "tsx scripts/insert-translated.ts data/ACT_ch1-3_translated.json"
+    "insert:act": "tsx scripts/insert-translated.ts data/ACT_ch1-3_translated.json",
+    "download:ot": "tsx scripts/download-oshb.ts",
+    "verify:ot": "tsx scripts/verify-ot-book.ts",
+    "translate:ot": "tsx scripts/translate-ot-book.ts"
   },
   "keywords": [],
   "author": "",

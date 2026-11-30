@@ -67,7 +67,7 @@ import {
   OfflineDownloadProgress,
 } from '@/lib/offline-bible';
 import { getHighlightSwatch } from '@/lib/highlights';
-import { getBookMeta } from '@/lib/constants';
+import { AVAILABLE_BOOKS, getBookMeta } from '@/lib/constants';
 import { shareBibleApp } from '@/lib/share';
 import TopHeader from '@/components/TopHeader';
 import TranslationModal from '@/components/TranslationModal';
@@ -473,7 +473,7 @@ export default function PerfilPage() {
   };
 
   const isOfflineComplete = Boolean(
-    offlineMeta.completedAt && offlineMeta.downloadedBooks.length >= 27
+    offlineMeta.completedAt && offlineMeta.downloadedBooks.length >= AVAILABLE_BOOKS.length
   );
 
   return (
@@ -996,12 +996,12 @@ export default function PerfilPage() {
                 <div className="flex items-start justify-between gap-3">
                   <div className="space-y-1">
                     <p className="text-sm font-semibold text-on-surface">
-                      Nuevo Testamento completo offline
+                      Biblia TDO completa offline
                     </p>
                     <p className="text-xs text-on-surface-variant leading-relaxed">
                       {isOfflineComplete
                         ? `Listo sin internet · ${offlineMeta.totalChapters} capítulos y notas guardados en este dispositivo.`
-                        : 'Guarda los 27 libros y sus notas del original (~4 MB) para leer y buscar en avión o zonas sin señal.'}
+                        : `Guarda los ${AVAILABLE_BOOKS.length} libros disponibles y sus notas del original para leer y buscar sin señal.`}
                     </p>
                   </div>
 
@@ -1046,7 +1046,7 @@ export default function PerfilPage() {
                       <span>
                         {isOfflineComplete
                           ? 'Actualizar copia offline'
-                          : 'Descargar Nuevo Testamento'}
+                          : 'Descargar Biblia offline'}
                       </span>
                     </button>
                   )}

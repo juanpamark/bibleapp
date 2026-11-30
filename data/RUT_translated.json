@@ -1,0 +1,682 @@
+[
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 1,
+    "greek_text": "וַיְהִ֗י בִּימֵי֙ שְׁפֹ֣ט הַשֹּׁפְטִ֔ים וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨לֶךְ אִ֜ישׁ מִבֵּ֧ית לֶ֣חֶם יְהוּדָ֗ה לָגוּר֙ בִּשְׂדֵ֣י מוֹאָ֔ב ה֥וּא וְאִשְׁתּ֖וֹ וּשְׁנֵ֥י בָנָֽיו׃",
+    "translation": "En los días en que gobernaban los jueces, hubo hambre en la tierra; entonces un hombre de Belén de Judá se fue a residir como forastero en los campos de Moab, él con su esposa y sus dos hijos.",
+    "translation_notes": "Apertura narrativa e ironía geográfica: La doble fórmula macrosintáctica con *wayyiqtol* וַיְהִי (*wayehî*) enmarca la época premonárquica mediante la figura etimológica שְׁפֹט הַשֹּׁפְטִים (*šefōṭ haššōfeṭîm*, infinitivo constructo Qal + participio activo Qal de שׁפט, «gobernar / ejercer liderazgo liberador y judicial», no solo judicatura). El narrador traza una aguda paradoja entre רָעָב (*rāʿāb*, «hambruna») y בֵּית לֶחֶם (*Bêt Leḥem*, «Casa del Pan»). El infinitivo Qal לָגוּר (*lāḡûr*, de גּוּר) indica el estatus jurídico precario del *gēr* (forastero residente temporal sin propiedad hereditaria) en la cadena constructa שְׂדֵי מוֹאָב (*śedê Môʾāb*, «los campos / la altiplanicie agrícola de Moab», al oriente del mar Muerto)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 2,
+    "greek_text": "וְשֵׁ֣ם הָאִ֣ישׁ אֱֽלִימֶ֡לֶךְ וְשֵׁם֩ אִשְׁתּ֨וֹ נָעֳמִ֜י וְשֵׁ֥ם שְׁנֵֽי־בָנָ֣יו ׀ מַחְל֤וֹן וְכִלְיוֹן֙ אֶפְרָתִ֔ים מִבֵּ֥ית לֶ֖חֶם יְהוּדָ֑ה וַיָּבֹ֥אוּ שְׂדֵי־מוֹאָ֖ב וַיִּֽהְיוּ־שָֽׁם׃",
+    "translation": "El hombre se llamaba Elimelec, su esposa se llamaba Noemí, y sus dos hijos se llamaban Mahlón y Quelión; eran efrateos de Belén de Judá. Llegaron a los campos de Moab y se quedaron allí.",
+    "translation_notes": "Onomástica simbólica y trasfondo clánico: Serie de cláusulas nominales circunstanciales (וְשֵׁם הָאִישׁ, *wešēm hāʾîš*) que presentan nombres de densa carga literaria: אֱלִימֶלֶךְ (*ʾĔlîmelek*, «Mi Dios es Rey», programático en la era de los jueces cuando «no había rey en Israel», Jue 21:25), נָעֳמִי (*Nāʿomî*, «placentera / dulzura mía», de la raíz נעם), מַחְלוֹן (*Maḥlôn*, vinculado a חלה, «enfermedad / debilidad») y כִּלְיוֹן (*Kilyôn*, vinculado a כלה, «consunción / desfallecimiento»), presagiando su desenlace fatal. El gentilicio אֶפְרָתִים (*ʾefrātîm*, «efrateos») señala pertenencia a un clan prominente asentado en Belén-Efrata (cf. Gn 35:19; 1S 17:12; Miq 5:1). La secuencia verbal pasa del movimiento puntual וַיָּבֹאוּ (*wayyābōʾû*, «llegaron») a la permanencia durativa וַיִּהְיוּ־שָׁם (*wayyihyû-šām*, «y estuvieron allí»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 3,
+    "greek_text": "וַיָּ֥מָת אֱלִימֶ֖לֶךְ אִ֣ישׁ נָעֳמִ֑י וַתִּשָּׁאֵ֥ר הִ֖יא וּשְׁנֵ֥י בָנֶֽיהָ׃",
+    "translation": "Murió entonces Elimelec, esposo de Noemí, y quedó ella con sus dos hijos.",
+    "translation_notes": "Desplazamiento del foco narrativo hacia Noemí: Tras וַיָּמָת (*wayyāmot*, Qal *wayyiqtol* 3ms de מות), el patriarca pasa a definirse en relación con su viuda mediante la cadena constructa אִישׁ נָעֳמִי (*ʾîš Nāʿomî*, «esposo de Noemí»). El verbo וַתִּשָּׁאֵר (*wattiššāʾēr*, Niphal *wayyiqtol* 3fs de שׁאר, «quedar como remanente / quedar sola») concuerda en singular con el pronombre independiente הִיא (*hîʾ*) antes del sujeto compuesto, situando a Noemí en el centro dramático del desamparo."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 4,
+    "greek_text": "וַיִּשְׂא֣וּ לָהֶ֗ם נָשִׁים֙ מֹֽאֲבִיּ֔וֹת שֵׁ֤ם הָֽאַחַת֙ עָרְפָּ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית ר֑וּת וַיֵּ֥שְׁבוּ שָׁ֖ם כְּעֶ֥שֶׂר שָׁנִֽים׃",
+    "translation": "Ellos tomaron para sí esposas moabitas: una se llamaba Orfa y la segunda se llamaba Rut; y habitaron allí unos diez años.",
+    "translation_notes": "Matrimonios mixtos en Moab y asentamiento prolongado: La locución וַיִּשְׂאוּ לָהֶם נָשִׁים (*wayyiśʾû lāhem nāšîm*, Qal *wayyiqtol* de נשׂא con dativo ético, lit. «alzaron/tomaron para sí mujeres», en lugar del giro clásico לָקַח אִשָּׁה de 4:13; cf. Jue 21:23; Esd 9:2) marca el arraigo de los hijos en tierra extranjera, creando tensión con la exclusión deuteronómica de Moab (Dt 23:4, interpretada en la tradición halájica como referida a los varones moabitas, no a las mujeres). Los nombres moabitas עָרְפָּה (*ʿOrpâ*, asociado literariamente en el midrás con עֹרֶף, «nuca/espalda», anticipando su partida) y רוּת (*Rût*, vinculado probablemente a רְעוּת, «compañera/amiga», o רוה, «saciar») introducen el contraste femenino del capítulo. El paso de גּוּר (v. 1) a וַיֵּשְׁבוּ (*wayyēšebû*, Qal de ישׁב, «se establecieron») durante כְּעֶשֶׂר שָׁנִים (*keʿeśer šānîm*, «unos diez años») subraya una década entera de esterilidad."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 5,
+    "greek_text": "וַיָּמ֥וּתוּ גַם־שְׁנֵיהֶ֖ם מַחְל֣וֹן וְכִלְי֑וֹן וַתִּשָּׁאֵר֙ הָֽאִשָּׁ֔ה מִשְּׁנֵ֥י יְלָדֶ֖יהָ וּמֵאִישָֽׁהּ׃",
+    "translation": "Murieron también los dos, Mahlón y Quelión, y así la mujer quedó privada de sus dos hijos y de su esposo.",
+    "translation_notes": "Despojo total de la viuda en el Antiguo Cercano Oriente: Se repite el Niphal וַתִּשָּׁאֵר (*wattiššāʾēr*, cf. v. 3), ahora regido por la preposición מִן con valor privativo (מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָׁהּ, «desprovista de sus dos hijos y de su esposo»). Con exquisita sensibilidad literaria, el texto omite el nombre «Noemí» («placentera») para llamarla simplemente הָאִשָּׁה (*hāʾiššâ*, «la mujer»), y reemplaza בָּנֶיהָ («sus hijos», v. 3) por יְלָדֶיהָ (*yelādêhā*, de יֶלֶד, «sus niños / muchachos»), evocando la ternura materna herida y la vulnerabilidad jurídica absoluta de una mujer sin marido ni descendencia masculina."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 6,
+    "greek_text": "וַתָּ֤קָם הִיא֙ וְכַלֹּתֶ֔יהָ וַתָּ֖שָׁב מִשְּׂדֵ֣י מוֹאָ֑ב כִּ֤י שָֽׁמְעָה֙ בִּשְׂדֵ֣ה מוֹאָ֔ב כִּֽי־פָקַ֤ד יְהוָה֙ אֶת־עַמּ֔וֹ לָתֵ֥ת לָהֶ֖ם לָֽחֶם׃",
+    "translation": "Entonces se levantó ella con sus nueras para regresar de los campos de Moab, porque había oído en el campo de Moab que Yahvé había visitado con favor a su pueblo para darles pan.",
+    "translation_notes": "Intervención providencial de Yahvé y el verbo clave *šûb*: El giro incoativo וַתָּקָם ... וַתָּשָׁב (*wattāqom ... wattāšob*, Qal *wayyiqtol* de קום y שׁוב) inaugura el *Leitwort* teológico y espacial del capítulo: שׁוּב (*šûb*, «volver / regresar / convertirse», 12 veces en el cap. 1). El motor del retorno es que פָּקַד יְהוָה אֶת־עַמּוֹ (*pāqad Yahwê ʾet-ʿammô*): el verbo פָּקַד (*pāqad*, Qal perfecto 3ms) denota la visitación soberana y compasiva de Dios que interviene en la historia para socorrer a los suyos (cf. Gn 21:1; 50:24; Éx 4:31), aquí לָתֵת לָהֶם לָחֶם (*lātēt lāhem lāḥem*, «para darles pan»), restaurando la identidad de Belén como «Casa del Pan». Nótese la alternancia estilística entre el plural מִשְּׂדֵי מוֹאָב y el singular colectivo בִּשְׂדֵה מוֹאָב."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 7,
+    "greek_text": "וַתֵּצֵ֗א מִן־הַמָּקוֹם֙ אֲשֶׁ֣ר הָיְתָה־שָׁ֔מָּה וּשְׁתֵּ֥י כַלֹּתֶ֖יהָ עִמָּ֑הּ וַתֵּלַ֣כְנָה בַדֶּ֔רֶךְ לָשׁ֖וּב אֶל־אֶ֥רֶץ יְהוּדָֽה׃",
+    "translation": "Salió, pues, del lugar donde había estado, y sus dos nueras con ella; y emprendieron el camino para regresar a la tierra de Judá.",
+    "translation_notes": "En la encrucijada fronteriza: El singular inicial וַתֵּצֵא (*wattēṣēʾ*, Qal *wayyiqtol* 3fs de יצא) mantiene a Noemí como sujeto rector acompañada circunstancialmente por וּשְׁתֵּי כַלֹּתֶיהָ עִמָּהּ (*ûšetê kallōtêhā ʿimmāh*), pero al tomar la ruta cambia al plural femenino 3fp וַתֵּלַכְנָה (*wattēlaknâ*, de הלך). En אֲשֶׁר הָיְתָה־שָׁמָּה (*ʾăšer hāyetâ-šāmmâ*), el adverbio שָׁמָּה conserva el *hēʾ* locativo arcaico con sentido estático («allí»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 8,
+    "greek_text": "וַתֹּ֤אמֶר נָעֳמִי֙ לִשְׁתֵּ֣י כַלֹּתֶ֔יהָ לֵ֣כְנָה שֹּׁ֔בְנָה אִשָּׁ֖ה לְבֵ֣ית אִמָּ֑הּ יַ֣עַשׂ יְהוָ֤ה עִמָּכֶם֙ חֶ֔סֶד כַּאֲשֶׁ֧ר עֲשִׂיתֶ֛ם עִם־הַמֵּתִ֖ים וְעִמָּדִֽי׃",
+    "translation": "Pero Noemí dijo a sus dos nueras: «Vayan, regresen cada una a la casa de su madre. Que Yahvé les muestre amor leal, así como ustedes lo mostraron con los que murieron y conmigo.",
+    "translation_notes": "Variante Ketiv/Qere, «la casa de la madre» y la teología del *ḥesed*: Los imperativos Qal 2fp yuxtapuestos לֵכְנָה שֹּׁבְנָה (*lēknâ šōbnâ*, con *dāḡēš* conjuntivo en שֹּׁבְנָה) instan a desandar el camino. Es notable la expresión לְבֵית אִמָּהּ (*lebêt ʾimmāh*, «a la casa de su madre» en vez del habitual בֵּית אָב patriarcal), atestiguada en el hebreo bíblico específicamente en contextos de cortejo y concertación matrimonial femenina (Gn 24:28; Cnt 3:4; 8:2). Nota textual masorética: el *Ketiv* lee יעשה (forma plena de *yiqtol*, *yaʿăśeh*), mientras que el *Qere* vocaliza יַעַשׂ (*yaʿaś*, Qal yusivo apocopado 3ms de עשׂה), explicitando la plegaria optativa. El sustantivo חֶסֶד (*ḥesed*, «amor leal, bondad solidaria y fiel de alianza») constituye el eje ético-teológico de toda la obra. En עִמָּכֶם (*ʿimmākem*) y עֲשִׂיתֶם (*ʿăśîtem*) aparecen desinencias masculinas plurales referidas a mujeres, rasgo de neutralización de género frecuente en Rut."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 9,
+    "greek_text": "יִתֵּ֤ן יְהוָה֙ לָכֶ֔ם וּמְצֶ֣אןָ מְנוּחָ֔ה אִשָּׁ֖ה בֵּ֣ית אִישָׁ֑הּ וַתִּשַּׁ֣ק לָהֶ֔ן וַתִּשֶּׂ֥אנָה קוֹלָ֖ן וַתִּבְכֶּֽינָה׃",
+    "translation": "Que Yahvé les conceda hallar descanso, cada una en la casa de su esposo». Luego las besó, pero ellas alzaron la voz y lloraron,",
+    "translation_notes": "El ideal de *menûḥâ* y el llanto de despedida: La construcción optativa יִתֵּן יְהוָה לָכֶם (*yittēn Yahwê lākem*, Qal *yiqtol* con valor yusivo) va seguida de *waw* + imperativo 2fp וּמְצֶאןָ (*ûmeṣeʾnā*, grafía defectiva sin *hēʾ* final de מצא), sintaxis clásica que expresa finalidad o consecuencia tras un yusivo («para que hallen»). El término מְנוּחָה (*menûḥâ*, de נוח, «descanso, estabilidad, refugio seguro», retomado por מָנוֹחַ *mānôaḥ* en 3:1) designa la protección jurídica y económica que el matrimonio brindaba a la mujer desamparada en la antigüedad; בֵּית אִישָׁהּ (*bêt ʾîšāh*) funciona como acusativo adverbial de lugar («en casa de su [nuevo] marido»). El relato cierra la escena con la fórmula idiomática de duelo וַתִּשֶּׂאנָה קוֹלָן וַתִּבְכֶּינָה (*wattiśśeʾnâ qôlān wattibkeynâ*, «alzaron su voz y lloraron», con sufijo 3fp arcaico -ān)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 10,
+    "greek_text": "וַתֹּאמַ֖רְנָה־לָּ֑הּ כִּי־אִתָּ֥ךְ נָשׁ֖וּב לְעַמֵּֽךְ׃",
+    "translation": "y le dijeron: «¡No! Nosotras regresaremos contigo a tu pueblo».",
+    "translation_notes": "Partícula adversativa enfática y orden focalizado: En discurso directo tras una reacción implícita de negativa, כִּי (*kî*) posee fuerza adversativa-aseverativa («¡No, sino que...! / ¡De ningún modo, pues...!», cf. Gn 18:15; 1S 2:16). La anteposición preverbal de אִתָּךְ (*ʾittāk*, «contigo») delante de נָשׁוּב (*nāšûb*, Qal imperfecto 1cp de שׁוב) focaliza la adhesión personal a Noemí: aunque sean moabitas que jamás han pisado Judá, asumen el verbo de Noemí («regresaremos») para vincular su destino a לְעַמֵּךְ (*leʿammēk*, «a tu pueblo»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 11,
+    "greek_text": "וַתֹּ֤אמֶר נָעֳמִי֙ שֹׁ֣בְנָה בְנֹתַ֔י לָ֥מָּה תֵלַ֖כְנָה עִמִּ֑י הַֽעֽוֹד־לִ֤י בָנִים֙ בְּֽמֵעַ֔י וְהָי֥וּ לָכֶ֖ם לַאֲנָשִֽׁים׃",
+    "translation": "Pero Noemí respondió: «Regresen, hijas mías. ¿Por qué habrían de venir conmigo? ¿Acaso tengo todavía hijos en mis entrañas que puedan llegar a ser sus esposos?",
+    "translation_notes": "Argumento jurídico desde la costumbre del levirato: Noemí apela afectuosamente a sus nueras como בְּנֹתַי (*benōtay*, «hijas mías») y formula una doble pregunta retórica introducida por לָמָּה (*lāmmâ*) y la partícula interrogativa הֲ en הַעוֹד־לִי בָנִים בְּמֵעַי (*haʿôd-lî bānîm bemēʿay*, «¿acaso hay aún para mí hijos en mis entrañas?»), seguida del *weqatal* consecutivo-potencial וְהָיוּ לָכֶם לַאֲנָשִׁים (*wehāyû lākem laʾănāšîm*, «de modo que lleguen a serles por maridos»). El razonamiento presupone la institución del matrimonio de levirato (*yibbûm*, Dt 25:5–10; cf. Gn 38:8–11), según la cual un hermano superviviente debía desposar a la viuda sin hijos del difunto para perpetuar su nombre."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 12,
+    "greek_text": "שֹׁ֤בְנָה בְנֹתַי֙ לֵ֔כְןָ כִּ֥י זָקַ֖נְתִּי מִהְי֣וֹת לְאִ֑ישׁ כִּ֤י אָמַ֨רְתִּי֙ יֶשׁ־לִ֣י תִקְוָ֔ה גַּ֣ם הָיִ֤יתִי הַלַּ֨יְלָה֙ לְאִ֔ישׁ וְגַ֖ם יָלַ֥דְתִּי בָנִֽים׃",
+    "translation": "Regresen, hijas mías, váyanse, porque ya soy demasiado anciana para casarme. Y aun si dijera: “Todavía tengo esperanza”, e incluso si esta misma noche estuviera con un hombre y aun llegara a dar a luz hijos,",
+    "translation_notes": "Quiasmo imperativo e hipótesis concesiva extrema: Los imperativos שֹׁבְנָה בְנֹתַי לֵכְןָ (*šōbnâ benōtay lēknā*, con grafía defectiva לֵכְןָ) invierten en quiasmo el orden del v. 8 (לֵכְנָה שֹּׁבְנָה). La construcción זָקַנְתִּי מִהְיוֹת לְאִישׁ (*zāqantî mihyôt leʾîš*) emplea מִן comparativo-exclusivo ante infinitivo constructo («demasiado anciana para pertenecer a varón»). Sigue una prótasis hipotética irreal escalonada mediante כִּי אָמַרְתִּי (*kî ʾāmartî*, «aun si yo dijera») y el doble גַּם ... וְגַם (*gam hāyîtî hallaylâ leʾîš wegam yāladtî bānîm*), cuya apódosis desemboca en el v. 13."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 13,
+    "greek_text": "הֲלָהֵ֣ן ׀ תְּשַׂבֵּ֗רְנָה עַ֚ד אֲשֶׁ֣ר יִגְדָּ֔לוּ הֲלָהֵן֙ תֵּֽעָגֵ֔נָה לְבִלְתִּ֖י הֱי֣וֹת לְאִ֑ישׁ אַ֣ל בְּנֹתַ֗י כִּֽי־מַר־לִ֤י מְאֹד֙ מִכֶּ֔ם כִּֽי־יָצְאָ֥ה בִ֖י יַד־יְהוָֽה׃",
+    "translation": "¿esperarían ustedes por ellos hasta que crecieran? ¿Se quedarían por eso atadas, absteniéndose de casarse? ¡No, hijas mías! Pues mi amargura es mucho mayor que la de ustedes, porque la mano de Yahvé se ha vuelto contra mí».",
+    "translation_notes": "El *hapax* *tēʿāḡēnâ*, la partícula *hălāhēn* y la teología de la aflicción: La doble interrogación הֲלָהֵן (*hălāhēn*) ha recibido dos análisis filológicos clásicos: 1) הֲ + preposición לְ + pronombre 3fp הֵן usado por enálage de género en lugar de הֵם («¿por ellos?»), o 2) הֲ + conjunción arameizante לָהֵן («¿por tanto / por eso?», cf. Dn 2:6, 9; análisis reflejado en OSHB). Al Piel תְּשַׂבֵּרְנָה (*teśabbērnâ*, de שׂבר, «aguardar con expectación») se suma el célebre *hapax legomenon* Niphal תֵּעָגֵנָה (*tēʿāḡēnâ*, de עגן, «quedar recluida / atada sin poder contraer nupcias»), origen del término técnico rabínico *ʿăgûnâ* (עֲגוּנָה, esposa impedida legalmente de volver a casarse). En כִּי־מַר־לִי מְאֹד מִכֶּם (*kî-mar-lî meʾōd mikkem*), la preposición מִן admite valor comparativo («es mucho más amargo para mí que para ustedes») o causal («por causa de ustedes»), fundamentado en que יָצְאָה בִי יַד־יְהוָה (*yāṣeʾâ bî yad-Yahwê*, «ha salido contra mí la mano de Yahvé», antropomorfismo de juicio o calamidad soberana; cf. Jue 2:15)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 14,
+    "greek_text": "וַתִּשֶּׂ֣נָה קוֹלָ֔ן וַתִּבְכֶּ֖ינָה ע֑וֹד וַתִּשַּׁ֤ק עָרְפָּה֙ לַחֲמוֹתָ֔הּ וְר֖וּת דָּ֥בְקָה בָּֽהּ׃",
+    "translation": "Ellas alzaron otra vez la voz y volvieron a llorar. Entonces Orfa besó a su suegra, pero Rut se aferró a ella.",
+    "translation_notes": "Bifurcación de caminos y el verbo de alianza *dābaq*: Frente a la secuencia narrativa en *wayyiqtol* וַתִּשַּׁק עָרְפָּה לַחֲמוֹתָהּ (*wattiššaq ʿOrpâ laḥămôtāh*, «y besó Orfa a su suegra», beso de despedida filial sensata y sin reproche por parte del narrador), la cláusula contrastiva antepone el sujeto explícito seguido de perfecto Qal: וְרוּת דָּבְקָה בָּהּ (*weRût dābeqâ bāh*, «pero Rut se adhirió/aferró a ella»). El verbo דָּבַק (*dābaq*) es el término técnico del vínculo indisoluble del matrimonio (Gn 2:24) y de la lealtad pactal exclusiva a Yahvé (Dt 4:4; 10:20; Jos 23:8)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 15,
+    "greek_text": "וַתֹּ֗אמֶר הִנֵּה֙ שָׁ֣בָה יְבִמְתֵּ֔ךְ אֶל־עַמָּ֖הּ וְאֶל־אֱלֹהֶ֑יהָ שׁ֖וּבִי אַחֲרֵ֥י יְבִמְתֵּֽךְ׃",
+    "translation": "Y ella dijo: «Mira, tu cuñada ha regresado a su pueblo y a sus dioses; regresa tú detrás de tu cuñada».",
+    "translation_notes": "Vínculo étnico-religioso antiguo y el término *yebāmâ*: Noemí emplea dos veces el sustantivo técnico יְבִמְתֵּךְ (*yebimtēk*, «tu concuñada / cuñada de levirato», femenino de יָבָם, atestiguado en la Biblia Hebrea únicamente aquí y en la ley de levirato de Dt 25:7, 9). En la cosmovisión del Antiguo Cercano Oriente, territorio, pueblo y deidad tutelar formaban una unidad inseparable (cf. Jue 11:24; 1S 26:19): regresar a Moab implicaba volver אֶל־עַמָּהּ וְאֶל־אֱלֹהֶיהָ (*ʾel-ʿammāh weʾel-ʾĕlōhêhā*, «a su pueblo y a sus dioses» —o «a su dios», Quemós, deidad nacional moabita, Nm 21:29; 1R 11:7)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 16,
+    "greek_text": "וַתֹּ֤אמֶר רוּת֙ אַל־תִּפְגְּעִי־בִ֔י לְעָזְבֵ֖ךְ לָשׁ֣וּב מֵאַחֲרָ֑יִךְ כִּ֠י אֶל־אֲשֶׁ֨ר תֵּלְכִ֜י אֵלֵ֗ךְ וּבַאֲשֶׁ֤ר תָּלִ֨ינִי֙ אָלִ֔ין עַמֵּ֣ךְ עַמִּ֔י וֵאלֹהַ֖יִךְ אֱלֹהָֽי׃",
+    "translation": "Pero Rut respondió: «No me insistas en que te deje y me aparte de ti; porque adonde tú vayas, yo iré, y donde tú mores, moraré yo. Tu pueblo será mi pueblo, y tu Dios será mi Dios.",
+    "translation_notes": "Confesión de adhesión pactual y conversión a Israel: El yusivo negado אַל־תִּפְגְּעִי־בִי (*ʾal-tifgeʿî-bî*, Qal de פגע + בְּ, lit. «no topes/presiones contra mí», esto es, «no me ruegues con insistencia», cf. Jer 7:16) abre un poema solemne de fidelidad escalonada. Los pares verbales en *yiqtol* תֵּלְכִי אֵלֵךְ (*tēlekî ʾēlēk*, de הלך) y תָּלִינִי אָלִין (*tālînî ʾālîn*, de לון, «pernoctar / alojarse») conducen al clímax de dos cláusulas nominales puras de dos palabras cada una: עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי (*ʿammēk ʿammî wēʾlōhayik ʾĕlōhāy*). Con esta fórmula concisa —inverso exacto del retorno de Orfa en el v. 15 y eco de la fórmula de la alianza sinaítica—, la extranjera moabita abraza irrevocablemente la comunidad y el Dios de Israel."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 17,
+    "greek_text": "בַּאֲשֶׁ֤ר תָּמ֨וּתִי֙ אָמ֔וּת וְשָׁ֖ם אֶקָּבֵ֑ר כֹּה֩ יַעֲשֶׂ֨ה יְהוָ֥ה לִי֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י הַמָּ֔וֶת יַפְרִ֖יד בֵּינִ֥י וּבֵינֵֽךְ׃",
+    "translation": "Donde tú mueras, yo moriré, y allí seré sepultada. ¡Así me haga Yahvé, y aun me añada, si otra cosa que no sea la muerte nos separa a ti y a mí!».",
+    "translation_notes": "Solidaridad más allá de la muerte y juramento en nombre de Yahvé: La promesa וְשָׁם אֶקָּבֵר (*wešām ʾeqqābēr*, Niphal imperfecto 1cs de קבר) trasciende incluso el fallecimiento, pues ser enterrada en el sepulcro familiar judaita implicaba renunciar para siempre a la patria ancestral y sellar su pertenencia definitiva al linaje de Noemí. Asombrosamente, una mujer moabita pronuncia la fórmula clásica israelita de juramento imprecatorio —frecuente en Samuel-Reyes (1S 3:17; 14:44; 2S 3:35)— invocando directamente el Tetragrámaton: כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף (*kōh yaʿăśeh Yahwê lî wekōh yōsîf*, Qal de עשׂה + Hiphil apocopado/imperfecto de יסף). La partícula כִּי (*kî*) introduce el contenido jurado con focalización restrictiva sobre הַמָּוֶת (*hammāwet*, «solo la muerte») ante el Hiphil יַפְרִיד (*yafrîd*, de פרד, «separar»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 18,
+    "greek_text": "וַתֵּ֕רֶא כִּֽי־מִתְאַמֶּ֥צֶת הִ֖יא לָלֶ֣כֶת אִתָּ֑הּ וַתֶּחְדַּ֖ל לְדַבֵּ֥ר אֵלֶֽיהָ׃",
+    "translation": "Al ver que ella estaba firmemente decidida a ir con ella, dejó de hablarle.",
+    "translation_notes": "Resolución inquebrantable de Rut y silencio de Noemí: El participio femenino singular Hitpael מִתְאַמֶּצֶת (*mitʾammeṣet*, de אמץ, «fortaleciéndose a sí misma / obstinadamente resuelta») retrata una determinación interior inamovible. La respuesta de Noemí, וַתֶּחְדַּל לְדַבֵּר אֵלֶיהָ (*watteḥdal ledabbēr ʾēlêhā*, Qal de חדל + infinitivo Piel de דבר, «cesó de hablarle»), encierra un silencio elocuente: abrumada por su propio duelo, Noemí capitula sin expresar aún gratitud explícita."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 19,
+    "greek_text": "וַתֵּלַ֣כְנָה שְׁתֵּיהֶ֔ם עַד־בֹּאָ֖נָה בֵּ֣ית לָ֑חֶם וַיְהִ֗י כְּבֹאָ֨נָה֙ בֵּ֣ית לֶ֔חֶם וַתֵּהֹ֤ם כָּל־הָעִיר֙ עֲלֵיהֶ֔ן וַתֹּאמַ֖רְנָה הֲזֹ֥את נָעֳמִֽי׃",
+    "translation": "Caminaron, pues, las dos hasta llegar a Belén; y cuando entraron en Belén, toda la ciudad se conmocionó a causa de ellas, y las mujeres decían: «¿Es esta Noemí?».",
+    "translation_notes": "Morfología femenina arcaica y conmoción en Belén: El texto exhibe rasgos morfológicos notables: שְׁתֵּיהֶם (*šetêhem*, numeral dual femenino con sufijo masculino -hem) seguido dos veces del rarísimo infinitivo constructo בּוֹא con sufijo pronominal 3fp pleno בֹּאָנָה (*bōʾānâ*, «su llegar de ellas»). El verbo וַתֵּהֹם (*wattēhōm*, Niphal *wayyiqtol* 3fs de הום, «agitarse ruidosamente / conmocionarse con murmullo», cf. 1S 4:5; 1R 1:45) pinta el revuelo de una pequeña villa al reconocer a quien partió diez años atrás. El sujeto implícito de וַתֹּאמַרְנָה (*wattōʾmarnâ*, Qal *wayyiqtol* 3fp) son específicamente las mujeres de Belén (coro femenino que cerrará simétricamente el libro en 4:14–17), cuya pregunta הֲזֹאת נָעֳמִי (*hăzōʾt Nāʿomî*) refleja el estrago físico del sufrimiento."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 20,
+    "greek_text": "וַתֹּ֣אמֶר אֲלֵיהֶ֔ן אַל־תִּקְרֶ֥אנָה לִ֖י נָעֳמִ֑י קְרֶ֤אןָ לִי֙ מָרָ֔א כִּי־הֵמַ֥ר שַׁדַּ֛י לִ֖י מְאֹֽד׃",
+    "translation": "Pero ella les respondió: «No me llamen Noemí; llámenme Mara, porque el Todopoderoso me ha llenado de gran amargura.",
+    "translation_notes": "Paronomasia entre *Nāʿomî* y *Mārāʾ*, y el título divino *Šadday*: Frente al yusivo negado 2fp אַל־תִּקְרֶאנָה (*ʾal-tiqreʾnâ*) y el imperativo 2fp קְרֶאןָ (*qereʾnā*, grafía defectiva de קרא), Noemí contrapone etimológicamente su nombre נָעֳמִי (*Nāʿomî*, «placentera / dulzura mía») con מָרָא (*Mārāʾ*, «amarga», escrito con *ʾālef* final de corte arameizante en lugar de *hēʾ* מָרָה), motivándolo con la figura etimológica הֵמַר ... מְאֹד (*hēmar ... meʾōd*, Hiphil perfecto 3ms de מרר, «ha amargado en extremo»). Aparece aquí (y en el v. 21) el arcaico nombre divino שַׁדַּי (*Šadday*, tradicionalmente vertido «el Todopoderoso» vía LXX Παντοκράτωρ y Vulgata *Omnipotens*; en filología semítica vinculado probablemente al acadio *šadû*, «montaña / Señor de la montaña»), predilecto en los diálogos poéticos de Job y en las narraciones patriarcales (Gn 17:1; 28:3; 43:14) para evocar la soberanía insondable de Dios."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 21,
+    "greek_text": "אֲנִי֙ מְלֵאָ֣ה הָלַ֔כְתִּי וְרֵיקָ֖ם הֱשִׁיבַ֣נִי יְהוָ֑ה לָ֣מָּה תִקְרֶ֤אנָה לִי֙ נָעֳמִ֔י וַֽיהוָה֙ עָ֣נָה בִ֔י וְשַׁדַּ֖י הֵ֥רַֽע לִֽי׃",
+    "translation": "Yo me fui llena, pero con las manos vacías me ha hecho regresar Yahvé. ¿Por qué me llaman Noemí, cuando Yahvé ha testificado contra mí y el Todopoderoso me ha traído aflicción?».",
+    "translation_notes": "Antítesis entre plenitud y vacío, y lenguaje forense: Mediante un quiasmo enfático, אֲנִי מְלֵאָה הָלַכְתִּי (*ʾănî melēʾâ hālaktî*, «yo llena me fui», con esposo y dos hijos pese a la hambruna) choca con וְרֵיקָם הֱשִׁיבַנִי יְהוָה (*werêqām hĕšîbanî Yahwê*, adverbio רֵיקָם «vacía» antepuesto al Hiphil causativo perfecto 3ms + sufijo 1cs de שׁוב). Hay una sutil ironía dramática: Noemí se declara «vacía» estando a su lado Rut, quien colmará ese vacío (cf. רֵיקָם en 3:17 y «mejor que siete hijos» en 4:15). El paralelismo sinonímico final empareja יְהוָה y שַׁדַּי (*Šadday*): עָנָה בִי (*ʿānâ bî*, Qal perfecto de ענה I + בְּ, modismo jurídico «testificar en contra de / pronunciar fallo adverso», cf. Éx 20:16; Job 16:8; aunque versiones antiguas lo leyeron desde ענה II «humillar») y הֵרַע לִי (*hēraʿ lî*, Hiphil perfecto de רעע, «causar calamidad / aflicción»), confesando sin dualismo que toda su historia permanece bajo la mano soberana de Dios."
+  },
+  {
+    "book": "RUT",
+    "chapter": 1,
+    "verse": 22,
+    "greek_text": "וַתָּ֣שָׁב נָעֳמִ֗י וְר֨וּת הַמּוֹאֲבִיָּ֤ה כַלָּתָהּ֙ עִמָּ֔הּ הַשָּׁ֖בָה מִשְּׂדֵ֣י מוֹאָ֑ב וְהֵ֗מָּה בָּ֚אוּ בֵּ֣ית לֶ֔חֶם בִּתְחִלַּ֖ת קְצִ֥יר שְׂעֹרִֽים׃",
+    "translation": "Así regresó Noemí, y con ella su nuera Rut la moabita, quien volvió de los campos de Moab; y llegaron a Belén al comienzo de la siega de la cebada.",
+    "translation_notes": "Cierre estructural por inclusión y nota estacional de esperanza: El versículo recapitula el retorno con triple resonancia de שׁוּב y בּוֹא. En הַשָּׁבָה (*haššābâ*), la acentuación masorética paroxítona (*milʿêl* sobre la primera sílaba שָׁ) demuestra que no es participio (que sería oxítono הַשָּׁבָה), sino Qal perfecto 3fs precedido del artículo הַ con función de pronombre relativo arcaizante («la que regresó», construcción característica de Rut: cf. 2:6; 4:3; Joüon-Muraoka §145e). La yuxtaposición רוּת הַמּוֹאֲבִיָּה כַלָּתָהּ (*Rût hammôʾăbîyâ kallātāh*) subraya simultáneamente su extranjería étnica y su vínculo familiar legítimo. La indicación cronológica בִּתְחִלַּת קְצִיר שְׂעֹרִים (*bitḥillat qeṣîr śeʿōrîm*, «al comienzo de la siega de la cebada», mes de Nisán / marzo-abril, coincidente con la Pascua y la gavilla de las primicias, Lv 23:10) revierte luminosamente la hambruna inicial (1:1) y abre el escenario agrícola del capítulo 2."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 1,
+    "greek_text": "וּֽלְנָעֳמִ֞י מוֹדַ֣ע לְאִישָׁ֗הּ אִ֚ישׁ גִּבּ֣וֹר חַ֔יִל מִמִּשְׁפַּ֖חַת אֱלִימֶ֑לֶךְ וּשְׁמ֖וֹ בֹּֽעַז׃",
+    "translation": "Tenía Noemí, por parte de su esposo, un pariente, hombre prominente y de noble carácter, del clan de Elimelec, que se llamaba Booz.",
+    "translation_notes": "Variante Ketiv/Qere y presentación de Booz como *ʾîš gibbôr ḥayil*: Nota textual masorética: el *Ketiv* escribe מידע (*meyuddāʿ*, participio Pual sustantivado de ידע, «conocido cercano / allegado familiar», cf. Sal 31:12; 55:14), mientras que el *Qere* vocaliza מוֹדַע (*môdaʿ*, sustantivo abstracto usado por metonimia concreta, «pariente por afinidad», cf. מֹדַעְתָּנוּ en 3:2 y Pr 7:4). La expresión אִישׁ גִּבּוֹר חַיִל (*ʾîš gibbôr ḥayil*) trasciende aquí el sentido bélico («guerrero valeroso») para denotar en el ámbito civil solvencia patrimonial, prestigio comunitario e integridad moral («hombre prominente y de noble carácter»; cf. 1S 9:1), anticipando simétricamente el título אֵשֶׁת חַיִל (*ʾēšet ḥayil*) otorgado a Rut en 3:11. Pertenece a la מִשְׁפַּחַת אֱלִימֶלֶךְ (*mišpaḥat ʾĔlîmelek*, «clan de Elimelec»), unidad agnática donde regía el deber solidario del *gōʾēl*. El nombre בֹּעַז (*Bōʿaz*, también nombre de una columna del templo en 1R 7:21) evoca fortaleza y firmeza («en él hay vigor»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 2,
+    "greek_text": "וַתֹּאמֶר֩ ר֨וּת הַמּוֹאֲבִיָּ֜ה אֶֽל־נָעֳמִ֗י אֵֽלְכָה־נָּ֤א הַשָּׂדֶה֙ וַאֲלַקֳטָּ֣ה בַשִׁבֳּלִ֔ים אַחַ֕ר אֲשֶׁ֥ר אֶמְצָא־חֵ֖ן בְּעֵינָ֑יו וַתֹּ֥אמֶר לָ֖הּ לְכִ֥י בִתִּֽי׃",
+    "translation": "Rut la moabita dijo a Noemí: «Permíteme ir al campo a recoger espigas detrás de aquel ante cuyos ojos halle favor». Y ella le respondió: «Ve, hija mía».",
+    "translation_notes": "Iniciativa de Rut y legislación mosaica de la rebusca: La cadena de dos cohortativos 1cs suavizados por la partícula precativa נָא —אֵלְכָה־נָּא (*ʾēlekâ-nnāʾ*, Qal de הלך) y וַאֲלַקֳטָּה (*waʾălaqqŏṭâ*, Piel de לקט, con *qāmeṣ ḥāṭûf* y *dāḡēš* eufónico)— expresa cortesía filial e iniciativa diligente. El derecho de espigar o rebuscar (לָקַט, *lāqaṭ*) tras los segadores estaba garantizado por la Torá como red de protección social para el pobre, el huérfano, la viuda y el extranjero residente o *gēr* (Lv 19:9–10; 23:22; Dt 24:19). Sin embargo, en la turbulenta época de los jueces y siendo mujer moabita sin protector varón, Rut sabe que depende de מָצָא חֵן בְּעֵינָיו (*māṣāʾ ḥēn beʿênāyw*, «hallar favor/gracia ante sus ojos»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 3,
+    "greek_text": "וַתֵּ֤לֶךְ וַתָּבוֹא֙ וַתְּלַקֵּ֣ט בַּשָּׂדֶ֔ה אַחֲרֵ֖י הַקֹּצְרִ֑ים וַיִּ֣קֶר מִקְרֶ֔הָ חֶלְקַ֤ת הַשָּׂדֶה֙ לְבֹ֔עַז אֲשֶׁ֖ר מִמִּשְׁפַּ֥חַת אֱלִימֶֽלֶךְ׃",
+    "translation": "Fue, pues, y al llegar se puso a espigar en el campo detrás de los segadores; y dio la casualidad de que aquella parcela del campo pertenecía a Booz, el del clan de Elimelec.",
+    "translation_notes": "Providencia oculta tras la ironía de *wayyiqer miqrehā*: Tras la tríada narrativa rápida וַתֵּלֶךְ וַתָּבוֹא וַתְּלַקֵּט (*wattēlek wattābôʾ wattelaqqēṭ*), el narrador introduce la célebre figura etimológica וַיִּקֶר מִקְרֶהָ (*wayyiqer miqrehā*, Qal *wayyiqtol* 3ms de קרה + sustantivo מִקְרֶה con sufijo 3fs, lit. «y acaeció su casualidad / quiso su suerte»). Es un recurso maestro de ironía teológica: lo que desde la perspectiva humana de Rut parecía puro azar (sin cercas divisorias visibles en los campos abiertos comunales, marcados solo por mojones en las parcelas o חֶלְקַת הַשָּׂדֶה, *ḥelqat haśśādeh*), es guiado silenciosamente por la providencia soberana de Yahvé."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 4,
+    "greek_text": "וְהִנֵּה־בֹ֗עַז בָּ֚א מִבֵּ֣ית לֶ֔חֶם וַיֹּ֥אמֶר לַקּוֹצְרִ֖ים יְהוָ֣ה עִמָּכֶ֑ם וַיֹּ֥אמְרוּ ל֖וֹ יְבָרֶכְךָ֥ יְהוָֽה׃",
+    "translation": "En esto llegó Booz desde Belén y dijo a los segadores: «¡Yahvé esté con ustedes!». Y ellos le respondieron: «¡Yahvé te bendiga!».",
+    "translation_notes": "Focalización escénica y saludo litúrgico de la siega: La partícula deíctica וְהִנֵּה (*wehinnēh*, «y he aquí / en esto») seguida del participio Qal בָּא (*bāʾ*) desplaza la cámara al punto de vista del campo en el instante preciso en que aparece Booz. El intercambio cortés entre propietario y jornaleros —la cláusula nominal optativa יְהוָה עִמָּכֶם (*Yahwê ʿimmākem*, «¡Yahvé esté con ustedes!») y la respuesta con *yiqtol* Piel yusivo יְבָרֶכְךָ יְהוָה (*yebārekekā Yahwê*, «¡Yahvé te bendiga!», cf. Sal 129:8)— retrata desde su primera frase la piedad cotidiana y magnanimidad de Booz."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 5,
+    "greek_text": "וַיֹּ֤אמֶר בֹּ֨עַז֙ לְנַעֲר֔וֹ הַנִּצָּ֖ב עַל־הַקּֽוֹצְרִ֑ים לְמִ֖י הַנַּעֲרָ֥ה הַזֹּֽאת׃",
+    "translation": "Entonces Booz preguntó a su criado encargado de los segadores: «¿De quién es esta joven?».",
+    "translation_notes": "Identidad relacional en la sociedad patriarcal: El capataz es descrito como נַעֲרוֹ הַנִּצָּב עַל־הַקּוֹצְרִים (*naʿărô hanniṣṣāb ʿal-haqqôṣerîm*, participio Niphal הַנִּצָּב de נצב, «el puesto al mando de», cf. 1S 22:9), generando aliteración entre נַעַר (*naʿar*, «siervo joven / mayordomo») y נַעֲרָה (*naʿărָה*, «mujer joven»). Es significativo que Booz no pregunte מִי («¿quién es?»), sino לְמִי הַנַּעֲרָה הַזֹּאת (*lemî hannaʿărâ hazzōʾt*, con *lāmed* de pertenencia: «¿de quién es esta joven?»), indagando a qué familia, padre o marido está adscrita jurídicamente."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 6,
+    "greek_text": "וַיַּ֗עַן הַנַּ֛עַר הַנִּצָּ֥ב עַל־הַקּוֹצְרִ֖ים וַיֹּאמַ֑ר נַעֲרָ֤ה מֽוֹאֲבִיָּה֙ הִ֔יא הַשָּׁ֥בָה עִֽם־נָעֳמִ֖י מִשְּׂדֵ֥ה מוֹאָֽב׃",
+    "translation": "El criado encargado de los segadores respondió: «Es una joven moabita, la que regresó con Noemí del campo de Moab.",
+    "translation_notes": "Presentación de la extranjera ante Booz: El capataz subraya doblemente el origen foráneo de Rut (נַעֲרָה מוֹאֲבִיָּה ... מִשְּׂדֵה מוֹאָב), quizás con cautela ante su amo. En הַשָּׁבָה (*haššābâ*), al igual que en 1:22 y 4:3, la acentuación masorética paroxítona sobre שָׁ refleja la construcción arcaizante de artículo הַ con función relativa + Qal perfecto 3fs de שׁוב («la que regresó»), aunque OSHB lo etiquete morfológicamente como participio."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 7,
+    "greek_text": "וַתֹּ֗אמֶר אֲלַקֳטָה־נָּא֙ וְאָסַפְתִּ֣י בָֽעֳמָרִ֔ים אַחֲרֵ֖י הַקּוֹצְרִ֑ים וַתָּב֣וֹא וַֽתַּעֲמ֗וֹד מֵאָ֤ז הַבֹּ֨קֶר֙ וְעַד־עַ֔תָּה זֶ֛ה שִׁבְתָּ֥הּ הַבַּ֖יִת מְעָֽט׃",
+    "translation": "Ella pidió: “Permíteme espigar y recoger entre las gavillas detrás de los segadores”. Así entró y ha estado en pie desde la mañana hasta ahora; apenas se ha sentado un breve momento en el cobertizo».",
+    "translation_notes": "Laboriosidad incansable y la célebre *crux interpretum* final: El capataz cita el cohortativo Piel de Rut אֲלַקֳטָה־נָּא (*ʾălaqqŏṭâ-nnāʾ*) seguido de וְאָסַפְתִּי בָעֳמָרִים (*weʾāsaftî bāʿŏmārîm*, «y recoger entre las gavillas», privilegio extraordinario más allá de la rebusca ordinaria que requería autorización expresa del dueño, concedida por Booz en el v. 15). La cláusula final זֶה שִׁבְתָּהּ הַבַּיִת מְעָט (*zeh šibtāh habbayit meʿāṭ*, con infinitivo constructo Qal שֶׁבֶת + sufijo 3fs de ישׁב y acusativo locativo הַבַּיִת) es la *crux* sintáctica más debatida del libro: condensando el habla coloquial («este sentarse suyo en la caseta [ha sido] poco» o «apenas ahora se ha sentado un rato en el cobertizo»), הַבַּיִת alude al cobertizo o enramada de reposo en el campo (cf. LXX y Vulgata), destacando su tesón ininterrumpido desde el alba (מֵאָז הַבֹּקֶר, preposición compuesta מֵאָז)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 8,
+    "greek_text": "וַיֹּאמֶר֩ בֹּ֨עַז אֶל־ר֜וּת הֲל֧וֹא שָׁמַ֣עַתְּ בִּתִּ֗י אַל־תֵּלְכִי֙ לִלְקֹט֙ בְּשָׂדֶ֣ה אַחֵ֔ר וְגַ֛ם לֹ֥א תַעֲבוּרִ֖י מִזֶּ֑ה וְכֹ֥ה תִדְבָּקִ֖ין עִם־נַעֲרֹתָֽי׃",
+    "translation": "Entonces Booz dijo a Rut: «Escúchame bien, hija mía: no vayas a espigar a otro campo ni te alejes de aquí, sino quédate aquí mismo junto a mis criadas.",
+    "translation_notes": "Protección paternal y *nûn* paragógico arcaico: La fórmula interrogativa הֲלוֹא שָׁמַעַתְּ בִּתִּי (*hălôʾ šāmaʿat bittî*, lit. «¿no has oído, hija mía?») funciona idiomáticamente como apelación cortés de atención («escúchame bien, hija mía»). Al yusivo negado אַל־תֵּלְכִי (*ʾal-tēlekî*) sigue la prohibición enfática permanente לֹא תַעֲבוּרִי (*lōʾ taʿăbûrî*, con grafía plena). En וְכֹה תִדְבָּקִין (*wekōh tidbāqîn*), כֹּה posee valor locativo («aquí mismo», cf. Gn 31:37) y el imperfecto Qal 2fs conserva la desinencia arcaica de *nûn* paragógico (-în, rasgo del hebreo clásico temprano o dialectal vernáculo repetido en 2:21; 3:4, 18), retomando significativamente el verbo de adhesión דָּבַק (*dābaq*, cf. 1:14)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 9,
+    "greek_text": "עֵינַ֜יִךְ בַּשָּׂדֶ֤ה אֲשֶׁר־יִקְצֹרוּן֙ וְהָלַ֣כְתִּ אַחֲרֵיהֶ֔ן הֲל֥וֹא צִוִּ֛יתִי אֶת־הַנְּעָרִ֖ים לְבִלְתִּ֣י נָגְעֵ֑ךְ וְצָמִ֗ת וְהָלַכְתְּ֙ אֶל־הַכֵּלִ֔ים וְשָׁתִ֕ית מֵאֲשֶׁ֥ר יִשְׁאֲב֖וּן הַנְּעָרִֽים׃",
+    "translation": "Fija tus ojos en el campo que estén segando y ve detrás de ellas. Ya he dado orden a los criados de que no te molesten. Y cuando tengas sed, ve a las vasijas y bebe del agua que saquen los criados».",
+    "translation_notes": "División del trabajo agrícola, morfología arcaica e inversión social: La diferencia de género entre יִקְצֹרוּן (*yiqṣōrûn*, Qal 3mp con *nûn* paragógico, referido a los varones que cortaban la mies con la hoz) y אַחֲרֵיהֶן (*ʾaḥărêhen*, 3fp, referido a las mujeres que iban detrás atando las gavillas) refleja con exactitud las labores de cosecha en el antiguo Israel. Nótese la grafía consonántica defectiva/arcaizante וְהָלַכְתִּ (*wehālakt*, puntuada con *ḥîreq* vestigial de la antigua desinencia 2fs -tî, frente al regular וְהָלַכְתְּ más adelante en el mismo versículo) y וְצָמִת (*weṣāmît*, raíz III-א צמא conjugada por analogía con las raíces III-ה). Con לְבִלְתִּי נָגְעֵךְ (*lebiltî nāḡeʿēk*, Qal infinitivo de נגע, «no tocarte / no acosarte ni agredirte»), Booz blinda a la extranjera vulnerable y llega a invertir las convenciones del Antiguo Cercano Oriente —donde las mujeres y los extranjeros sacaban agua para los varones nativos (Gn 24:11; Jos 9:21; Jn 4:7)— al permitirle beber del agua extraída por sus propios siervos (יִשְׁאֲבוּן הַנְּעָרִים)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 10,
+    "greek_text": "וַתִּפֹּל֙ עַל־פָּנֶ֔יהָ וַתִּשְׁתַּ֖חוּ אָ֑רְצָה וַתֹּ֣אמֶר אֵלָ֗יו מַדּוּעַ֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֨יךָ֙ לְהַכִּירֵ֔נִי וְאָּנֹכִ֖י נָכְרִיָּֽה׃",
+    "translation": "Ella cayó sobre su rostro, se postró en tierra y le dijo: «¿Por qué he hallado favor ante tus ojos para que te fijes en mí, siendo yo una extranjera?».",
+    "translation_notes": "Gesto de homenaje y paronomasia sobre la raíz *n-k-r*: La secuencia וַתִּפֹּל עַל־פָּנֶיהָ וַתִּשְׁתַּחוּ אָרְצָה (*wattippōl ʿal-pānêhā wattištaḥû ʾārṣâ*, con Hishtafʿel *wayyiqtol* 3fs de חוה y *hēʾ* direccional en אָרְצָה) expresa profunda reverencia y gratitud (cf. 1S 25:23). El hebreo despliega un brillante juego de palabras sobre la raíz homónima/polisémica נכר (*n-k-r*): לְהַכִּירֵנִי (*lehakkîrēnî*, infinitivo Hiphil + sufijo 1cs, «reconocerme / prestarme atención benévola», retomado en 2:19) contrasta sonoramente con נָכְרִיָּה (*nokrîyâ*, «extranjera / forastera ajena al pacto», término más distante y desprotegido que *gēr*)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 11,
+    "greek_text": "וַיַּ֤עַן בֹּ֨עַז֙ וַיֹּ֣אמֶר לָ֔הּ הֻגֵּ֨ד הֻגַּ֜ד לִ֗י כֹּ֤ל אֲשֶׁר־עָשִׂית֙ אֶת־חֲמוֹתֵ֔ךְ אַחֲרֵ֖י מ֣וֹת אִישֵׁ֑ךְ וַתַּֽעַזְבִ֞י אָּבִ֣יךְ וְאִמֵּ֗ךְ וְאֶ֨רֶץ֙ מֽוֹלַדְתֵּ֔ךְ וַתֵּ֣לְכִ֔י אֶל־עַ֕ם אֲשֶׁ֥ר לֹא־יָדַ֖עַתְּ תְּמ֥וֹל שִׁלְשֽׁוֹם׃",
+    "translation": "Booz le respondió: «Se me ha informado con todo detalle de cuanto has hecho por tu suegra después de la muerte de tu esposo, y de cómo dejaste a tu padre, a tu madre y la tierra donde naciste, para venir a un pueblo que antes no conocías.",
+    "translation_notes": "Eco de la vocación abrahámica en clave femenina: La construcción enfática con infinitivo absoluto Hophal הֻגֵּד הֻגַּד לִי (*huggēd huggad lî*, de נגד, «se me ha contado cabalmente») revela que la lealtad de Rut ya era comentada en Belén. El encadenamiento וַתַּעַזְבִי אָבִיךְ וְאִמֵּךְ וְאֶרֶץ מוֹלַדְתֵּךְ (*wattaʿazbî ʾābîk weʾimmēk weʾereṣ môladtēk*) evoca deliberadamente el llamado fundacional de Abraham en Gn 12:1 (מֵאַרְצְךָ וּמִמּוֹלַדְתְּךָ וּמִבֵּית אָבִיךָ) y la unión conyugal de Gn 2:24, presentando a la viuda moabita como heredera espiritual de la fe patriarcal. El idiotismo temporal תְּמוֹל שִׁלְשׁוֹם (*temôl šilšôm*, lit. «ayer [ni] anteayer») significa «anteriormente / en el pasado»."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 12,
+    "greek_text": "יְשַׁלֵּ֥ם יְהוָ֖ה פָּעֳלֵ֑ךְ וּתְהִ֨י מַשְׂכֻּרְתֵּ֜ךְ שְׁלֵמָ֗ה מֵעִ֤ם יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר־בָּ֖את לַחֲס֥וֹת תַּֽחַת־כְּנָפָֽיו׃",
+    "translation": "¡Que Yahvé recompense tu obra, y que tu galardón sea pleno de parte de Yahvé, Dios de Israel, bajo cuyas alas has venido a refugiarte!».",
+    "translation_notes": "Las alas protectoras de Yahvé (*taḥat kenāfāyw*): Booz eleva una bendición solemne jugando con la raíz שׁלם (*š-l-m*): el Piel optativo יְשַׁלֵּם (*yešallēm*, «retribuya / recompense») se enlaza con el adjetivo שְׁלֵמָה (*šelēmâ*, «plena / íntegra») aplicado a מַשְׂכֻּרְתֵּךְ (*maśkurtēk*, «tu salario / galardón», cf. Gn 29:15; 31:41), acompañado del yusivo וּתְהִי (*ûtehî*). La metáfora culminante לַחֲסוֹת תַּחַת־כְּנָפָיו (*laḥăsôt taḥat-kenāfāyw*, infinitivo Qal de חסה, «refugiarse bajo sus alas»), tomada de la lírica cultual de los Salmos (Sal 17:8; 36:8; 57:2; 61:5; 91:4, evocando tanto el ave protectora como las alas de los querubines sobre el propiciatorio), define la conversión bíblica como buscar amparo en Yahvé. En 3:9 Rut retomará la misma palabra כָּנָף (*kānāf*, «ala / borde del manto») para pedirle a Booz que sea él mismo el instrumento humano de su propia oración."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 13,
+    "greek_text": "וַ֠תֹּאמֶר אֶמְצָא־חֵ֨ן בְּעֵינֶ֤יךָ אֲדֹנִי֙ כִּ֣י נִֽחַמְתָּ֔נִי וְכִ֥י דִבַּ֖רְתָּ עַל־לֵ֣ב שִׁפְחָתֶ֑ךָ וְאָנֹכִי֙ לֹ֣א אֶֽהְיֶ֔ה כְּאַחַ֖ת שִׁפְחֹתֶֽיךָ׃",
+    "translation": "Ella dijo: «Siga yo hallando favor ante tus ojos, señor mío, pues me has consolado y has hablado con ternura al corazón de tu sierva, aunque yo ni siquiera soy como una de tus siervas».",
+    "translation_notes": "Jerarquía social de *šifḥâ* y el modismo «hablar al corazón»: El *yiqtol* אֶמְצָא־חֵן (*ʾemṣāʾ-ḥēn*) tiene valor optativo cortés («halle yo / siga yo hallando favor»). Rut agradece dos gestos: נִחַמְתָּנִי (*niḥamtānî*, Piel perfecto de נחם, «me has consolado») y el modismo afectivo דִּבַּרְתָּ עַל־לֵב (*dibbartā ʿal-lēb*, «hablar al corazón», que en hebreo denota alentar con ternura, sosegar la angustia y restaurar la dignidad; cf. Gn 34:3; Is 40:2; Os 2:16). Sociológicamente resulta revelador que aquí Rut se sitúe incluso por debajo de una שִׁפְחָה (*šifḥâ*, sierva doméstica dependiente de rango inferior), mientras que en la era (3:9) se autodenominará אָמָה (*ʾāmâ*, sierva libre apta para ser tomada como esposa legítima por su señor)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 14,
+    "greek_text": "וַיֹּאמֶר֩ לָ֨ה בֹ֜עַז לְעֵ֣ת הָאֹ֗כֶל גֹּ֤שִֽׁי הֲלֹם֙ וְאָכַ֣לְתְּ מִן־הַלֶּ֔חֶם וְטָבַ֥לְתְּ פִּתֵּ֖ךְ בַּחֹ֑מֶץ וַתֵּ֨שֶׁב֙ מִצַּ֣ד הַקּֽוֹצְרִ֔ים וַיִּצְבָּט־לָ֣הּ קָלִ֔י וַתֹּ֥אכַל וַתִּשְׂבַּ֖ע וַתֹּתַֽר׃",
+    "translation": "A la hora de la comida, Booz le dijo: «Acércate aquí, come del pan y moja tu bocado en el vinagre». Ella se sentó junto a los segadores, y él le sirvió grano tostado; ella comió hasta saciarse y aún le sobró.",
+    "translation_notes": "Comensalidad generosa, rareza masorética y saciedad: Nota masorética: לָה (*lāh*) aparece aquí escrito sin *mappîq* en la *hēʾ* final (fenómeno que ocurre solo tres veces en toda la Biblia Hebrea: Nm 32:42, Rut 2:14 y Zac 5:11). Al imperativo Qal 2fs גֹּשִׁי הֲלֹם (*gōšî hălōm*, de נגשׁ, «acércate acá») siguen dos *weqatal* de invitación (וְאָכַלְתְּ ... וְטָבַלְתְּ): mojar el trozo de pan (פַּת, *pat*) en חֹמֶץ (*ḥōmeṣ*, vino agrio o vinagre diluido, bebida refrescante para mitigar el calor de la siega). El verbo וַיִּצְבָּט (*wayyiṣboṭ*, Qal *wayyiqtol* de צבט) es un *hapax legomenon* bíblico (conocido en hebreo misnaico y acadio *ṣabātu*, «asir / alargar un puñado generoso») con objeto קָלִי (*qālî*, espigas tiernas de cebada tostadas al fuego; cf. Lv 23:14; 1S 17:17). La secuencia וַתֹּאכַל וַתִּשְׂבַּע וַתֹּתַר (*wattōʾkal wattiśbaʿ wattōtar*, con Hiphil de יתר) sella la reversión de la hambruna del capítulo 1."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 15,
+    "greek_text": "וַתָּ֖קָם לְלַקֵּ֑ט וַיְצַו֩ בֹּ֨עַז אֶת־נְעָרָ֜יו לֵאמֹ֗ר גַּ֣ם בֵּ֧ין הָֽעֳמָרִ֛ים תְּלַקֵּ֖ט וְלֹ֥א תַכְלִימֽוּהָ׃",
+    "translation": "Cuando ella se levantó para seguir espigando, Booz dio esta orden a sus criados: «Déjenla espigar incluso entre las gavillas, y no la avergüencen.",
+    "translation_notes": "El *ḥesed* que supera el mínimo legal: Mediante וַיְצַו (*wayeṣaw*, Piel apocopado de צוה), Booz autoriza discretamente lo que excedía la ley de rebusca (Lv 19:9–10): תְּלַקֵּט (*telaqqēṭ*, Piel *yiqtol* 3fs permisivo) גַּם בֵּין הָעֳמָרִים (*gam bên hāʿŏmārîm*, «incluso entre las gavillas atadas»). La prohibición וְלֹא תַכְלִימוּהָ (*welōʾ taklîmûhā*, Hiphil *yiqtol* 2mp de כלם + sufijo 3fs, «y no la avergüencen / humillen») protege la dignidad moral de la beneficiaria, evitando que la generosidad se convierta en humillación."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 16,
+    "greek_text": "וְגַ֛ם שֹׁל־תָּשֹׁ֥לּוּ לָ֖הּ מִן־הַצְּבָתִ֑ים וַעֲזַבְתֶּ֥ם וְלִקְּטָ֖ה וְלֹ֥א תִגְעֲרוּ־בָֽהּ׃",
+    "translation": "Más aún, saquen adrede para ella espigas de los manojos y déjenlas allí para que las recoja, y no la reprendan».",
+    "translation_notes": "Dos *hapax legomena* agrícolas de generosidad deliberada: La construcción enfática שֹׁל־תָּשֹׁלּוּ (*šōl-tāšōllû*, infinitivo absoluto + *yiqtol* Qal 2mp de la raíz geminada שׁלל I, «extraer / entresacar deliberadamente») y el sustantivo הַצְּבָתִים (*haṣṣebātîm*, «los manojos / haces de espigas recién segadas», atestiguado luego en hebreo rabínico *ṣebātîm*) son ambos *hapax legomena* en el Antiguo Testamento. Si Dt 24:19 mandaba dejar una gavilla olvidada involuntariamente, Booz ordena «olvidar» espigas a propósito (וַעֲזַבְתֶּם וְלִקְּטָה) sin reprenderla (וְלֹא תִגְעֲרוּ־בָהּ, Qal de גער + בְּ)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 17,
+    "greek_text": "וַתְּלַקֵּ֥ט בַּשָּׂדֶ֖ה עַד־הָעָ֑רֶב וַתַּחְבֹּט֙ אֵ֣ת אֲשֶׁר־לִקֵּ֔טָה וַיְהִ֖י כְּאֵיפָ֥ה שְׂעֹרִֽים׃",
+    "translation": "Así espigó ella en el campo hasta el atardecer, y cuando desgranó lo que había recogido, resultó como un efa de cebada.",
+    "translation_notes": "Desgranado manual y abundancia extraordinaria: El verbo וַתַּחְבֹּט (*wattaḥbōṭ*, Qal *wayyiqtol* 3fs de חבט, «varear / golpear con palo») designa la trilla manual de cantidades pequeñas de grano con una vara (cf. Jue 6:11; Is 28:27), distinta de la trilla mayor con trillo o bueyes en la era. El resultado, כְּאֵיפָה שְׂעֹרִים (*keʾêfâ śeʿōrîm*, «alrededor de un efa de cebada», medida de áridos equivalente a unos 22 litros o 13–15 kilos de grano limpio), representaba una cosecha asombrosa para una sola jornada de espigueo —suficiente para sustentar a ambas viudas durante varias semanas—."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 18,
+    "greek_text": "וַתִּשָּׂא֙ וַתָּב֣וֹא הָעִ֔יר וַתֵּ֥רֶא חֲמוֹתָ֖הּ אֵ֣ת אֲשֶׁר־לִקֵּ֑טָה וַתּוֹצֵא֙ וַתִּתֶּן־לָ֔הּ אֵ֥ת אֲשֶׁר־הוֹתִ֖רָה מִשָּׂבְעָֽהּ׃",
+    "translation": "Lo cargó y entró en la ciudad, y su suegra vio lo que había espigado. Sacó también lo que le había sobrado después de saciarse, y se lo dio.",
+    "translation_notes": "Delicadeza filial de Rut con Noemí: Tras cargar el pesado grano hasta Belén (וַתִּשָּׂא וַתָּבוֹא הָעִיר, con acusativo direccional הָעִיר), los verbos וַתּוֹצֵא (*wattôṣēʾ*, Hiphil de יצא, «sacó [de su alforja o manto]») y הוֹתִרָה מִשָּׂבְעָהּ (*hôtirâ miśśobeʿāh*, Hiphil perfecto 3fs de יתר + sustantivo שֹׂבַע, «su saciedad») conectan directamente con וַתֹּתַר del v. 14: aun en medio de su propia necesidad, Rut había reservado el grano tostado del almuerzo de Booz para alimentar de inmediato a su suegra."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 19,
+    "greek_text": "וַתֹּאמֶר֩ לָ֨הּ חֲמוֹתָ֜הּ אֵיפֹ֨ה לִקַּ֤טְתְּ הַיּוֹם֙ וְאָ֣נָה עָשִׂ֔ית יְהִ֥י מַכִּירֵ֖ךְ בָּר֑וּךְ וַתַּגֵּ֣ד לַחֲמוֹתָ֗הּ אֵ֤ת אֲשֶׁר־עָשְׂתָה֙ עִמּ֔וֹ וַתֹּ֗אמֶר שֵׁ֤ם הָאִישׁ֙ אֲשֶׁ֨ר עָשִׂ֧יתִי עִמּ֛וֹ הַיּ֖וֹם בֹּֽעַז׃",
+    "translation": "Su suegra le preguntó: «¿Dónde espigaste hoy y dónde trabajaste? ¡Bendito sea quien se fijó en ti!». Ella entonces contó a su suegra con quién había trabajado, y dijo: «El nombre del hombre con quien trabajé hoy es Booz».",
+    "translation_notes": "Bendición espontánea y revelación climática del nombre: Asombrada ante el efa de cebada, Noemí encadena dos interrogativos (אֵיפֹה ... וְאָנָה) y bendice al benefactor anónimo con יְהִי מַכִּירֵךְ בָּרוּךְ (*yehî makkîrēk bārûk*, participio Hiphil de נכר + sufijo 2fs, «quien se fijó en ti», eco irónico exacto de la pregunta de Rut en 2:10 לְהַכִּירֵנִי). El verbo עָשָׂה (*ʿāśâ*, repetido tres veces en el versículo) tiene aquí la acepción absoluta de «trabajar / faenar». La sintaxis hebrea retarda magistralmente el predicado nominal hasta la última palabra del versículo para crear máximo suspenso dramático: ... בֹּעַז (*Bōʿaz*)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 20,
+    "greek_text": "וַתֹּ֨אמֶר נָעֳמִ֜י לְכַלָּתָ֗הּ בָּר֥וּךְ הוּא֙ לַיהוָ֔ה אֲשֶׁר֙ לֹא־עָזַ֣ב חַסְדּ֔וֹ אֶת־הַחַיִּ֖ים וְאֶת־הַמֵּתִ֑ים וַתֹּ֧אמֶר לָ֣הּ נָעֳמִ֗י קָר֥וֹב לָ֨נוּ֙ הָאִ֔ישׁ מִֽגֹּאֲלֵ֖נוּ הֽוּא׃",
+    "translation": "Dijo entonces Noemí a su nuera: «¡Bendito sea él de parte de Yahvé, que no ha retirado su amor leal ni de los vivos ni de los muertos!». Y añadió Noemí: «Ese hombre es pariente cercano nuestro; es uno de nuestros redentores».",
+    "translation_notes": "Despertar espiritual de Noemí e introducción del *gōʾēl*: En בָּרוּךְ הוּא לַיהוָה (*bārûk hûʾ laYahwê*), el *lāmed* indica el agente divino tras un participio pasivo («bendito sea él por Yahvé»). La cláusula relativa אֲשֶׁר לֹא־עָזַב חַסְדּוֹ (*ʾăšer lōʾ-ʿāzab ḥasdô*, paralela a Gn 24:27) tiene como antecedente principal a Yahvé (sin excluir la mediación de Booz): por primera vez desde su lamento en 1:20–21, el corazón de Noemí despierta para reconocer el *ḥesed* fiel de Dios hacia «los vivos» (ella y Rut) y «los muertos» (Elimelec y sus hijos). En מִגֹּאֲלֵנוּ הוּא (*miggōʾălēnû hûʾ*), la preposición partitiva מִן demuestra que גֹּאֲלֵנוּ es grafía defectiva plural (por מִגֹּאֲלֵינוּ, «uno de nuestros redentores», anticipando 3:12). El גֹּאֵל (*gōʾēl*, participio activo Qal de גאל) era el pariente varón próximo obligado por solidaridad clánica a rescatar la tierra familiar empobrecida (Lv 25:25), redimir al pariente endeudado (Lv 25:47–49) y velar por la continuidad del linaje."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 21,
+    "greek_text": "וַתֹּ֖אמֶר ר֣וּת הַמּוֹאֲבִיָּ֑ה גַּ֣ם ׀ כִּי־אָמַ֣ר אֵלַ֗י עִם־הַנְּעָרִ֤ים אֲשֶׁר־לִי֙ תִּדְבָּקִ֔ין עַ֣ד אִם־כִּלּ֔וּ אֵ֥ת כָּל־הַקָּצִ֖יר אֲשֶׁר־לִֽי׃",
+    "translation": "Rut la moabita agregó: «Además me dijo: “Quédate junto a mis trabajadores hasta que hayan acabado toda mi siega”».",
+    "translation_notes": "Extensión temporal hasta el fin de toda la cosecha: La locución גַּם כִּי (*gam kî*, «además / es más») introduce un dato crucial: el permiso abarca כָּל־הַקָּצִיר (*kol-haqqāṣîr*, «toda la siega», tanto cebada como trigo, unas siete semanas). Nótese el matiz realista del diálogo: mientras Booz había dicho עִם־נַעֲרֹתָי («con mis criadas», 2:8), Rut resume usando el masculino plural inclusivo הַנְּעָרִים (*hanneʿārîm*, «los trabajadores / criados»), lo que suscita de inmediato el consejo maternal protector de Noemí en el v. 22."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 22,
+    "greek_text": "וַתֹּ֥אמֶר נָעֳמִ֖י אֶל־ר֣וּת כַּלָּתָ֑הּ ט֣וֹב בִּתִּ֗י כִּ֤י תֵֽצְאִי֙ עִם־נַ֣עֲרוֹתָ֔יו וְלֹ֥א יִפְגְּעוּ־בָ֖ךְ בְּשָׂדֶ֥ה אַחֵֽר׃",
+    "translation": "Noemí respondió a su nuera Rut: «Es mejor, hija mía, que salgas con las criadas de él, para que no te maltraten en otro campo».",
+    "translation_notes": "Prudencia maternal ante los riesgos del campo: Noemí recoge la distinción de género y precisa עִם־נַעֲרוֹתָיו (*ʿim-naʿărôtāyw*, «con sus criadas»). El verbo יִפְגְּעוּ־בָךְ (*yifgeʿû-bāk*, Qal *yiqtol* 3mp de פגע + בְּ) emplea la misma raíz que en 1:16 significaba «instar con ruegos», pero aquí en su acepción hostil de «atacar, maltratar o violentar» (cf. Jue 8:21; 15:12; 1S 22:17), evidenciando el peligro real que corría una mujer extranjera sola durante la época de los jueces."
+  },
+  {
+    "book": "RUT",
+    "chapter": 2,
+    "verse": 23,
+    "greek_text": "וַתִּדְבַּ֞ק בְּנַעֲר֥וֹת בֹּ֨עַז֙ לְלַקֵּ֔ט עַד־כְּל֥וֹת קְצִֽיר־הַשְּׂעֹרִ֖ים וּקְצִ֣יר הַֽחִטִּ֑ים וַתֵּ֖שֶׁב אֶת־חֲמוֹתָֽהּ׃",
+    "translation": "Estuvo, pues, espigando junto a las criadas de Booz hasta que terminó la siega de la cebada y la siega del trigo; y habitaba con su suegra.",
+    "translation_notes": "De Pascua a Shavuot y tensión narrativa latente: El marco agrícola עַד־כְּלוֹת קְצִיר־הַשְּׂעֹרִים וּקְצִיר הַחִטִּים (*ʿad-kelôt qeṣîr-haśśeʿōrîm ûqeṣîr haḥiṭṭîm*, «hasta completarse la siega de la cebada y la siega del trigo») abarca las siete semanas desde Nisán hasta Siván, culminando en la fiesta de las Semanas o Shavuot (Éx 34:22; Dt 16:9–10; razón histórica por la cual la sinagoga lee la *Meguilat Rut* en Shavuot). Con todo, la sobria nota final וַתֵּשֶׁב אֶת־חֲמוֹתָהּ (*wattēšeb ʾet-ḥămôtāh*, «y habitaba con su suegra») deja abierta la tensión dramática: concluida la cosecha, el sustento asegurado toca a su fin sin que Booz haya dado aún un paso matrimonial."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 1,
+    "greek_text": "וַתֹּ֥אמֶר לָ֖הּ נָעֳמִ֣י חֲמוֹתָ֑הּ בִּתִּ֞י הֲלֹ֧א אֲבַקֶּשׁ־לָ֛ךְ מָנ֖וֹחַ אֲשֶׁ֥ר יִֽיטַב־לָֽךְ׃",
+    "translation": "Su suegra Noemí le dijo: «Hija mía, ¿no debo buscarte un hogar seguro para que te vaya bien?",
+    "translation_notes": "De la plegaria a la iniciativa por el *mānôaḥ*: Con la pregunta retórica הֲלֹא אֲבַקֶּשׁ־לָךְ (*hălōʾ ʾăbaqqeš-lāk*, Piel *yiqtol* 1cs modal de בקשׁ, «¿no he de buscarte?»), Noemí pasa de la pasividad del duelo a convertirse en agente humano de su propia oración de 1:9. El sustantivo masculino מָנוֹחַ (*mānôaḥ*, de נוח, «lugar de reposo, estabilidad y amparo conyugal», cognado de מְנוּחָה *menûḥâ* en 1:9; cf. Gn 8:9; Lam 1:3) va seguido de אֲשֶׁר יִיטַב־לָךְ (*ʾăšer yîṭab-lāk*, Qal *yiqtol* de יטב con *אֲשֶׁר* final-consecutivo, «para que te vaya bien», fórmula deuteronómica de bienestar integral, Dt 4:40)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 2,
+    "greek_text": "וְעַתָּ֗ה הֲלֹ֥א בֹ֨עַז֙ מֹֽדַעְתָּ֔נוּ אֲשֶׁ֥ר הָיִ֖ית אֶת־נַעֲרוֹתָ֑יו הִנֵּה־ה֗וּא זֹרֶ֛ה אֶת־גֹּ֥רֶן הַשְּׂעֹרִ֖ים הַלָּֽיְלָה׃",
+    "translation": "Ahora bien, ¿no es nuestro pariente Booz, con cuyas criadas has estado? Mira, esta noche él estará aventando la cebada en la era.",
+    "translation_notes": "El aventado nocturno en la era (*gōren*): El abstracto femenino מֹדַעְתָּנוּ (*mōdaʿtānû*, «nuestro parentesco», usado concretamente por «nuestro pariente», cf. מוֹדַע en 2:1) fundamenta el derecho consuetudinario de la petición. En הִנֵּה־הוּא זֹרֶה אֶת־גֹּרֶן הַשְּׂעֹרִים הַלָּיְלָה (*hinnēh-hûʾ zōreh ʾet-gōren haśśeʿōrîm hallāylâ*), el participio activo Qal זֹרֶה (de זרה, «aventar») rige por metonimia a גֹּרֶן («era», explanada rocosa elevada y despejada fuera del pueblo, designando aquí la parva trillada sobre ella). En las colinas de Judá el aventado se realizaba al caer la tarde y de noche para aprovechar la brisa fresca del Mediterráneo que separaba el tamo del grano al lanzarlo con el bieldo; concluida la faena, el propietario pernoctaba junto al montón para resguardarlo de robos."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 3,
+    "greek_text": "וְרָחַ֣צְתְּ ׀ וָסַ֗כְתְּ וְשַׂ֧מְתְּ שִׂמְלֹתַ֛יִךְ עָלַ֖יִךְ וְיָרַ֣דְתְּ הַגֹּ֑רֶן אַל־תִּוָּדְעִ֣י לָאִ֔ישׁ עַ֥ד כַּלֹּת֖וֹ לֶאֱכֹ֥ל וְלִשְׁתּֽוֹת׃",
+    "translation": "Lávate, pues, úntate con perfume, ponte tus vestidos y baja a la era; pero no te des a conocer al hombre hasta que haya terminado de comer y beber.",
+    "translation_notes": "Fin del luto, preparación nupcial y dos variantes Ketiv/Qere: La secuencia de *weqatal* instructivos וְרָחַצְתְּ וָסַכְתְּ וְשַׂמְתְּ (*werāḥaṣt wāsakt weśamt*, Qal de רחץ, סוך y שׂים) reproduce exactamente los tres actos con que David pone fin al luto en 2S 12:20 y el atavío nupcial de Ez 16:9–10: Rut depone las ropas de viudez (cf. Gn 38:14) para presentarse digna de desposorio. Notas textuales masoréticas: 1) el *Ketiv* lee el singular שמלתך (*śimlātēk*, «tu manto / vestido exterior»), mientras que el *Qere* vocaliza el plural שִׂמְלֹתַיִךְ (*śimlōtayik*, «tus vestidos»); 2) el *Ketiv* וירדתי conserva la desinencia arcaica de 2fs perfecto -tî (*weyāradtî*, atestiguada también en Jue 5:7; Jer 2:20; 3:4–5), normalizada por el *Qere* al hebreo clásico estándar וְיָרַדְתְּ (*weyāradt*, «y baja», descendiendo desde la colina de Belén). El Niphal yusivo negado אַל־תִּוָּדְעִי (*ʾal-tiwwādeʿî*, de ידע) ordena discreción absoluta."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 4,
+    "greek_text": "וִיהִ֣י בְשָׁכְב֗וֹ וְיָדַ֨עַתְּ֙ אֶת־הַמָּקוֹם֙ אֲשֶׁ֣ר יִשְׁכַּב־שָׁ֔ם וּבָ֛את וְגִלִּ֥ית מַרְגְּלֹתָ֖יו וְשָׁכָ֑בְתְּ וְהוּא֙ יַגִּ֣יד לָ֔ךְ אֵ֖ת אֲשֶׁ֥ר תַּעַשִֽׂין׃",
+    "translation": "Cuando él se acueste, fíjate bien en el lugar donde se acueste; ve entonces, descubre el lugar de sus pies y acuéstate allí; y él mismo te dirá lo que debes hacer».",
+    "translation_notes": "Suspenso dramático, el término *margelōtāyw* y variante Ketiv/Qere: Nota textual masorética: al igual que en el v. 3, el *Ketiv* ושכבתי preserva la antigua terminación 2fs -tî (*wešākabtî*), mientras que el *Qere* lee la forma clásica וְשָׁכָבְתְּ (*wešākābt*, en pausa). El sustantivo מַרְגְּלֹתָיו (*margelōtāyw*, formado con prefijo locativo מַ- sobre רֶגֶל, «la zona de sus pies», atestiguado únicamente en Rut 3:4, 7, 8, 14 y Dn 10:6) se combina con verbos cargados de resonancia y ambigüedad literaria (שָׁכַב «acostarse», יָדַע «conocer/observar», גִּלָּה «descubrir»): el relato crea máxima tensión nocturna para hacer brillar aún más la rectitud moral de ambos protagonistas. Nótese nuevamente el *nûn* paragógico en תַּעֲשִׂין (*taʿăśîn*)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 5,
+    "greek_text": "וַתֹּ֖אמֶר אֵלֶ֑יהָ כֹּ֛ל אֲשֶׁר־תֹּאמְרִ֥י אֵלַ֖י אֶֽעֱשֶֽׂה׃",
+    "translation": "Ella le respondió: «Haré todo lo que me digas».",
+    "translation_notes": "Fenómeno masorético *Qere wela Ketiv* («leído pero no escrito»): Este versículo contiene uno de los diez casos clásicos de *qerê welōʾ ketîb* de toda la Biblia Hebrea (junto con 3:17). El texto consonántico (*Ketiv*) escribe únicamente כל אשר תאמרי אעשה («todo lo que digas haré»), dejando un espacio con las vocales de אֵלַי sin consonantes; la tradición masorética (*Qere*) suple en la lectura אֵלַי (*ʾēlay*, «a mí»: «todo lo que me digas haré»). Literariamente, aunque Rut promete obediencia total, en el v. 9 irá más allá del guion pasivo de Noemí al formular ella misma la petición jurídica de redención."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 6,
+    "greek_text": "וַתֵּ֖רֶד הַגֹּ֑רֶן וַתַּ֕עַשׂ כְּכֹ֥ל אֲשֶׁר־צִוַּ֖תָּה חֲמוֹתָֽהּ׃",
+    "translation": "Bajó, pues, a la era e hizo conforme a todo lo que le había mandado su suegra.",
+    "translation_notes": "Ejecución fiel del plan: La narración resume sobria y simétricamente las instrucciones de los vv. 3–4 mediante וַתֵּרֶד הַגֹּרֶן וַתַּעַשׂ (*wattēred haggōren wattaʿaś*). En צִוַּתָּה (*ṣiwwattâ*, Piel perfecto 3fs de צוה + sufijo pronominal femenino 3fs), el sufijo objetival -hā se asimila regresivamente con *dāḡēš* fuerte en la *tāw* de tercera persona femenina."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 7,
+    "greek_text": "וַיֹּ֨אכַל בֹּ֤עַז וַיֵּשְׁתְּ֙ וַיִּיטַ֣ב לִבּ֔וֹ וַיָּבֹ֕א לִשְׁכַּ֖ב בִּקְצֵ֣ה הָעֲרֵמָ֑ה וַתָּבֹ֣א בַלָּ֔ט וַתְּגַ֥ל מַרְגְּלֹתָ֖יו וַתִּשְׁכָּֽב׃",
+    "translation": "Comió Booz y bebió, y su corazón se sintió contento; entonces se retiró a acostarse al extremo del montón de grano. Luego ella se acercó sigilosamente, descubrió el lugar de sus pies y se acostó.",
+    "translation_notes": "Alegría de la cosecha y acercamiento sigiloso: Tras וַיֹּאכַל בֹּעַז וַיֵּשְׁתְּ (*wayyōʾkal Bōʿaz wayyēšt*, con *wayyiqtol* Qal apocopado de שׁתה), la expresión idiomática וַיִּיטַב לִבּוֹ (*wayyîṭab libbô*, «y se alegró / estuvo satisfecho su corazón», cf. Jue 18:20; 19:6, 9; 1R 8:66) describe el bienestar agradecido tras una cosecha bendecida, no embriaguez. Booz se acuesta בִּקְצֵה הָעֲרֵמָה (*biqṣēh hāʿărēmâ*, «al borde de la parva / montón de cebada limpia»), y Rut se aproxima בַלָּט (*ballāṭ*, «en silencio / sigilosamente», cf. Jue 4:21; 1S 24:5), ejecutando punto por punto las acciones del v. 4."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 8,
+    "greek_text": "וַיְהִי֙ בַּחֲצִ֣י הַלַּ֔יְלָה וַיֶּחֱרַ֥ד הָאִ֖ישׁ וַיִּלָּפֵ֑ת וְהִנֵּ֣ה אִשָּׁ֔ה שֹׁכֶ֖בֶת מַרְגְּלֹתָֽיו׃",
+    "translation": "A medianoche, el hombre se estremeció y se volvió; y he aquí que había una mujer acostada a sus pies.",
+    "translation_notes": "Escena nocturna a medianoche y cambio de perspectiva: El marco temporal בַּחֲצִי הַלַּיְלָה (*baḥăṣî hallaylâ*, «a la mitad de la noche», hora cargada de dramatismo en la narrativa bíblica, cf. Éx 12:29) introduce dos verbos físicos vívidos: וַיֶּחֱרַד (*wayyeḥĕrad*, Qal de חרד, «tembló / se estremeció con sobresalto», tanto por el frío nocturno al tener los pies destapados como por la sorpresa) y el raro Niphal וַיִּלָּפֵת (*wayyillāfēt*, de לפת, atestiguado solo aquí, en Jue 16:29 y Job 6:18, «se giró / se incorporó tanteando»). La partícula וְהִנֵּה (*wehinnēh*) seguida de cláusula participial (אִשָּׁה שֹׁכֶבֶת מַרְגְּלֹתָיו) nos hace ver el hallazgo directamente a través de los ojos asombrados de Booz en la penumbra."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 9,
+    "greek_text": "וַיֹּ֖אמֶר מִי־אָ֑תּ וַתֹּ֗אמֶר אָנֹכִי֙ ר֣וּת אֲמָתֶ֔ךָ וּפָרַשְׂתָּ֤ כְנָפֶ֨ךָ֙ עַל־אֲמָ֣תְךָ֔ כִּ֥י גֹאֵ֖ל אָֽתָּה׃",
+    "translation": "Él preguntó: «¿Quién eres?». Ella respondió: «Soy Rut, tu sierva. Extiende el borde de tu manto sobre tu sierva, porque tú eres pariente redentor».",
+    "translation_notes": "El gesto nupcial de extender el manto (*kānāf*) y la fusión con el *gōʾēl*: En lugar de esperar callada como indicó Noemí (v. 4), Rut toma la palabra con audacia y dignidad. Ya no se llama שִׁפְחָה (sierva subalterna, 2:13), sino dos veces אֲמָתֶךָ / אֲמָתְךָ (*ʾămātekā*, de אָמָה, mujer libre o sierva apta para matrimonio legítimo). Su petición וּפָרַשְׂתָּ כְנָפֶךָ עַל־אֲמָתְךָ (*ûfāraśtā kenāfekā ʿal-ʾămātekā*, *weqatal* con fuerza de ruego cortés) juega magistralmente con el doble sentido de כָּנָף (*kānāf*, «ala» y «borde/faldón del manto»): en el derecho consuetudinario del Antiguo Cercano Oriente e Israel, cubrir a una mujer con el borde del manto constituía el acto simbólico formal de tomarla en matrimonio (cf. exactamente Ez 16:8 וָאֶפְרֹשׂ כְּנָפִי עָלַיִךְ ... וָאָבוֹא בִבְרִית אֹתָךְ; Dt 23:1), y a la vez retoma literalmente la bendición de Booz en 2:12 (תַּחַת־כְּנָפָיו, «bajo sus alas»), invitándolo a encarnar el amparo de Yahvé. Además, con כִּי גֹאֵל אָתָּה (*kî ḡōʾēl ʾāttâ*), Rut enlaza creativamente la redención patrimonial (Lv 25:25) con el deber conyugal hacia la viuda del clan."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 10,
+    "greek_text": "וַיֹּ֗אמֶר בְּרוּכָ֨ה אַ֤תְּ לַֽיהוָה֙ בִּתִּ֔י הֵיטַ֛בְתְּ חַסְדֵּ֥ךְ הָאַחֲר֖וֹן מִן־הָרִאשׁ֑וֹן לְבִלְתִּי־לֶ֗כֶת אַחֲרֵי֙ הַבַּ֣חוּרִ֔ים אִם־דַּ֖ל וְאִם־עָשִֽׁיר׃",
+    "translation": "Él dijo: «¡Bendita seas de parte de Yahvé, hija mía! Has hecho que tu último acto de amor leal sea aún más noble que el primero, al no ir tras los jóvenes, sean pobres o ricos.",
+    "translation_notes": "El segundo *ḥesed* de Rut, superior al primero: Booz responde con una bendición solemne en nombre de Yahvé (בְּרוּכָה אַתְּ לַיהוָה) e interpreta el gesto de Rut no como ligereza, sino como cumbre de חֶסֶד (*ḥesed*): הֵיטַבְתְּ חַסְדֵּךְ הָאַחֲרוֹן מִן־הָרִאשׁוֹן (*hêṭabt ḥasdēk hāʾaḥărôn min-hārîʾšôn*, Hiphil perfecto 2fs de יטב con comparativo מִן). Su «primer *ḥesed*» fue abandonar su patria para acompañar y sustentar a Noemí (1:16; 2:11); su «último *ḥesed*» es renunciar libremente a casarse por atracción o conveniencia con varones de su generación (הַבַּחוּרִים, *habbaḥûrîm*, seguido del merismo polar אִם־דַּל וְאִם־עָשִׁיר, «ya pobre, ya rico») para buscar un matrimonio redentor con un pariente maduro que restaure la casa de Noemí y el nombre del difunto."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 11,
+    "greek_text": "וְעַתָּ֗ה בִּתִּי֙ אַל־תִּ֣ירְאִ֔י כֹּ֥ל אֲשֶׁר־תֹּאמְרִ֖י אֶֽעֱשֶׂה־לָּ֑ךְ כִּ֤י יוֹדֵ֨עַ֙ כָּל־שַׁ֣עַר עַמִּ֔י כִּ֛י אֵ֥שֶׁת חַ֖יִל אָֽתְּ׃",
+    "translation": "Ahora pues, hija mía, no temas; yo haré por ti todo lo que me pidas, pues todos en la puerta de mi pueblo saben que eres una mujer de noble carácter.",
+    "translation_notes": "Reconocimiento público de Rut como *ʾēšet ḥayil*: Booz disipa toda inquietud con אַל־תִּירְאִי (*ʾal-tîreʾî*) y le devuelve casi palabra por palabra su promesa del v. 5: כֹּל אֲשֶׁר־תֹּאמְרִי אֶעֱשֶׂה־לָּךְ (*kōl ʾăšer-tōʾmerî ʾeʿĕśeh-llāk*). La expresión כָּל־שַׁעַר עַמִּי (*kol-šaʿar ʿammî*, lit. «toda la puerta de mi pueblo») es metonimia jurídica por el consejo de ancianos y ciudadanos libres que se congregaban en la puerta amurallada de Belén (escenario del cap. 4). Allí Rut ya no es vista como una sospechosa *nokrîyâ*, sino aclamada como אֵשֶׁת חַיִל (*ʾēšet ḥayil*, «mujer de noble carácter, integridad y gran valía»): título que la equipara a Booz (אִישׁ גִּבּוֹר חַיִל, 2:1) y establece un puente canónico directo con el poema de la mujer ejemplar de Pr 31:10 (libro al que Rut sigue inmediatamente en el orden talmúdico y del Códice de Leningrado)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 12,
+    "greek_text": "וְעַתָּה֙ כִּ֣י אָמְנָ֔ם כִּ֥י אם גֹאֵ֖ל אָנֹ֑כִי וְגַ֛ם יֵ֥שׁ גֹּאֵ֖ל קָר֥וֹב מִמֶּֽנִּי׃",
+    "translation": "Y ahora, aunque es muy cierto que yo soy pariente redentor, hay otro redentor más cercano que yo.",
+    "translation_notes": "Fenómeno masorético *Ketiv wela Qere* y prelación legal del *gōʾēl*: Este versículo presenta uno de los ocho casos clásicos de *ketîb welōʾ qerê* («escrito pero no leído») en la Biblia Hebrea: el texto consonántico incluye la partícula אם sin vocalizar (כִּי אם גֹאֵל אָנֹכִי, giro enfático «que ciertamente redentor soy yo»), mientras que la tradición masorética omite אם en la lectura pública (כִּי גֹאֵל אָנֹכִי) tras כִּי אָמְנָם (*kî ʾomnām*, «aunque en verdad»). Fiel al orden jurídico del parentesco agnático (cf. Lv 25:48–49: hermano, tío paterno, primo hermano, pariente del clan), Booz rehúsa usurpar en la sombra el derecho preferente de un גֹּאֵל קָרוֹב מִמֶּנִּי (*gōʾēl qārôb mimmennî*, «redentor más cercano que yo»)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 13,
+    "greek_text": "לִ֣ינִי ׀ הַלַּ֗יְלָה וְהָיָ֤ה בַבֹּ֨קֶר֙ אִם־יִגְאָלֵ֥ךְ טוֹב֙ יִגְאָ֔ל וְאִם־לֹ֨א יַחְפֹּ֧ץ לְגָֽאֳלֵ֛ךְ וּגְאַלְתִּ֥יךְ אָנֹ֖כִי חַי־יְהוָ֑ה שִׁכְבִ֖י עַד־הַבֹּֽקֶר׃",
+    "translation": "Pasa aquí la noche, y por la mañana, si él quiere redimirte, bien, que te redima; pero si no desea redimirte, ¡vive Yahvé que yo mismo te redimiré! Quédate acostada hasta la mañana».",
+    "translation_notes": "Cuádruple resonancia de *gāʾal* y juramento solemne por la vida de Yahvé: La raíz גאל (*g-ʾ-l*, «redimir / rescatar») repica cuatro veces en este versículo (יִגְאָלֵךְ, יִגְאָל, לְגָאֳלֵךְ —nótese la vocalización con *qāmeṣ ḥāṭûf* y *ḥāṭēf qāmeṣ* *leḡoʾŏlēk*— y וּגְאַלְתִּיךְ). El empleo de לֹא יַחְפֹּץ (*lōʾ yaḥpōṣ*, «no desea / no se complace en») reproduce intencionalmente el vocabulario técnico de la ley de renuncia al levirato en Dt 25:7–8 (אִם־לֹא יַחְפֹּץ הָאִישׁ). Booz refuerza el *weqatal* וּגְאַלְתִּיךְ con el pronombre tónico אָנֹכִי («yo mismo») y sella su compromiso con la máxima fórmula de juramento en Israel: חַי־יְהוָה (*ḥay-Yahwê*, «¡vive Yahvé!»), haciendo eco simétrico al juramento de Rut en 1:17. Los imperativos לִינִי ... שִׁכְבִי velan por la seguridad física de Rut evitando que camine sola de madrugada."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 14,
+    "greek_text": "וַתִּשְׁכַּ֤ב מַרְגְּלוֹתָיוֹ֙ עַד־הַבֹּ֔קֶר וַתָּ֕קָם בְּטֶ֛רֶם יַכִּ֥יר אִ֖ישׁ אֶת־רֵעֵ֑הוּ וַיֹּ֨אמֶר֙ אַל־יִוָּדַ֔ע כִּי־בָ֥אָה הָאִשָּׁ֖ה הַגֹּֽרֶן׃",
+    "translation": "Ella quedó acostada a sus pies hasta la mañana, y se levantó antes de que un hombre pudiera reconocer a otro; pues él dijo: «Que no se sepa que la mujer vino a la era».",
+    "translation_notes": "Dos variantes Ketiv/Qere y resguardo del honor: Notas textuales masoréticas: 1) en *Ketiv* aparece la grafía defectiva מרגלתו, vocalizada en *Qere* como plural מַרְגְּלוֹתָיו (*margelôtāyw*, en el Códice de Leningrado con doble marca vocálica מַרְגְּלוֹתָיוֹ, «el lugar de sus pies»); 2) en *Ketiv* se escribe בטרום (*biṭrôm*, forma rara con vocalismo labial *wāw*), mientras que el *Qere* lee el estándar בְּטֶרֶם (*beṭerem*, «antes de que»). La vívida descripción crepuscular בְּטֶרֶם יַכִּיר אִישׁ אֶת־רֵעֵהוּ (*beṭerem yakkîr ʾîš ʾet-rēʿēhû*, Hiphil de נכר, «antes de que uno distinga a su prójimo», evocada luego en la Misná *Berajot* 1:2 para fijar el alba) y el yusivo Niphal אַל־יִוָּדַע (*ʾal-yiwwādaʿ*, pronunciado por Booz como deliberación interior o instrucción discreta, de ahí הָאִשָּׁה «la mujer») protegen tanto el buen nombre de Rut como la limpieza procesal del litigio que abrirá en la puerta."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 15,
+    "greek_text": "וַיֹּ֗אמֶר הָ֠בִי הַמִּטְפַּ֧חַת אֲשֶׁר־עָלַ֛יִךְ וְאֶֽחֳזִי־בָ֖הּ וַתֹּ֣אחֶז בָּ֑הּ וַיָּ֤מָד שֵׁשׁ־שְׂעֹרִים֙ וַיָּ֣שֶׁת עָלֶ֔יהָ וַיָּבֹ֖א הָעִֽיר׃",
+    "translation": "También le dijo: «Trae el manto que llevas puesto y sujétalo bien». Ella lo sujetó, y él midió seis medidas de cebada, se las puso a cuestas, y él entró en la ciudad.",
+    "translation_notes": "Las seis medidas de cebada como prenda y el sujeto masculino de *wayyābōʾ*: El imperativo הָבִי (*hābî*, Qal 2fs de יהב) pide extender הַמִּטְפַּחַת (*hammiṭpaḥat*, chal o manto amplio exterior de tela resistente, voz atestiguada solo aquí y en Is 3:22). En וַיָּמָד שֵׁשׁ־שְׂעֹרִים (*wayyāmod šēš-śeʿōrîm*, Qal *wayyiqtol* de מדד), el hebreo omite por elipsis coloquial la unidad de capacidad («seis [seahs] de cebada», equivalentes a dos efas o unos 30–40 kilos, carga considerable que Booz mismo le alza sobre la cabeza o los hombros: וַיָּשֶׁת עָלֶיהָ, de שׁית). Nota filológico-textual importante: el Texto Masorético de Leningrado lee en 3ms masculino וַיָּבֹא הָעִיר (*wayyābōʾ hāʿîr*, «y él entró en la ciudad» —aunque algunos manuscritos hebreos, la Peshitta y la Vulgata leen el femenino וַתָּבֹא «ella entró»—), indicando que Booz marcha sin demora hacia la ciudad para iniciar el trámite jurídico de 4:1."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 16,
+    "greek_text": "וַתָּבוֹא֙ אֶל־חֲמוֹתָ֔הּ וַתֹּ֖אמֶר מִי־אַ֣תְּ בִּתִּ֑י וַתַּ֨גֶּד־לָ֔הּ אֵ֛ת כָּל־אֲשֶׁ֥ר עָֽשָׂה־לָ֖הּ הָאִֽישׁ׃",
+    "translation": "Cuando ella llegó a donde estaba su suegra, esta le preguntó: «¿Quién eres, hija mía?». Entonces ella le contó todo lo que el hombre había hecho por ella,",
+    "translation_notes": "Eco literario de *mî-ʾat*: La pregunta de Noemí, מִי־אַתְּ בִּתִּי (*mî-ʾat bittî*, lit. «¿quién eres, hija mía?»), reproduce exactamente la pregunta nocturna de Booz en 3:9 (מִי־אָתּ), cerrando en inclusión la escena de la era. Filológicamente combina el realismo de la penumbra del amanecer (cf. v. 14) con el matiz idiomático predicativo que מִי adquiere ante pronombres personales en hebreo bíblico: «¿cómo te ha ido / en qué condición regresas, hija mía?» (¿como prometida redimida o aún como viuda desamparada?; cf. Gn 33:8; Jue 18:8)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 17,
+    "greek_text": "וַתֹּ֕אמֶר שֵׁשׁ־הַשְּׂעֹרִ֥ים הָאֵ֖לֶּה נָ֣תַן לִ֑י כִּ֚י אָמַ֣ר אֵלַ֔י אַל־תָּב֥וֹאִי רֵיקָ֖ם אֶל־חֲמוֹתֵֽךְ׃",
+    "translation": "y añadió: «Me dio estas seis medidas de cebada, pues me dijo: “No vayas con las manos vacías a tu suegra”».",
+    "translation_notes": "Segundo *Qere wela Ketiv* y la reversión teológica de *rêqām*: Al igual que en 3:5, aparece aquí un *qerê welōʾ ketîb*: el *Ketiv* consonántico omite el pronombre preposicional (כי אמר אל תבואי, «pues dijo: No vayas...»), mientras que el *Qere* masorético añade en la lectura אֵלַי (*ʾēlay*, «me dijo»). Literariamente, el adverbio רֵיקָם (*rêqām*, «vacía / con las manos vacías») aparece solo dos veces en todo el libro: en el amargo reproche de Noemí en 1:21 (וְרֵיקָם הֱשִׁיבַנִי יְהוָה, «vacía me hizo volver Yahvé») y aquí en labios de Booz (אַל־תָּבוֹאִי רֵיקָם אֶל־חֲמוֹתֵךְ). Las seis medidas de cebada son así unas arras simbólicas para Noemí que anuncian la inminente plenitud del capítulo 4."
+  },
+  {
+    "book": "RUT",
+    "chapter": 3,
+    "verse": 18,
+    "greek_text": "וַתֹּ֨אמֶר֙ שְׁבִ֣י בִתִּ֔י עַ֚ד אֲשֶׁ֣ר תֵּֽדְעִ֔ין אֵ֖יךְ יִפֹּ֣ל דָּבָ֑ר כִּ֣י לֹ֤א יִשְׁקֹט֙ הָאִ֔ישׁ כִּֽי־אִם־כִּלָּ֥ה הַדָּבָ֖ר הַיּֽוֹם׃",
+    "translation": "Entonces Noemí dijo: «Quédate tranquila, hija mía, hasta que sepas cómo se resuelve el asunto; porque aquel hombre no descansará hasta dejar concluido el asunto hoy mismo».",
+    "translation_notes": "Confianza serena y traspaso de la acción al tribunal de la puerta: Con el imperativo שְׁבִי בִתִּי (*šebî bittî*, Qal de ישׁב, «siéntate / aguarda quieta, hija mía») y el imperfecto 2fs con *nûn* paragógico תֵּדְעִין (*tēdeʿîn*), Noemí discierne el carácter diligente de Booz. El modismo אֵיךְ יִפֹּל דָּבָר (*ʾêk yippōl dābār*, lit. «cómo caerá la palabra/el asunto», metáfora originada en el echar suertes) equivale a «qué desenlace tendrá el caso». La construcción לֹא יִשְׁקֹט ... כִּי־אִם־כִּלָּה (*lōʾ yišqōṭ ... kî-ʾim-killâ*, Qal de שׁקט seguido de כִּי־אִם + Piel perfecto de כלה con valor de futuro anterior, «no reposará hasta haber finiquitado») prepara la transición inmediata al capítulo 4."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 1,
+    "greek_text": "וּבֹ֨עַז עָלָ֣ה הַשַּׁעַר֮ וַיֵּ֣שֶׁב שָׁם֒ וְהִנֵּ֨ה הַגֹּאֵ֤ל עֹבֵר֙ אֲשֶׁ֣ר דִּבֶּר־בֹּ֔עַז וַיֹּ֛אמֶר ס֥וּרָה שְׁבָה־פֹּ֖ה פְּלֹנִ֣י אַלְמֹנִ֑י וַיָּ֖סַר וַיֵּשֵֽׁב׃",
+    "translation": "Booz, por su parte, subió a la puerta de la ciudad y se sentó allí. Y he aquí que pasaba aquel pariente redentor de quien Booz había hablado; entonces Booz le dijo: «Acércate y siéntate aquí, Fulano de tal». Y él se acercó y se sentó.",
+    "translation_notes": "El foro jurídico de la puerta y la ironía de *pelōnî ʾalmōnî*: La anteposición del sujeto seguida de perfecto (וּבֹעַז עָלָה הַשַּׁעַר, *ûBōʿaz ʿālâ haššaʿar*) marca simultaneidad respecto a 3:16–18 y contrasta topográficamente «subir» a la ciudad con «bajar» a la era (3:3, 6). En las ciudades amuralladas de la Edad del Hierro israelita, la puerta (שַׁעַר, *šaʿar*) poseía cámaras laterales con bancos de piedra donde se reunían los ancianos para celebrar juicios, contratos y actos de levirato (Dt 21:19; 25:7; Am 5:12, 15). Con וְהִנֵּה הַגֹּאֵל עֹבֵר vuelve a brillar la providencia silenciosa (cf. 2:3–4). Aunque Booz sin duda lo llamó por su nombre real tras los imperativos cohortativos סוּרָה שְׁבָה־פֹּה (*sûrâ šebâ-pōh*), el narrador oculta deliberadamente su identidad tras la locución rimada פְּלֹנִי אַלְמֹנִי (*pelōnî ʾalmōnî*, de פלה «especificar» —raíz semítica de donde procede, vía el árabe *fulān*, el español «Fulano»— y אלם «mudo / innominado»; cf. 1S 21:3; 2R 6:8): suprema ironía literaria contra quien rehusará perpetuar el nombre del difunto (v. 6) y queda por ello sin nombre en la Escritura."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 2,
+    "greek_text": "וַיִּקַּ֞ח עֲשָׂרָ֧ה אֲנָשִׁ֛ים מִזִּקְנֵ֥י הָעִ֖יר וַיֹּ֣אמֶר שְׁבוּ־פֹ֑ה וַיֵּשֵֽׁבוּ׃",
+    "translation": "Luego Booz tomó a diez hombres de entre los ancianos de la ciudad y les dijo: «Siéntense aquí». Y ellos se sentaron.",
+    "translation_notes": "Quórum judicial de diez ancianos en la puerta: Booz convoca formalmente עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר (*ʿăśārâ ʾănāšîm mizziqnê hāʿîr*) mediante el imperativo Qal 2mp שְׁבוּ־פֹה (*šebû-fōh*, «siéntense aquí», pues «sentarse» constituía el acto técnico de abrir sesión judicial; cf. Sal 122:5; Pr 31:23). En la tradición rabínica (*Bava Batra* 91a; *Ketubot* 7b), este pasaje sirvió de fundamento escritural para el quórum público de diez varones libres (*minyán*) en actos jurídicos solemnes y bendiciones nupciales."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 3,
+    "greek_text": "וַיֹּ֨אמֶר֙ לַגֹּאֵ֔ל חֶלְקַת֙ הַשָּׂדֶ֔ה אֲשֶׁ֥ר לְאָחִ֖ינוּ לֶאֱלִימֶ֑לֶךְ מָכְרָ֣ה נָעֳמִ֔י הַשָּׁ֖בָה מִשְּׂדֵ֥ה מוֹאָֽב׃",
+    "translation": "Entonces dijo al pariente redentor: «Noemí, la que regresó del campo de Moab, ha puesto en venta la parcela de campo que pertenecía a nuestro hermano Elimelec.",
+    "translation_notes": "Planteamiento estratégico del rescate territorial: Booz antepone en foco sintáctico el objeto directo חֶלְקַת הַשָּׂדֶה אֲשֶׁר לְאָחִינוּ לֶאֱלִימֶלֶךְ (*ḥelqat haśśādeh ʾăšer leʾāḥînû leʾĔlîmelek*, usando אָחִינוּ «nuestro hermano» en sentido clánico solidario, Lv 25:25) y omite por ahora mencionar a Rut. El perfecto Qal מָכְרָה (*mākerâ*, de מכר) expresa en negociaciones contractuales hebreas una resolución presente puesta en marcha («ha resuelto vender / ofrece en venta», análogo a נָתַתִּי en Gn 23:11, 13; o bien la cesión del usufructo de la tierra patrimonial hasta el jubileo conforme a Lv 25:15–16, 25), dado que en los vv. 5 y 9 la adquisición se efectúa directamente מִיַּד נָעֳמִי («de mano de Noemí»). Reaparece הַשָּׁבָה con acento paroxítono (cf. 1:22; 2:6)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 4,
+    "greek_text": "וַאֲנִ֨י אָמַ֜רְתִּי אֶגְלֶ֧ה אָזְנְךָ֣ לֵאמֹ֗ר קְ֠נֵה נֶ֥גֶד הַֽיֹּשְׁבִים֮ וְנֶ֣גֶד זִקְנֵ֣י עַמִּי֒ אִם־תִּגְאַל֙ גְּאָ֔ל וְאִם־לֹ֨א יִגְאַ֜ל הַגִּ֣ידָה לִּ֗י וְאֵֽדְעָה֙ כִּ֣י אֵ֤ין זוּלָֽתְךָ֙ לִגְא֔וֹל וְאָנֹכִ֖י אַחֲרֶ֑יךָ וַיֹּ֖אמֶר אָנֹכִ֥י אֶגְאָֽל׃",
+    "translation": "Y yo pensé ponerlo en tu conocimiento y decirte: “Adquiérela en presencia de los que están aquí sentados y en presencia de los ancianos de mi pueblo. Si quieres redimir, redime; pero si no vas a redimir, decláramelo para que yo lo sepa, porque no hay otro fuera de ti para redimir, y yo estoy después de ti”». Él respondió: «Yo redimiré».",
+    "translation_notes": "Modismo jurídico *גָּלָה אֹזֶן*, enálage de persona y variante Ketiv/Qere: La locución אֶגְלֶה אָזְנְךָ (*ʾeḡleh ʾoznekā*, lit. «descubriré tu oído», apartar el cabello o turbante para confiar un asunto importante; cf. 1S 9:15; 20:2) equivale a «notificarte oficialmente». En el Texto Masorético ocurre un llamativo cambio de 2ms a 3ms entre אִם־תִּגְאַל גְּאָל («si redimes, redime») y וְאִם־לֹא יִגְאַל (*weʾim-lōʾ yiḡʾal*, lit. «y si él no redime», giro deferente indirecto de cortesía forense al enunciar la negativa ante el tribunal). Nota textual masorética: tras el imperativo enfático הַגִּידָה לִּי (*haggîdâ llî*), el *Ketiv* escribe ואדע (*weʾēdaʿ*), mientras que el *Qere* vocaliza el cohortativo largo וְאֵדְעָה (*weʾēdeʿâ*, con *hēʾ* paragógico de finalidad: «para que yo sepa»). Creyendo que solo se trata de sumar tierras sin herederos a su propio patrimonio, el pariente acepta al instante con pronombre tónico: אָנֹכִי אֶגְאָל (*ʾānōkî ʾeḡʾāl*)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 5,
+    "greek_text": "וַיֹּ֣אמֶר בֹּ֔עַז בְּיוֹם־קְנוֹתְךָ֥ הַשָּׂדֶ֖ה מִיַּ֣ד נָעֳמִ֑י וּ֠מֵאֵת ר֣וּת הַמּוֹאֲבִיָּ֤ה אֵֽשֶׁת־הַמֵּת֙ קָנִ֔יתָה לְהָקִ֥ים שֵׁם־הַמֵּ֖ת עַל־נַחֲלָתֽוֹ׃",
+    "translation": "Entonces Booz dijo: «El día en que adquieras el campo de mano de Noemí, adquieres también a Rut la moabita, viuda del difunto, a fin de perpetuar el nombre del difunto sobre su heredad».",
+    "translation_notes": "La gran variante Ketiv/Qere de *קָנָה* y la vinculación entre tierra y viuda: Nota textual masorética fundamental: el *Ketiv* consonántico escribe קניתי (*qānîtî*, 1cs «yo adquiero», explicado por algunos como desinencia arcaica/escribal o como declaración de Booz de que él tomaría a Rut), pero el *Qere* masorético —respaldado por LXX, Siríaca, Targum, Vulgata y exigido por la lógica jurídica del v. 6— lee קָנִיתָה (*qānîtâ*, Qal perfecto 2ms con grafía plena de -tâ, «tú adquieres»). Asimismo, וּמֵאֵת רוּת (*ûmēʾēt Rût*, lit. «y de parte de Rut» o cruce sintáctico equivalente a וְגַם אֶת־רוּת como explicita el propio Booz en 4:10) revela la condición decisiva: en el derecho consuetudinario aplicado por Booz, el rescate del patrimonio (Lv 25:25) es indivisible del deber de desposar a אֵשֶׁת־הַמֵּת (*ʾēšet-hammēt*, «la viuda del difunto») לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ (*lehāqîm šēm-hammēt ʿal-naḥălātô*, Hiphil infinitivo de קום, «para levantar/perpetuar el nombre del difunto sobre su heredad», fórmula del levirato en Dt 25:6–7)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 6,
+    "greek_text": "וַיֹּ֣אמֶר הַגֹּאֵ֗ל לֹ֤א אוּכַל֙ לִגְאָל־לִ֔י פֶּן־אַשְׁחִ֖ית אֶת־נַחֲלָתִ֑י גְּאַל־לְךָ֤ אַתָּה֙ אֶת־גְּאֻלָּתִ֔י כִּ֥י לֹא־אוּכַ֖ל לִגְאֹֽל׃",
+    "translation": "Respondió entonces el redentor: «No puedo redimir para mí, no sea que perjudique mi propia heredad. Ejerce tú para ti mi derecho de redención, porque yo no puedo redimir».",
+    "translation_notes": "Renuncia por cálculo patrimonial y variante Ketiv/Qere: Nota textual masorética: el *Ketiv* trae la grafía plena לגאול, mientras que el *Qere* lee לִגְאָל־לִי (*liḡʾol-lî*, infinitivo constructo Qal abreviado con *qāmeṣ ḥāṭûf* por pérdida de acento ante *maqqēf*, a diferencia del tónico לִגְאֹל al final del versículo). La cláusula preventiva פֶּן־אַשְׁחִית אֶת־נַחֲלָתִי (*pen-ʾašḥît ʾet-naḥălātî*, Hiphil de שׁחת, «no sea que arruine/menoscabe mi heredad») descubre el móvil económico de «Fulano»: si desembolsaba capital propio para comprar el campo de Noemí pero el hijo nacido de Rut heredaba legalmente la parcela a nombre de Mahlón, su inversión saldría definitivamente de su patrimonio familiar. Con גְּאַל־לְךָ אַתָּה אֶת־גְּאֻלָּתִי (*geʾal-lekā ʾattâ ʾet-geʾullātî*), transfiere formalmente su derecho preferente (גְּאֻלָּה) a Booz."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 7,
+    "greek_text": "וְזֹאת֩ לְפָנִ֨ים בְּיִשְׂרָאֵ֜ל עַל־הַגְּאוּלָּ֤ה וְעַל־הַתְּמוּרָה֙ לְקַיֵּ֣ם כָּל־דָּבָ֔ר שָׁלַ֥ף אִ֛ישׁ נַעֲל֖וֹ וְנָתַ֣ן לְרֵעֵ֑הוּ וְזֹ֥את הַתְּעוּדָ֖ה בְּיִשְׂרָאֵֽל׃",
+    "translation": "Antiguamente había esta costumbre en Israel tocante a la redención y a la cesión de derechos, para ratificar cualquier trato: uno se quitaba la sandalia y se la entregaba al otro; y esto servía de testimonio legal en Israel.",
+    "translation_notes": "Rito jurídico de la sandalia (*šālaf naʿălô*) en el Antiguo Cercano Oriente: El inciso explicativo וְזֹאת לְפָנִים בְּיִשְׂרָאֵל (*wezōʾt lefānîm beYiśrāʾēl*, «y esto [se hacía] antaño en Israel») evidencia que el libro fue redactado en época monárquica, cuando las escrituras selladas ante testigos (cf. Jer 32:9–15) habían sustituido al rito arcaico. El verbo לְקַיֵּם (*leqayyēm*, infinitivo Piel de קום, «ratificar / convalidar jurídicamente», rasgo léxico de hebreo clásico tardío afín al arameo imperial; cf. Est 9:29, 31; Sal 119:28) abarca tanto הַגְּאוּלָּה («la redención») como הַתְּמוּרָה (*hattemûrâ*, «la permuta / transferencia de derechos», Lv 27:10). A diferencia de la ceremonia punitiva de *ḥălîṣâ* en Dt 25:9–10 —donde la cuñada despreciada arrancaba la sandalia al cuñado reacio y escupía ante él—, aquí se trata de una cesión contractual pacífica (paralela a tablillas jurídicas hurritas de Nuzi, donde entregar el calzado simbolizaba transferir el derecho de pisar y poseer el fundo): שָׁלַף אִישׁ נַעֲלוֹ (*šālaf ʾîš naʿălô*, Qal perfecto de שׁלף), sirviendo como הַתְּעוּדָה (*hatteʿûdâ*, «el testimonio / documento viviente de ratificación», cf. Is 8:16)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 8,
+    "greek_text": "וַיֹּ֧אמֶר הַגֹּאֵ֛ל לְבֹ֖עַז קְנֵה־לָ֑ךְ וַיִּשְׁלֹ֖ף נַעֲלֽוֹ׃",
+    "translation": "Así pues, el redentor dijo a Booz: «Adquiérelo para ti»; y se quitó la sandalia.",
+    "translation_notes": "Consumación formal de la cesión: En קְנֵה־לָךְ (*qenēh-lāk*, imperativo Qal 2ms de קנה), la preposición con sufijo masculino 2ms adopta vocalización pausal לָךְ (*lāk* por *lekā* ante *ʾatnāḥ*; cf. Gn 27:37; Nm 23:18, razón por la cual analizadores automáticos a veces la etiquetan mecánicamente como 2fs). Conforme a la explicación del v. 7, el sujeto de וַיִּשְׁלֹף נַעֲלוֹ (*wayyišlōf naʿălô*, «y se quitó su sandalia») es el pariente más cercano, quien entrega el calzado a Booz perfeccionando el traspaso."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 9,
+    "greek_text": "וַיֹּאמֶר֩ בֹּ֨עַז לַזְּקֵנִ֜ים וְכָל־הָעָ֗ם עֵדִ֤ים אַתֶּם֙ הַיּ֔וֹם כִּ֤י קָנִ֨יתִי֙ אֶת־כָּל־אֲשֶׁ֣ר לֶֽאֱלִימֶ֔לֶךְ וְאֵ֛ת כָּל־אֲשֶׁ֥ר לְכִלְי֖וֹן וּמַחְל֑וֹן מִיַּ֖ד נָעֳמִֽי׃",
+    "translation": "Entonces Booz dijo a los ancianos y a todo el pueblo: «Ustedes son testigos hoy de que adquiero de mano de Noemí todo lo que pertenecía a Elimelec y todo lo que pertenecía a Quelión y a Mahlón.",
+    "translation_notes": "Declaración performativa ante testigos e inversión quiástica de los hijos: Booz abre (v. 9) y cierra (v. 10) su proclamación oficial con la inclusión forense עֵדִים אַתֶּם הַיּוֹם (*ʿēdîm ʾattem hayyôm*, «testigos son ustedes hoy»). El perfecto Qal קָנִיתִי (*qānîtî*) es un perfecto performativo jurídico («adquiero en este acto»). Nótese el sutil orden inverso לְכִלְיוֹן וּמַחְלוֹן (*leKilyôn ûMaḥlôn*, frente a 1:2, 5): el discurso coloca deliberadamente a Mahlón al final para empalmar de inmediato en el v. 10 con «Rut la moabita, viuda de Mahlón», revelando recién aquí con cuál de los dos hermanos había estado casada Rut."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 10,
+    "greek_text": "וְגַ֣ם אֶת־ר֣וּת הַמֹּאֲבִיָּה֩ אֵ֨שֶׁת מַחְל֜וֹן קָנִ֧יתִי לִ֣י לְאִשָּׁ֗ה לְהָקִ֤ים שֵׁם־הַמֵּת֙ עַל־נַ֣חֲלָת֔וֹ וְלֹא־יִכָּרֵ֧ת שֵׁם־הַמֵּ֛ת מֵעִ֥ם אֶחָ֖יו וּמִשַּׁ֣עַר מְקוֹמ֑וֹ עֵדִ֥ים אַתֶּ֖ם הַיּֽוֹם׃",
+    "translation": "Y también adquiero como esposa mía a Rut la moabita, viuda de Mahlón, para perpetuar el nombre del difunto sobre su heredad, a fin de que el nombre del difunto no sea borrado de entre sus hermanos ni de la puerta de su ciudad. Ustedes son testigos hoy».",
+    "translation_notes": "Matrimonio redentor y preservación del nombre en Israel: Booz aplica el mismo verbo performativo קָנִיתִי לִי לְאִשָּׁה (*qānîtî lî leʾiššâ*, «adquiero para mí por esposa», derecho matrimonial legítimo sin connotación mercantil cosificadora) asumiendo con generosidad sacrificada lo que «Fulano» rechazó: לְהָקִים שֵׁם־הַמֵּת (*lehāqîm šēm-hammēt*) para que וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת (*welōʾ-yikkārēt šēm-hammēt*, Niphal *yiqtol* de כרת, «no sea cortado / extirpado el nombre del difunto»; cf. Dt 25:6 יִמָּחֶה). En la antropología bíblica, la extinción del nombre en los registros del clan (מֵעִם אֶחָיו) y del consejo cívico (וּמִשַּׁעַר מְקוֹמוֹ) equivalía a una segunda muerte social."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 11,
+    "greek_text": "וַיֹּ֨אמְר֜וּ כָּל־הָעָ֧ם אֲשֶׁר־בַּשַּׁ֛עַר וְהַזְּקֵנִ֖ים עֵדִ֑ים יִתֵּן֩ יְהוָ֨ה אֶֽת־הָאִשָּׁ֜ה הַבָּאָ֣ה אֶל־בֵּיתֶ֗ךָ כְּרָחֵ֤ל ׀ וּכְלֵאָה֙ אֲשֶׁ֨ר בָּנ֤וּ שְׁתֵּיהֶם֙ אֶת־בֵּ֣ית יִשְׂרָאֵ֔ל וַעֲשֵׂה־חַ֣יִל בְּאֶפְרָ֔תָה וּקְרָא־שֵׁ֖ם בְּבֵ֥ית לָֽחֶם׃",
+    "translation": "Todo el pueblo que estaba en la puerta y los ancianos respondieron: «¡Somos testigos! Que Yahvé haga a la mujer que entra en tu casa como a Raquel y a Lea, las cuales edificaron juntas la casa de Israel; y que tú prosperes con honor en Efrata y alcances renombre en Belén.",
+    "translation_notes": "Ratificación popular e inclusión de la moabita junto a Raquel y Lea: Con la concisa aclamación de una sola palabra עֵדִים (*ʿēdîm*, «¡[Somos] testigos!»), la asamblea convalida el pacto y prorrumpe en una bendición nupcial extraordinaria: la extranjera moabita (aludida delicadamente como הָאִשָּׁה הַבָּאָה אֶל־בֵּיתֶךָ) es equiparada a las matriarcas fundadoras כְּרָחֵל וּכְלֵאָה (*keRāḥēl ûkeLēʾâ*, nombrando primero a Raquel, sepultada precisamente junto a Efrata-Belén, Gn 35:19), quienes בָּנוּ שְׁתֵּיהֶם אֶת־בֵּית יִשְׂרָאֵל (*bānû šetêhem ʾet-bêt Yiśrāʾēl*, juego paronomástico clásico entre בָּנָה «edificar» y בֵּן «hijo», con sufijo 3mp en שְׁתֵּיהֶם como en 1:19). Siguen dos imperativos Qal 2ms de bendición dirigidos a Booz: וַעֲשֵׂה־חַיִל בְּאֶפְרָתָה (*waʿăśēh-ḥayil beʾEfrātâ*, eco de 2:1 y 3:11) y וּקְרָא־שֵׁם בְּבֵית לָחֶם (*ûqerāʾ-šēm beBêt Lāḥem*, «haz célebre un nombre en Belén»): quien renunció a su interés para salvar el *nombre* ajeno recibe un nombre inmortal en el linaje davídico."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 12,
+    "greek_text": "וִיהִ֤י בֵֽיתְךָ֙ כְּבֵ֣ית פֶּ֔רֶץ אֲשֶׁר־יָלְדָ֥ה תָמָ֖ר לִֽיהוּדָ֑ה מִן־הַזֶּ֗רַע אֲשֶׁ֨ר יִתֵּ֤ן יְהוָה֙ לְךָ֔ מִן־הַֽנַּעֲרָ֖ה הַזֹּֽאת׃",
+    "translation": "Y que tu casa llegue a ser como la casa de Fares, el que Tamar dio a luz a Judá, por la descendencia que Yahvé te dará de esta joven».",
+    "translation_notes": "Paralelo tipológico con Tamar y Fares (Gn 38): Con el yusivo וִיהִי בֵיתְךָ כְּבֵית פֶּרֶץ (*wîhî bêtekā kebêt Pereṣ*), los ancianos conectan directamente la historia de Rut y Booz con el episodio de Tamar y Judá en Génesis 38: también Tamar era una viuda forastera privada de descendencia que arriesgó su honor con audacia para preservar la simiente familiar, dando a luz a פֶּרֶץ (*Pereṣ*, «Fares», de פרץ «abrir brecha»), antepasado directo del clan efrateo de Belén (vv. 18–21). Ambas mujeres reaparecerán unidas en la genealogía mesiánica de Mateo 1:3, 5."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 13,
+    "greek_text": "וַיִּקַּ֨ח בֹּ֤עַז אֶת־רוּת֙ וַתְּהִי־ל֣וֹ לְאִשָּׁ֔ה וַיָּבֹ֖א אֵלֶ֑יהָ וַיִּתֵּ֨ן יְהוָ֥ה לָ֛הּ הֵרָי֖וֹן וַתֵּ֥לֶד בֵּֽן׃",
+    "translation": "Tomó, pues, Booz a Rut y ella llegó a ser su esposa; y cuando se unió a ella, Yahvé le concedió concebir y ella dio a luz un hijo.",
+    "translation_notes": "La segunda intervención directa de Yahvé en el libro: Tras la fórmula matrimonial clásica וַיִּקַּח בֹּעַז אֶת־רוּת וַתְּהִי־לוֹ לְאִשָּׁה (que contrasta con וַיִּשְׂאוּ en 1:4) y el eufemismo conyugal וַיָּבֹא אֵלֶיהָ (*wayyābōʾ ʾēlêhā*), el narrador atribuye por segunda y última vez en todo el libro una acción directa a Dios: וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן (*wayyittēn Yahwê lāh hērāyôn*, «y Yahvé le dio concepción»). El sustantivo הֵרָיוֹן (*hērāyôn*, de הרה, en esta forma absoluta exacta único en la Biblia Hebrea; cf. Os 9:11 y Gn 3:16 הֵרֹנֵךְ) subraya que tras diez años de esterilidad en Moab (1:4), la fecundidad es don soberano de Yahvé: Dios abre el libro dando *pan* en Belén (1:6) y lo corona dando *vida* en el vientre de Rut (4:13)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 14,
+    "greek_text": "וַתֹּאמַ֤רְנָה הַנָּשִׁים֙ אֶֽל־נָעֳמִ֔י בָּר֣וּךְ יְהוָ֔ה אֲ֠שֶׁר לֹ֣א הִשְׁבִּ֥ית לָ֛ךְ גֹּאֵ֖ל הַיּ֑וֹם וְיִקָּרֵ֥א שְׁמ֖וֹ בְּיִשְׂרָאֵֽל׃",
+    "translation": "Entonces las mujeres dijeron a Noemí: «¡Bendito sea Yahvé, que hoy no te ha dejado sin redentor! ¡Que su nombre sea célebre en Israel!",
+    "translation_notes": "El coro de mujeres y el niño recién nacido como *gōʾēl* de Noemí: El coro femenino de Belén que en 1:19 preguntaba consternado «¿Es esta Noemí?» reaparece en inclusión estructural para entonar una *berakáh* (בָּרוּךְ יְהוָה). Sorprendentemente, en אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם (*ʾăšer lōʾ hišbît lāk gōʾēl hayyôm*, Hiphil perfecto de שׁבת, «hacer cesar / dejar faltar»), el título גֹּאֵל (*gōʾēl*) se desplaza de Booz al propio niño recién nacido (como confirma el v. 15 «pues tu nuera... lo ha dado a luz»): el nieto es el redentor viviente que rescatará la vejez de Noemí y cuyo nombre será proclamado en Israel (וְיִקָּרֵא שְׁמוֹ בְּיִשְׂרָאֵל, Niphal optativo de קרא), anticipando la gloria de su nieto David."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 15,
+    "greek_text": "וְהָ֤יָה לָךְ֙ לְמֵשִׁ֣יב נֶ֔פֶשׁ וּלְכַלְכֵּ֖ל אֶת־שֵׂיבָתֵ֑ךְ כִּ֣י כַלָּתֵ֤ךְ אֲֽשֶׁר־אֲהֵבַ֨תֶךְ֙ יְלָדַ֔תּוּ אֲשֶׁר־הִיא֙ ט֣וֹבָה לָ֔ךְ מִשִּׁבְעָ֖ה בָּנִֽים׃",
+    "translation": "Él será el restaurador de tu vida y el sustento de tu vejez; pues lo ha dado a luz tu nuera, que te ama y que es para ti mejor que siete hijos».",
+    "translation_notes": "Clímax de *šûb* y elogio supremo de Rut sobre siete hijos: El participio Hiphil לְמֵשִׁיב נֶפֶשׁ (*lemēšîb nefeš*, de שׁוב, «restaurador del aliento vital / del alma», cf. Sal 19:8; 23:3; Lam 1:16) lleva a su plenitud teológica el verbo clave שׁוּב del capítulo 1: quien decía que Yahvé la había hecho volver (הֱשִׁיבַנִי, 1:21) vacía, recibe ahora a quien restaura su vida y sustenta sus canas (וּלְכַלְכֵּל אֶת־שֵׂיבָתֵךְ, infinitivo Pilpel de כול, cf. Gn 45:11; 50:21). Nótense las formas verbales con sufijo אֲהֵבַתֶךְ (*ʾăhēbatek*, Qal perfecto 3fs de אהב + sufijo 2fs) e יְלָדַתּוּ (*yelādattû*, Qal perfecto 3fs de ילד + sufijo 3ms asimilado). En una cultura patriarcal donde tener «siete hijos» varones representaba la cúspide proverbial de la bendición materna (1S 2:5; Jer 15:9; Job 1:2), declarar que una nuera extranjera moabita «es para ti mejor que siete hijos» (טוֹבָה לָךְ מִשִּׁבְעָה בָּנִים) constituye uno de los tributos más audaces de todo el Antiguo Testamento."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 16,
+    "greek_text": "וַתִּקַּ֨ח נָעֳמִ֤י אֶת־הַיֶּ֨לֶד֙ וַתְּשִׁתֵ֣הוּ בְחֵיקָ֔הּ וַתְּהִי־ל֖וֹ לְאֹמֶֽנֶת׃",
+    "translation": "Tomó entonces Noemí al niño, lo puso en su regazo y fue su cuidadora.",
+    "translation_notes": "De manos vacías a brazos llenos: Con וַתִּקַּח נָעֳמִי אֶת־הַיֶּלֶד (*wattiqqaḥ Nāʿomî ʾet-hayyeled*), el sustantivo הַיֶּלֶד («el niño») reaparece por única vez desde 1:5 (donde «la mujer» había quedado privada de שְׁנֵי יְלָדֶיהָ, «sus dos niños»), sellando la restauración de Noemí. Ponerlo בְחֵיקָהּ (*beḥêqāh*, «en su seno / regazo», cf. Nm 11:12; 1R 3:20) y llegar a ser לְאֹמֶנֶת (*leʾōmenet*, participio activo femenino Qal de אמן, «nodriza, aya, tutora encargada de la crianza», equivalente femenino de אֹמֵן en Nm 11:12; 2R 10:1; Est 2:7) expresa tanto ternura de abuela como acogida jurídica del heredero en el seno familiar."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 17,
+    "greek_text": "וַתִּקְרֶאנָה֩ ל֨וֹ הַשְּׁכֵנ֥וֹת שֵׁם֙ לֵאמֹ֔ר יֻלַּד־בֵּ֖ן לְנָעֳמִ֑י וַתִּקְרֶ֤אנָֽה שְׁמוֹ֙ עוֹבֵ֔ד ה֥וּא אֲבִי־יִשַׁ֖י אֲבִ֥י דָוִֽד׃",
+    "translation": "Las vecinas le pusieron nombre, diciendo: «¡Le ha nacido un hijo a Noemí!». Y lo llamaron Obed. Él fue el padre de Isaí, padre de David.",
+    "translation_notes": "Imposición comunitaria del nombre *ʿÔbēd* y revelación de David: Caso único en toda la Biblia Hebrea en que las vecinas (הַשְּׁכֵנוֹת, *haššekēnôt*) imponen el nombre al recién nacido, proclamando con pasivo divino Pual יֻלַּד־בֵּן לְנָעֳמִי (*yullad-bēn leNāʿomî*, «ha nacido un hijo a Noemí»; cf. Is 9:5). El nombre עוֹבֵד (*ʿÔbēd*, participio activo Qal de עבד, «el que sirve / siervo») sintetiza su misión de servir a Noemí y adorar a Yahvé. De pronto, la frase final הוּא אֲבִי־יִשַׁי אֲבִי דָוִד (*hûʾ ʾăbî-Yišay ʾăbî Dāwid*) ilumina retrospectivamente todo el relato: la fidelidad silenciosa (*ḥesed*) de una moabita y un campesino piadoso de Belén en la oscura era de los jueces fue el cauce elegido por Dios para traer al mundo al rey David."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 18,
+    "greek_text": "וְאֵ֨לֶּה֙ תּוֹלְד֣וֹת פָּ֔רֶץ פֶּ֖רֶץ הוֹלִ֥יד אֶת־חֶצְרֽוֹן׃",
+    "translation": "Estas son las generaciones de Fares: Fares engendró a Hezrón,",
+    "translation_notes": "Encabezado *tôledôt* de diez generaciones reales: La fórmula solemne וְאֵלֶּה תּוֹלְדוֹת פָּרֶץ (*weʾēlleh tôledôt Pāreṣ*, con forma pausal פָּרֶץ seguida inmediatamente de la contextual פֶּרֶץ) enlaza el libro de Rut con las genealogías décimas del Pentateuco (Gn 5; 11:10–26; cf. Gn 2:4 y el calco griego Βίβλος γενέσεως en Mt 1:1). El uso constante del Hiphil הוֹלִיד (*hôlîd*, de ילד, «engendró», característico de la tradición sacerdotal y de 1Cr 2:4–15) traza diez eslabones desde Fares hasta David. חֶצְרוֹן (*Ḥeṣrôn*, «Hezrón»; griego Ἑσρώμ en Mt 1:3) encabezó uno de los clanes principales de Judá que descendieron a Egipto (Gn 46:12; Nm 26:21)."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 19,
+    "greek_text": "וְחֶצְרוֹן֙ הוֹלִ֣יד אֶת־רָ֔ם וְרָ֖ם הוֹלִ֥יד אֶת־עַמִּֽינָדָֽב׃",
+    "translation": "Hezrón engendró a Ram, y Ram engendró a Aminadab;",
+    "translation_notes": "Eslabones del período egipcio: רָם (*Rām*, «exaltado / excelso»; vertido Ἀράμ «Aram» en LXX y Mt 1:3–4; cf. 1Cr 2:9–10) representa la segunda generación del tronco de Hezrón, y עַמִּינָדָב (*ʿAmmînādāb*, nombre teóforo de parentesco «mi Pariente [divino] es generoso / noble») fue suegro del sumo sacerdote Aarón (Éx 6:23), entrelazando tempranamente las líneas tribal real y sacerdotal."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 20,
+    "greek_text": "וְעַמִּֽינָדָב֙ הוֹלִ֣יד אֶת־נַחְשׁ֔וֹן וְנַחְשׁ֖וֹן הוֹלִ֥יד אֶת־שַׂלְמָֽה׃",
+    "translation": "Aminadab engendró a Naasón, y Naasón engendró a Salmá;",
+    "translation_notes": "El príncipe del éxodo y la variante ortográfica *Śalmâ*: נַחְשׁוֹן (*Naḥšôn*, «Naasón») fue el caudillo (*nāśîʾ*) de toda la tribu de Judá durante el éxodo y el censo del Sinaí (Nm 1:7; 2:3; 7:12). Nótese con precisión filológica que el Texto Masorético escribe aquí al final del v. 20 שַׂלְמָה (*Śalmâ*, cf. שַׂלְמָא en 1Cr 2:11, «manto / vestidura»), mientras que al inicio del v. 21 lo escribe con sufijo -ôn: שַׂלְמוֹן (*Śalmôn*), preservando ambas variantes tradicionales del mismo antropónimo."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 21,
+    "greek_text": "וְשַׂלְמוֹן֙ הוֹלִ֣יד אֶת־בֹּ֔עַז וּבֹ֖עַז הוֹלִ֥יד אֶת־עוֹבֵֽד׃",
+    "translation": "Salmón engendró a Booz, y Booz engendró a Obed;",
+    "translation_notes": "Booz en el séptimo lugar de honor y conexión con Mateo 1:5: En la genealogía decenal desde Fares hasta David, בֹּעַז (*Bōʿaz*, hijo de שַׂלְמוֹן *Śalmôn*) ocupa la privilegiada séptima posición simbólica (análoga a Enoc en Gn 5:21–24), mientras que עוֹבֵד (*ʿÔbēd*) integra jurídicamente la descendencia biológica de Booz con la restitución del nombre de Mahlón. En el Nuevo Testamento, Mateo 1:5 reproduce literalmente estos eslabones añadiendo a las dos madres gentiles incorporadas por la fe a Israel: «Salmón engendró, de Rahab, a Booz; y Booz engendró, de Rut, a Obed»."
+  },
+  {
+    "book": "RUT",
+    "chapter": 4,
+    "verse": 22,
+    "greek_text": "וְעֹבֵד֙ הוֹלִ֣יד אֶת־יִשָׁ֔י וְיִשַׁ֖י הוֹלִ֥יד אֶת־דָּוִֽד׃",
+    "translation": "Obed engendró a Isaí, e Isaí engendró a David.",
+    "translation_notes": "Culminación davídica y horizonte mesiánico: Nótese la alternancia ortográfica masorética entre la grafía defectiva וְעֹבֵד (*weʿŌbēd*) frente a la plena עוֹבֵד (vv. 17, 21), así como la vocalización pausal יִשָׁי (*Yišāy*) seguida de la contextual וְיִשַׁי (*weYišay*). La palabra final del libro, דָּוִד (*Dāwid*, décima generación desde Fares), cierra magistralmente el arco canónico: la obra que comenzó «en los días en que gobernaban los jueces» con hambre, exilio y muerte (1:1–5) desemboca en el pastor-rey ungido de Belén (1S 16:1–13; 2S 7:12–16), prefigurando la genealogía de Jesucristo, «hijo de David» (Mt 1:1, 5–6; Lc 3:31–32)."
+  }
+]

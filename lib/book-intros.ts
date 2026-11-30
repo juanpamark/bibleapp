@@ -443,6 +443,46 @@ export const NT_BOOK_INTROS: Record<string, BookIntro> = {
   },
 };
 
+export const OT_BOOK_INTROS: Record<string, BookIntro> = {
+  RUT: {
+    book: 'RUT',
+    fullTitle: 'Libro de Rut',
+    categoryLabel: 'Narrativa Histórica · 4 capítulos',
+    authorAndDate:
+      'Su autor es anónimo. Aunque los hechos transcurren en la época turbulenta de los Jueces («en los días en que gobernaban los jueces», 1:1, hacia los siglos XII–XI a. C.), la genealogía final que desemboca en David (4:17–22) y la explicación de antiguas costumbres legales (4:7) sitúan su redacción durante la monarquía davídica o la etapa temprana de restauración.',
+    audienceAndOccasion:
+      'Dirigido al pueblo de Israel, el relato contrasta la violencia y el caos moral del período de los Jueces con la integridad silenciosa de personas comunes en Belén. Al mismo tiempo, muestra que una mujer extranjera de Moab —pueblo históricamente enfrentado con Israel— puede ser acogida plenamente bajo las alas de Yahvé y llegar a ser bisabuela del rey David.',
+    centralTheme:
+      'La providencia cotidiana de Yahvé obra a través del amor leal (ḥesed) y la figura legal del pariente redentor (gōʾēl), transformando la viudez, el hambre y el vacío de Noemí en plenitud, descendencia y esperanza mesiánica.',
+    readingKeys: [
+      'De la plenitud al vacío y de regreso a la plenitud: el libro avanza desde una hambruna en Belén («casa de pan») y el duelo en Moab (capítulo 1) hasta la cosecha abundante y una cuna llena en Belén (capítulo 4).',
+      'Dos palabras clave en hebreo: presta atención a ḥesed («amor leal / bondad fiel más allá del deber») en Rut y Booz, y a gōʾēl («pariente redentor»), el familiar que asume el costo de rescatar la tierra y el nombre del desamparado.',
+      'Bajo las alas de Yahvé: observa cómo la oración de Booz en 2:12 («que halles refugio bajo las alas de Yahvé») se cumple en 3:9 a través de la propia generosidad obediente de Booz.',
+    ],
+  },
+  JON: {
+    book: 'JON',
+    fullTitle: 'Libro de Jonás',
+    categoryLabel: 'Profetas Menores · 4 capítulos',
+    authorAndDate:
+      'El protagonista es Jonás hijo de Amitai, profeta del reino del norte (procedente de Gat-héfer, en Galilea) mencionado en 2 Reyes 14:25 durante el reinado de Jeroboam II (siglo VIII a. C.), cuando el Imperio asirio y su capital Nínive representaban la potencia más temida y cruel del Oriente Próximo.',
+    audienceAndOccasion:
+      'A diferencia de los demás libros proféticos —centrados en los discursos del profeta—, Jonás es una obra maestra narrativa e irónica acerca del propio profeta. Fue escrita para confrontar el exclusivismo religioso de Israel y revelar que el cuidado compasivo del Creador se extiende también hacia las naciones paganas que se arrepienten.',
+    centralTheme:
+      'La misericordia soberana de Yahvé no cabe en las fronteras nacionales ni en los prejuicios de su mensajero: Dios persigue tanto a una ciudad enemiga culpable como al corazón endurecido y resentido de su propio profeta.',
+    readingKeys: [
+      'Simetría en dos mitades: los capítulos 1–2 muestran a Jonás huyendo por mar frente a marineros paganos temerosos de Dios; los capítulos 3–4 lo muestran en tierra frente a ninivitas arrepentidos, cerrando con la pregunta abierta de Dios a Jonás (y al lector).',
+      'Todo obedece menos el profeta: el viento, el mar, los marineros, el gran pez, los habitantes de Nínive, el ricino, el gusano y el viento solano responden de inmediato a la voz de Yahvé, mientras Jonás discute con la gracia divina.',
+      'La señal de Jonás: en el capítulo 2 resuena la oración desde las profundidades del Seol, que Jesús retomará en Mateo 12:39–41 como signo profético de su muerte, resurrección y llamado al arrepentimiento.',
+    ],
+  },
+};
+
+export const ALL_BOOK_INTROS: Record<string, BookIntro> = {
+  ...OT_BOOK_INTROS,
+  ...NT_BOOK_INTROS,
+};
+
 export function getBookIntro(code: string): BookIntro | undefined {
-  return NT_BOOK_INTROS[code.toUpperCase()];
+  return ALL_BOOK_INTROS[code.toUpperCase()];
 }

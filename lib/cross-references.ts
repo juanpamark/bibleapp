@@ -238,6 +238,38 @@ export function tokenizeNoteWithRefs(text: string): NoteToken[] {
 
 // Pasajes paralelos y conexiones temáticas clave del NT (por capítulo o versículo)
 const CURATED_PARALLELS: Record<string, Array<{ book: string; chapter: number; verse: number }>> = {
+  'RUT_1_16': [
+    { book: 'MAT', chapter: 1, verse: 5 },
+    { book: 'RUT', chapter: 2, verse: 12 },
+  ],
+  'RUT_2_12': [
+    { book: 'RUT', chapter: 3, verse: 9 },
+    { book: 'MAT', chapter: 23, verse: 37 },
+  ],
+  'RUT_4_21': [
+    { book: 'MAT', chapter: 1, verse: 5 },
+    { book: 'LUK', chapter: 3, verse: 32 },
+  ],
+  'MAT_1_5': [
+    { book: 'RUT', chapter: 4, verse: 21 },
+    { book: 'RUT', chapter: 1, verse: 16 },
+  ],
+  'JON_1_17': [
+    { book: 'MAT', chapter: 12, verse: 40 },
+    { book: 'LUK', chapter: 11, verse: 30 },
+  ],
+  'JON_2_9': [
+    { book: 'REV', chapter: 7, verse: 10 },
+    { book: 'ACT', chapter: 4, verse: 12 },
+  ],
+  'JON_3_5': [
+    { book: 'MAT', chapter: 12, verse: 41 },
+    { book: 'LUK', chapter: 11, verse: 32 },
+  ],
+  'MAT_12_40': [
+    { book: 'JON', chapter: 1, verse: 17 },
+    { book: 'JON', chapter: 3, verse: 5 },
+  ],
   'JHN_1_1': [
     { book: '1JN', chapter: 1, verse: 1 },
     { book: 'COL', chapter: 1, verse: 15 },

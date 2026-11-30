@@ -16,8 +16,8 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import { supabase, VerseRecord, UserNote } from '@/lib/supabase';
-import { NT_BOOKS, AVAILABLE_BOOKS, getBookMeta } from '@/lib/constants';
-import { NT_BOOK_INTROS } from '@/lib/book-intros';
+import { AVAILABLE_BOOKS, getBookMeta } from '@/lib/constants';
+import { ALL_BOOK_INTROS } from '@/lib/book-intros';
 import { STUDY_PLANS, BIBLICAL_THEMES } from '@/lib/study-catalog';
 import { getNotes, getAllHighlights, getBookmarkItems, VerseHighlight, BookmarkMetaItem } from '@/lib/storage';
 import { getOfflineChapterFromIdb, searchOfflineVerses } from '@/lib/offline-bible';
@@ -82,6 +82,60 @@ const BOOK_ALIASES: Record<string, string> = {
   judas: 'JUD',
   apocalipsis: 'REV',
   ap: 'REV',
+  // Antiguo Testamento
+  genesis: 'GEN',
+  gen: 'GEN',
+  gn: 'GEN',
+  exodo: 'EXO',
+  ex: 'EXO',
+  levitico: 'LEV',
+  lv: 'LEV',
+  numeros: 'NUM',
+  nm: 'NUM',
+  deuteronomio: 'DEU',
+  dt: 'DEU',
+  josue: 'JOS',
+  jueces: 'JDG',
+  rut: 'RUT',
+  rt: 'RUT',
+  '1 samuel': '1SA',
+  '2 samuel': '2SA',
+  '1 reyes': '1KI',
+  '2 reyes': '2KI',
+  '1 cronicas': '1CH',
+  '2 cronicas': '2CH',
+  esdras: 'EZR',
+  nehemias: 'NEH',
+  ester: 'EST',
+  job: 'JOB',
+  salmos: 'PSA',
+  salmo: 'PSA',
+  sal: 'PSA',
+  proverbios: 'PRO',
+  prov: 'PRO',
+  pr: 'PRO',
+  eclesiastes: 'ECC',
+  cantares: 'SNG',
+  isaias: 'ISA',
+  is: 'ISA',
+  jeremias: 'JER',
+  lamentaciones: 'LAM',
+  ezequiel: 'EZK',
+  daniel: 'DAN',
+  dn: 'DAN',
+  oseas: 'HOS',
+  joel: 'JOL',
+  amos: 'AMO',
+  abdias: 'OBA',
+  jonas: 'JON',
+  jon: 'JON',
+  miqueas: 'MIC',
+  nahum: 'NAM',
+  habacuc: 'HAB',
+  sofonias: 'ZEP',
+  hageo: 'HAG',
+  zacarias: 'ZEC',
+  malaquias: 'MAL',
 };
 
 function normalizeText(str: string): string {
@@ -103,11 +157,11 @@ function parseScriptureRef(rawQuery: string): { book: string; chapter: number; v
 
   const matchedCode =
     BOOK_ALIASES[rawBook] ||
-    NT_BOOKS.find((b) => normalizeText(b.name).startsWith(rawBook))?.code;
+    AVAILABLE_BOOKS.find((b) => normalizeText(b.name).startsWith(rawBook))?.code;
 
   if (!matchedCode) return null;
   const meta = getBookMeta(matchedCode);
-  if (!meta) return null;
+  if (!meta || !meta.isAvailable) return null;
   const safeChapter = Math.min(Math.max(0, chapter), meta.chapters);
   return { book: matchedCode, chapter: safeChapter, verse };
 }
@@ -285,7 +339,7 @@ export default function GlobalSearchModal({
       (t) => normalizeText(t.name).includes(q) || normalizeText(t.desc).includes(q)
     );
 
-    const intros = Object.values(NT_BOOK_INTROS).filter(
+    const intros = Object.values(ALL_BOOK_INTROS).filter(
       (intro) =>
         normalizeText(intro.fullTitle).includes(q) ||
         normalizeText(intro.authorAndDate).includes(q) ||

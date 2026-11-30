@@ -126,6 +126,13 @@ body {
   transition: background-color 200ms ease, color 200ms ease;
 }
 
+/* Tipografía semítica calibrada para hebreo y arameo vocalizados (niqqud + te'amim) */
+.font-hebrew,
+[dir='rtl'] {
+  font-family: "Noto Serif Hebrew", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif;
+  line-height: 2.05;
+}
+
 /* Selección de texto armónica */
 ::selection {
   background-color: rgb(var(--color-primary) / 0.25);

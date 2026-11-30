@@ -12,7 +12,7 @@ import {
   Download,
   CheckCircle2,
 } from 'lucide-react';
-import { NT_BOOKS, OT_BOOKS, BookMeta, getBookMeta } from '@/lib/constants';
+import { NT_BOOKS, OT_BOOKS, AVAILABLE_BOOKS, BookMeta, getBookMeta } from '@/lib/constants';
 import { getRecentPassages, LastReadPosition } from '@/lib/storage';
 import { useSwipeToClose } from '@/lib/useSwipeToClose';
 import {
@@ -148,7 +148,7 @@ export default function BookChapterSheet({
             >
               {b.name}
             </span>
-            {b.testament === 'AT' && (
+            {!b.isAvailable && (
               <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant flex-shrink-0">
                 Próximamente
               </span>
@@ -167,7 +167,7 @@ export default function BookChapterSheet({
         {/* Acordeón de Contexto (Cap. 0) + Capítulos */}
         {isExpanded && (
           <div className="px-3 pt-2 pb-4 space-y-2.5 animate-fade-in">
-            {b.testament !== 'AT' ? (
+            {b.isAvailable ? (
               <>
                 <button
                   type="button"
@@ -234,7 +234,9 @@ export default function BookChapterSheet({
   };
 
   const totalMatches = filteredOT.length + filteredNT.length;
-  const isNtOfflineReady = Boolean(offlineMeta.completedAt && offlineMeta.downloadedBooks.length >= 27);
+  const isNtOfflineReady = Boolean(
+    offlineMeta.completedAt && offlineMeta.downloadedBooks.length >= AVAILABLE_BOOKS.length
+  );
 
   return (
     <div
