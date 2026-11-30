@@ -1,0 +1,3304 @@
+[
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 1,
+    "lang": "he",
+    "text": "מַשָּׂ֖א נִֽינְוֵ֑ה סֵ֧פֶר חֲז֛וֹן נַח֖וּם הָאֶלְקֹשִֽׁי׃",
+    "words": [
+      {
+        "surface": "מַשָּׂ֖א",
+        "lemma": "4853 b",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "נִֽינְוֵ֑ה",
+        "lemma": "5210",
+        "morph": "HNp"
+      },
+      {
+        "surface": "סֵ֧פֶר",
+        "lemma": "5612 a",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "חֲז֛וֹן",
+        "lemma": "2377",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "נַח֖וּם",
+        "lemma": "5151",
+        "morph": "HNp"
+      },
+      {
+        "surface": "הָאֶלְקֹשִֽׁי",
+        "lemma": "d/512",
+        "morph": "HTd/Ngmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 2,
+    "lang": "he",
+    "text": "אֵ֣ל קַנּ֤וֹא וְנֹקֵם֙ יְהוָ֔ה נֹקֵ֥ם יְהוָ֖ה וּבַ֣עַל חֵמָ֑ה נֹקֵ֤ם יְהוָה֙ לְצָרָ֔יו וְנוֹטֵ֥ר ה֖וּא לְאֹיְבָֽיו׃",
+    "words": [
+      {
+        "surface": "אֵ֣ל",
+        "lemma": "410",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "קַנּ֤וֹא",
+        "lemma": "7072",
+        "morph": "HAamsa"
+      },
+      {
+        "surface": "וְנֹקֵם֙",
+        "lemma": "c/5358",
+        "morph": "HC/Vqrmsa"
+      },
+      {
+        "surface": "יְהוָ֔ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "נֹקֵ֥ם",
+        "lemma": "5358",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "יְהוָ֖ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "וּבַ֣עַל",
+        "lemma": "c/1167",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "חֵמָ֑ה",
+        "lemma": "2534",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "נֹקֵ֤ם",
+        "lemma": "5358",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "יְהוָה֙",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "לְצָרָ֔יו",
+        "lemma": "l/6862 c",
+        "morph": "HR/Ncmpc/Sp3ms"
+      },
+      {
+        "surface": "וְנוֹטֵ֥ר",
+        "lemma": "c/5201",
+        "morph": "HC/Vqrmsa"
+      },
+      {
+        "surface": "ה֖וּא",
+        "lemma": "1931",
+        "morph": "HPp3ms"
+      },
+      {
+        "surface": "לְאֹיְבָֽיו",
+        "lemma": "l/341",
+        "morph": "HR/Vqrmpc/Sp3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 3,
+    "lang": "he",
+    "text": "יְהֹוָ֗ה אֶ֤רֶךְ אַפַּ֨יִם֙ וּגְדָל־כֹּ֔חַ וְנַקֵּ֖ה לֹ֣א יְנַקֶּ֑ה יְהוָ֗ה בְּסוּפָ֤ה וּבִשְׂעָרָה֙ דַּרְכּ֔וֹ וְעָנָ֖ן אֲבַ֥ק רַגְלָֽיו׃",
+    "words": [
+      {
+        "surface": "יְהֹוָ֗ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "אֶ֤רֶךְ",
+        "lemma": "750",
+        "morph": "HAamsc"
+      },
+      {
+        "surface": "אַפַּ֨יִם֙",
+        "lemma": "639",
+        "morph": "HNcmda"
+      },
+      {
+        "surface": "וּגְדָל",
+        "lemma": "c/1419 a",
+        "morph": "HC/Aamsc"
+      },
+      {
+        "surface": "כֹּ֔חַ",
+        "lemma": "3581 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְנַקֵּ֖ה",
+        "lemma": "c/5352",
+        "morph": "HC/Vpa"
+      },
+      {
+        "surface": "לֹ֣א",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "יְנַקֶּ֑ה",
+        "lemma": "5352",
+        "morph": "HVpi3ms"
+      },
+      {
+        "surface": "יְהוָ֗ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "בְּסוּפָ֤ה",
+        "lemma": "b/5492 a",
+        "morph": "HR/Ncfsa"
+      },
+      {
+        "surface": "וּבִשְׂעָרָה֙",
+        "lemma": "c/b/8183",
+        "morph": "HC/R/Ncfsa"
+      },
+      {
+        "surface": "דַּרְכּ֔וֹ",
+        "lemma": "1870",
+        "morph": "HNcbsc/Sp3ms"
+      },
+      {
+        "surface": "וְעָנָ֖ן",
+        "lemma": "c/6051",
+        "morph": "HC/Ncmsa"
+      },
+      {
+        "surface": "אֲבַ֥ק",
+        "lemma": "80",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "רַגְלָֽיו",
+        "lemma": "7272",
+        "morph": "HNcfdc/Sp3ms"
+      }
+    ],
+    "variants": [
+      {
+        "ketiv": "וגדול",
+        "qere": "וּגְדָל",
+        "lemma": "c/1419 a",
+        "morph": "HC/Aamsc"
+      }
+    ]
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 4,
+    "lang": "he",
+    "text": "גּוֹעֵ֤ר בַּיָּם֙ וַֽיַּבְּשֵׁ֔הוּ וְכָל־הַנְּהָר֖וֹת הֶֽחֱרִ֑יב אֻמְלַ֤ל בָּשָׁן֙ וְכַרְמֶ֔ל וּפֶ֥רַח לְבָנ֖וֹן אֻמְלָֽל׃",
+    "words": [
+      {
+        "surface": "גּוֹעֵ֤ר",
+        "lemma": "1605",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "בַּיָּם֙",
+        "lemma": "b/3220",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "וַֽיַּבְּשֵׁ֔הוּ",
+        "lemma": "c/3001",
+        "morph": "HC/Vpw3ms/Sp3ms"
+      },
+      {
+        "surface": "וְכָל",
+        "lemma": "c/3605",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "הַנְּהָר֖וֹת",
+        "lemma": "d/5104",
+        "morph": "HTd/Ncmpa"
+      },
+      {
+        "surface": "הֶֽחֱרִ֑יב",
+        "lemma": "2717 a",
+        "morph": "HVhp3ms"
+      },
+      {
+        "surface": "אֻמְלַ֤ל",
+        "lemma": "535",
+        "morph": "HVKp3ms"
+      },
+      {
+        "surface": "בָּשָׁן֙",
+        "lemma": "1316",
+        "morph": "HNp"
+      },
+      {
+        "surface": "וְכַרְמֶ֔ל",
+        "lemma": "c/3760",
+        "morph": "HC/Np"
+      },
+      {
+        "surface": "וּפֶ֥רַח",
+        "lemma": "c/6525",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "לְבָנ֖וֹן",
+        "lemma": "3844",
+        "morph": "HNp"
+      },
+      {
+        "surface": "אֻמְלָֽל",
+        "lemma": "535",
+        "morph": "HVKp3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 5,
+    "lang": "he",
+    "text": "הָרִים֙ רָעֲשׁ֣וּ מִמֶּ֔נּוּ וְהַגְּבָע֖וֹת הִתְמֹגָ֑גוּ וַתִּשָּׂ֤א הָאָ֨רֶץ֙ מִפָּנָ֔יו וְתֵבֵ֖ל וְכָל־יֹ֥שְׁבֵי בָֽהּ׃",
+    "words": [
+      {
+        "surface": "הָרִים֙",
+        "lemma": "2022",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "רָעֲשׁ֣וּ",
+        "lemma": "7493",
+        "morph": "HVqp3cp"
+      },
+      {
+        "surface": "מִמֶּ֔נּוּ",
+        "lemma": "4480 a",
+        "morph": "HR/Sp1cp"
+      },
+      {
+        "surface": "וְהַגְּבָע֖וֹת",
+        "lemma": "c/d/1389",
+        "morph": "HC/Td/Ncfpa"
+      },
+      {
+        "surface": "הִתְמֹגָ֑גוּ",
+        "lemma": "4127",
+        "morph": "HVrp3cp"
+      },
+      {
+        "surface": "וַתִּשָּׂ֤א",
+        "lemma": "c/5375",
+        "morph": "HC/Vqw3fs"
+      },
+      {
+        "surface": "הָאָ֨רֶץ֙",
+        "lemma": "d/776",
+        "morph": "HTd/Ncbsa"
+      },
+      {
+        "surface": "מִפָּנָ֔יו",
+        "lemma": "m/6440",
+        "morph": "HR/Ncbpc/Sp3ms"
+      },
+      {
+        "surface": "וְתֵבֵ֖ל",
+        "lemma": "c/8398",
+        "morph": "HC/Ncfsa"
+      },
+      {
+        "surface": "וְכָל",
+        "lemma": "c/3605",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "יֹ֥שְׁבֵי",
+        "lemma": "3427",
+        "morph": "HVqrmpc"
+      },
+      {
+        "surface": "בָֽהּ",
+        "lemma": "b",
+        "morph": "HR/Sp3fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 6,
+    "lang": "he",
+    "text": "לִפְנֵ֤י זַעְמוֹ֙ מִ֣י יַֽעֲמ֔וֹד וּמִ֥י יָק֖וּם בַּחֲר֣וֹן אַפּ֑וֹ חֲמָתוֹ֙ נִתְּכָ֣ה כָאֵ֔שׁ וְהַצֻּרִ֖ים נִתְּצ֥וּ מִמֶּֽנּוּ׃",
+    "words": [
+      {
+        "surface": "לִפְנֵ֤י",
+        "lemma": "l/6440",
+        "morph": "HR/Ncbpc"
+      },
+      {
+        "surface": "זַעְמוֹ֙",
+        "lemma": "2195",
+        "morph": "HNcmsc/Sp3ms"
+      },
+      {
+        "surface": "מִ֣י",
+        "lemma": "4310",
+        "morph": "HTi"
+      },
+      {
+        "surface": "יַֽעֲמ֔וֹד",
+        "lemma": "5975",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "וּמִ֥י",
+        "lemma": "c/4310",
+        "morph": "HC/Ti"
+      },
+      {
+        "surface": "יָק֖וּם",
+        "lemma": "6965 b",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "בַּחֲר֣וֹן",
+        "lemma": "b/2740",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "אַפּ֑וֹ",
+        "lemma": "639",
+        "morph": "HNcmsc/Sp3ms"
+      },
+      {
+        "surface": "חֲמָתוֹ֙",
+        "lemma": "2534",
+        "morph": "HNcfsc/Sp3ms"
+      },
+      {
+        "surface": "נִתְּכָ֣ה",
+        "lemma": "5413",
+        "morph": "HVNp3fs"
+      },
+      {
+        "surface": "כָאֵ֔שׁ",
+        "lemma": "k/784",
+        "morph": "HRd/Ncbsa"
+      },
+      {
+        "surface": "וְהַצֻּרִ֖ים",
+        "lemma": "c/d/6697",
+        "morph": "HC/Td/Ncmpa"
+      },
+      {
+        "surface": "נִתְּצ֥וּ",
+        "lemma": "5422",
+        "morph": "HVNp3cp"
+      },
+      {
+        "surface": "מִמֶּֽנּוּ",
+        "lemma": "4480 a",
+        "morph": "HR/Sp3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 7,
+    "lang": "he",
+    "text": "ט֣וֹב יְהוָ֔ה לְמָע֖וֹז בְּי֣וֹם צָרָ֑ה וְיֹדֵ֖עַ חֹ֥סֵי בֽוֹ׃",
+    "words": [
+      {
+        "surface": "ט֣וֹב",
+        "lemma": "2896 a",
+        "morph": "HAamsa"
+      },
+      {
+        "surface": "יְהוָ֔ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "לְמָע֖וֹז",
+        "lemma": "l/4581",
+        "morph": "HR/Ncmsa"
+      },
+      {
+        "surface": "בְּי֣וֹם",
+        "lemma": "b/3117",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "צָרָ֑ה",
+        "lemma": "6869 b",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "וְיֹדֵ֖עַ",
+        "lemma": "c/3045",
+        "morph": "HC/Vqrmsa"
+      },
+      {
+        "surface": "חֹ֥סֵי",
+        "lemma": "2620",
+        "morph": "HVqrmpc"
+      },
+      {
+        "surface": "בֽוֹ",
+        "lemma": "b",
+        "morph": "HR/Sp3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 8,
+    "lang": "he",
+    "text": "וּבְשֶׁ֣טֶף עֹבֵ֔ר כָּלָ֖ה יַעֲשֶׂ֣ה מְקוֹמָ֑הּ וְאֹיְבָ֖יו יְרַדֶּף־חֹֽשֶׁךְ׃",
+    "words": [
+      {
+        "surface": "וּבְשֶׁ֣טֶף",
+        "lemma": "c/b/7858",
+        "morph": "HC/R/Ncmsa"
+      },
+      {
+        "surface": "עֹבֵ֔ר",
+        "lemma": "5674 a",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "כָּלָ֖ה",
+        "lemma": "3617",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "יַעֲשֶׂ֣ה",
+        "lemma": "6213 a",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "מְקוֹמָ֑הּ",
+        "lemma": "4725",
+        "morph": "HNcmsc/Sp3fs"
+      },
+      {
+        "surface": "וְאֹיְבָ֖יו",
+        "lemma": "c/341",
+        "morph": "HC/Vqrmpc/Sp3ms"
+      },
+      {
+        "surface": "יְרַדֶּף",
+        "lemma": "7291",
+        "morph": "HVpi3ms"
+      },
+      {
+        "surface": "חֹֽשֶׁךְ",
+        "lemma": "2822",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 9,
+    "lang": "he",
+    "text": "מַה־תְּחַשְּׁבוּן֙ אֶל־יְהוָ֔ה כָּלָ֖ה ה֣וּא עֹשֶׂ֑ה לֹֽא־תָק֥וּם פַּעֲמַ֖יִם צָרָֽה׃",
+    "words": [
+      {
+        "surface": "מַה",
+        "lemma": "4100",
+        "morph": "HTi"
+      },
+      {
+        "surface": "תְּחַשְּׁבוּן֙",
+        "lemma": "2803",
+        "morph": "HVpi2mp/Sn"
+      },
+      {
+        "surface": "אֶל",
+        "lemma": "413",
+        "morph": "HR"
+      },
+      {
+        "surface": "יְהוָ֔ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "כָּלָ֖ה",
+        "lemma": "3617",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "ה֣וּא",
+        "lemma": "1931",
+        "morph": "HPp3ms"
+      },
+      {
+        "surface": "עֹשֶׂ֑ה",
+        "lemma": "6213 a",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "לֹֽא",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "תָק֥וּם",
+        "lemma": "6965 b",
+        "morph": "HVqi3fs"
+      },
+      {
+        "surface": "פַּעֲמַ֖יִם",
+        "lemma": "6471",
+        "morph": "HNcfda"
+      },
+      {
+        "surface": "צָרָֽה",
+        "lemma": "6869 b",
+        "morph": "HNcfsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 10,
+    "lang": "he",
+    "text": "כִּ֚י עַד־סִירִ֣ים סְבֻכִ֔ים וּכְסָבְאָ֖ם סְבוּאִ֑ים אֻ֨כְּל֔וּ כְּקַ֥שׁ יָבֵ֖שׁ מָלֵֽא׃",
+    "words": [
+      {
+        "surface": "כִּ֚י",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "עַד",
+        "lemma": "5704",
+        "morph": "HR"
+      },
+      {
+        "surface": "סִירִ֣ים",
+        "lemma": "5518 b",
+        "morph": "HNcfpa"
+      },
+      {
+        "surface": "סְבֻכִ֔ים",
+        "lemma": "5440",
+        "morph": "HVqsmpa"
+      },
+      {
+        "surface": "וּכְסָבְאָ֖ם",
+        "lemma": "c/k/5435",
+        "morph": "HC/R/Ncmsc/Sp3mp"
+      },
+      {
+        "surface": "סְבוּאִ֑ים",
+        "lemma": "5433 a",
+        "morph": "HVqsmpa"
+      },
+      {
+        "surface": "אֻ֨כְּל֔וּ",
+        "lemma": "398",
+        "morph": "HVQp3cp"
+      },
+      {
+        "surface": "כְּקַ֥שׁ",
+        "lemma": "k/7179",
+        "morph": "HR/Ncmsa"
+      },
+      {
+        "surface": "יָבֵ֖שׁ",
+        "lemma": "3002",
+        "morph": "HAamsa"
+      },
+      {
+        "surface": "מָלֵֽא",
+        "lemma": "4392",
+        "morph": "HAamsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 11,
+    "lang": "he",
+    "text": "מִמֵּ֣ךְ יָצָ֔א חֹשֵׁ֥ב עַל־יְהוָ֖ה רָעָ֑ה יֹעֵ֖ץ בְּלִיָּֽעַל׃",
+    "words": [
+      {
+        "surface": "מִמֵּ֣ךְ",
+        "lemma": "4480 a",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "יָצָ֔א",
+        "lemma": "3318",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "חֹשֵׁ֥ב",
+        "lemma": "2803",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "יְהוָ֖ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "רָעָ֑ה",
+        "lemma": "7451 c",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "יֹעֵ֖ץ",
+        "lemma": "3289",
+        "morph": "HVqrmsc"
+      },
+      {
+        "surface": "בְּלִיָּֽעַל",
+        "lemma": "1100",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 12,
+    "lang": "he",
+    "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה אִם־שְׁלֵמִים֙ וְכֵ֣ן רַבִּ֔ים וְכֵ֥ן נָגֹ֖זּוּ וְעָבָ֑ר וְעִ֨נִּתִ֔ךְ לֹ֥א אֲעַנֵּ֖ךְ עֽוֹד׃",
+    "words": [
+      {
+        "surface": "כֹּ֣ה",
+        "lemma": "3541",
+        "morph": "HD"
+      },
+      {
+        "surface": "אָמַ֣ר",
+        "lemma": "559",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "יְהוָ֗ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "אִם",
+        "lemma": "518 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "שְׁלֵמִים֙",
+        "lemma": "8003",
+        "morph": "HAampa"
+      },
+      {
+        "surface": "וְכֵ֣ן",
+        "lemma": "c/3651 c",
+        "morph": "HC/Tm"
+      },
+      {
+        "surface": "רַבִּ֔ים",
+        "lemma": "7227 a",
+        "morph": "HAampa"
+      },
+      {
+        "surface": "וְכֵ֥ן",
+        "lemma": "c/3651 c",
+        "morph": "HC/Tm"
+      },
+      {
+        "surface": "נָגֹ֖זּוּ",
+        "lemma": "1494",
+        "morph": "HVNp3cp"
+      },
+      {
+        "surface": "וְעָבָ֑ר",
+        "lemma": "c/5674 a",
+        "morph": "HC/Vqp3ms"
+      },
+      {
+        "surface": "וְעִ֨נִּתִ֔ךְ",
+        "lemma": "c/6031 b",
+        "morph": "HC/Vpp1cs/Sp2fs"
+      },
+      {
+        "surface": "לֹ֥א",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "אֲעַנֵּ֖ךְ",
+        "lemma": "6031 b",
+        "morph": "HVpi1cs/Sp2fs"
+      },
+      {
+        "surface": "עֽוֹד",
+        "lemma": "5750",
+        "morph": "HD"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 13,
+    "lang": "he",
+    "text": "וְעַתָּ֕ה אֶשְׁבֹּ֥ר מֹטֵ֖הוּ מֵֽעָלָ֑יִךְ וּמוֹסְרֹתַ֖יִךְ אֲנַתֵּֽק׃",
+    "words": [
+      {
+        "surface": "וְעַתָּ֕ה",
+        "lemma": "c/6258",
+        "morph": "HC/D"
+      },
+      {
+        "surface": "אֶשְׁבֹּ֥ר",
+        "lemma": "7665",
+        "morph": "HVqi1cs"
+      },
+      {
+        "surface": "מֹטֵ֖הוּ",
+        "lemma": "4132",
+        "morph": "HNcmsc/Sp3ms"
+      },
+      {
+        "surface": "מֵֽעָלָ֑יִךְ",
+        "lemma": "m/5921 a",
+        "morph": "HR/R/Sp2fs"
+      },
+      {
+        "surface": "וּמוֹסְרֹתַ֖יִךְ",
+        "lemma": "c/4147",
+        "morph": "HC/Ncbpc/Sp2fs"
+      },
+      {
+        "surface": "אֲנַתֵּֽק",
+        "lemma": "5423",
+        "morph": "HVpi1cs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 14,
+    "lang": "he",
+    "text": "וְצִוָּ֤ה עָלֶ֨יךָ֙ יְהוָ֔ה לֹֽא־יִזָּרַ֥ע מִשִּׁמְךָ֖ ע֑וֹד מִבֵּ֨ית אֱלֹהֶ֜יךָ אַכְרִ֨ית פֶּ֧סֶל וּמַסֵּכָ֛ה אָשִׂ֥ים קִבְרֶ֖ךָ כִּ֥י קַלּֽוֹתָ׃",
+    "words": [
+      {
+        "surface": "וְצִוָּ֤ה",
+        "lemma": "c/6680",
+        "morph": "HC/Vpp3ms"
+      },
+      {
+        "surface": "עָלֶ֨יךָ֙",
+        "lemma": "5921 a",
+        "morph": "HR/Sp2ms"
+      },
+      {
+        "surface": "יְהוָ֔ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "לֹֽא",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "יִזָּרַ֥ע",
+        "lemma": "2232",
+        "morph": "HVNi3ms"
+      },
+      {
+        "surface": "מִשִּׁמְךָ֖",
+        "lemma": "m/8034",
+        "morph": "HR/Ncmsc/Sp2ms"
+      },
+      {
+        "surface": "ע֑וֹד",
+        "lemma": "5750",
+        "morph": "HD"
+      },
+      {
+        "surface": "מִבֵּ֨ית",
+        "lemma": "m/1004 b",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "אֱלֹהֶ֜יךָ",
+        "lemma": "430",
+        "morph": "HNcmpc/Sp2ms"
+      },
+      {
+        "surface": "אַכְרִ֨ית",
+        "lemma": "3772",
+        "morph": "HVhi1cs"
+      },
+      {
+        "surface": "פֶּ֧סֶל",
+        "lemma": "6459",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וּמַסֵּכָ֛ה",
+        "lemma": "c/4541 a",
+        "morph": "HC/Ncfsa"
+      },
+      {
+        "surface": "אָשִׂ֥ים",
+        "lemma": "7760 a",
+        "morph": "HVqi1cs"
+      },
+      {
+        "surface": "קִבְרֶ֖ךָ",
+        "lemma": "6913",
+        "morph": "HNcmsc/Sp2ms"
+      },
+      {
+        "surface": "כִּ֥י",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "קַלּֽוֹתָ",
+        "lemma": "7043",
+        "morph": "HVqp2ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 1,
+    "verse": 15,
+    "wlcRef": "2:1",
+    "lang": "he",
+    "text": "הִנֵּ֨ה עַל־הֶהָרִ֜ים רַגְלֵ֤י מְבַשֵּׂר֙ מַשְׁמִ֣יעַ שָׁל֔וֹם חָגִּ֧י יְהוּדָ֛ה חַגַּ֖יִךְ שַׁלְּמִ֣י נְדָרָ֑יִךְ כִּי֩ לֹ֨א יוֹסִ֥יף ע֛וֹד לַֽעֲבָר־בָּ֥ךְ בְּלִיַּ֖עַל כֻּלֹּ֥ה נִכְרָֽת׃",
+    "words": [
+      {
+        "surface": "הִנֵּ֨ה",
+        "lemma": "2009",
+        "morph": "HTm"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "הֶהָרִ֜ים",
+        "lemma": "d/2022",
+        "morph": "HTd/Ncmpa"
+      },
+      {
+        "surface": "רַגְלֵ֤י",
+        "lemma": "7272",
+        "morph": "HNcfdc"
+      },
+      {
+        "surface": "מְבַשֵּׂר֙",
+        "lemma": "1319",
+        "morph": "HVprmsa"
+      },
+      {
+        "surface": "מַשְׁמִ֣יעַ",
+        "lemma": "8085",
+        "morph": "HVhrmsa"
+      },
+      {
+        "surface": "שָׁל֔וֹם",
+        "lemma": "7965",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "חָגִּ֧י",
+        "lemma": "2287",
+        "morph": "HVqv2fs"
+      },
+      {
+        "surface": "יְהוּדָ֛ה",
+        "lemma": "3063",
+        "morph": "HNp"
+      },
+      {
+        "surface": "חַגַּ֖יִךְ",
+        "lemma": "2282",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "שַׁלְּמִ֣י",
+        "lemma": "7999 a",
+        "morph": "HVpv2fs"
+      },
+      {
+        "surface": "נְדָרָ֑יִךְ",
+        "lemma": "5088",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "כִּי֩",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "לֹ֨א",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "יוֹסִ֥יף",
+        "lemma": "3254",
+        "morph": "HVhi3ms"
+      },
+      {
+        "surface": "ע֛וֹד",
+        "lemma": "5750",
+        "morph": "HD"
+      },
+      {
+        "surface": "לַֽעֲבָר",
+        "lemma": "l/5674 a",
+        "morph": "HR/Vqc"
+      },
+      {
+        "surface": "בָּ֥ךְ",
+        "lemma": "b",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "בְּלִיַּ֖עַל",
+        "lemma": "1100",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "כֻּלֹּ֥ה",
+        "lemma": "3605",
+        "morph": "HNcmsc/Sp3ms"
+      },
+      {
+        "surface": "נִכְרָֽת",
+        "lemma": "3772",
+        "morph": "HVNp3ms"
+      }
+    ],
+    "variants": [
+      {
+        "ketiv": "לעבור",
+        "qere": "לַֽעֲבָר",
+        "lemma": "l/5674 a",
+        "morph": "HR/Vqc"
+      }
+    ]
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 1,
+    "wlcRef": "2:2",
+    "lang": "he",
+    "text": "עָלָ֥ה מֵפִ֛יץ עַל־פָּנַ֖יִךְ נָצ֣וֹר מְצֻרָ֑ה צַפֵּה־דֶ֨רֶךְ֙ חַזֵּ֣ק מָתְנַ֔יִם אַמֵּ֥ץ כֹּ֖חַ מְאֹֽד׃",
+    "words": [
+      {
+        "surface": "עָלָ֥ה",
+        "lemma": "5927",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "מֵפִ֛יץ",
+        "lemma": "6327 b",
+        "morph": "HVhrmsa"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "פָּנַ֖יִךְ",
+        "lemma": "6440",
+        "morph": "HNcbpc/Sp2fs"
+      },
+      {
+        "surface": "נָצ֣וֹר",
+        "lemma": "5341",
+        "morph": "HVqa"
+      },
+      {
+        "surface": "מְצֻרָ֑ה",
+        "lemma": "4694",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "צַפֵּה",
+        "lemma": "6822",
+        "morph": "HVpv2ms"
+      },
+      {
+        "surface": "דֶ֨רֶךְ֙",
+        "lemma": "1870",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "חַזֵּ֣ק",
+        "lemma": "2388",
+        "morph": "HVpv2ms"
+      },
+      {
+        "surface": "מָתְנַ֔יִם",
+        "lemma": "4975",
+        "morph": "HNcmda"
+      },
+      {
+        "surface": "אַמֵּ֥ץ",
+        "lemma": "553",
+        "morph": "HVpv2ms"
+      },
+      {
+        "surface": "כֹּ֖חַ",
+        "lemma": "3581 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מְאֹֽד",
+        "lemma": "3966",
+        "morph": "HD"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 2,
+    "wlcRef": "2:3",
+    "lang": "he",
+    "text": "כִּ֣י שָׁ֤ב יְהוָה֙ אֶת־גְּא֣וֹן יַעֲקֹ֔ב כִּגְא֖וֹן יִשְׂרָאֵ֑ל כִּ֤י בְקָקוּם֙ בֹּֽקְקִ֔ים וּזְמֹרֵיהֶ֖ם שִׁחֵֽתוּ׃",
+    "words": [
+      {
+        "surface": "כִּ֣י",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "שָׁ֤ב",
+        "lemma": "7725",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "יְהוָה֙",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "אֶת",
+        "lemma": "853",
+        "morph": "HTo"
+      },
+      {
+        "surface": "גְּא֣וֹן",
+        "lemma": "1347",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "יַעֲקֹ֔ב",
+        "lemma": "3290",
+        "morph": "HNp"
+      },
+      {
+        "surface": "כִּגְא֖וֹן",
+        "lemma": "k/1347",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "יִשְׂרָאֵ֑ל",
+        "lemma": "3478",
+        "morph": "HNp"
+      },
+      {
+        "surface": "כִּ֤י",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "בְקָקוּם֙",
+        "lemma": "1238 b",
+        "morph": "HVqp3cp/Sp3mp"
+      },
+      {
+        "surface": "בֹּֽקְקִ֔ים",
+        "lemma": "1238 b",
+        "morph": "HVqrmpa"
+      },
+      {
+        "surface": "וּזְמֹרֵיהֶ֖ם",
+        "lemma": "c/2156",
+        "morph": "HC/Ncfpc/Sp3mp"
+      },
+      {
+        "surface": "שִׁחֵֽתוּ",
+        "lemma": "7843",
+        "morph": "HVpp3cp"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 3,
+    "wlcRef": "2:4",
+    "lang": "he",
+    "text": "מָגֵ֨ן גִּבֹּרֵ֜יהוּ מְאָדָּ֗ם אַנְשֵׁי־חַ֨יִל֙ מְתֻלָּעִ֔ים בְּאֵשׁ־פְּלָד֥וֹת הָרֶ֖כֶב בְּי֣וֹם הֲכִינ֑וֹ וְהַבְּרֹשִׁ֖ים הָרְעָֽלוּ׃",
+    "words": [
+      {
+        "surface": "מָגֵ֨ן",
+        "lemma": "4043",
+        "morph": "HNcbsc"
+      },
+      {
+        "surface": "גִּבֹּרֵ֜יהוּ",
+        "lemma": "1368",
+        "morph": "HAampc/Sp3ms"
+      },
+      {
+        "surface": "מְאָדָּ֗ם",
+        "lemma": "119",
+        "morph": "HVPsmsa"
+      },
+      {
+        "surface": "אַנְשֵׁי",
+        "lemma": "376",
+        "morph": "HNcmpc"
+      },
+      {
+        "surface": "חַ֨יִל֙",
+        "lemma": "2428",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מְתֻלָּעִ֔ים",
+        "lemma": "8529",
+        "morph": "HVPsmpa"
+      },
+      {
+        "surface": "בְּאֵשׁ",
+        "lemma": "b/784",
+        "morph": "HR/Ncbsc"
+      },
+      {
+        "surface": "פְּלָד֥וֹת",
+        "lemma": "6393",
+        "morph": "HNcfpa"
+      },
+      {
+        "surface": "הָרֶ֖כֶב",
+        "lemma": "d/7393",
+        "morph": "HTd/Ncmsa"
+      },
+      {
+        "surface": "בְּי֣וֹם",
+        "lemma": "b/3117",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "הֲכִינ֑וֹ",
+        "lemma": "3559 a",
+        "morph": "HVhc/Sp3ms"
+      },
+      {
+        "surface": "וְהַבְּרֹשִׁ֖ים",
+        "lemma": "c/d/1265",
+        "morph": "HC/Td/Ncmpa"
+      },
+      {
+        "surface": "הָרְעָֽלוּ",
+        "lemma": "7477",
+        "morph": "HVHp3cp"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 4,
+    "wlcRef": "2:5",
+    "lang": "he",
+    "text": "בַּֽחוּצוֹת֙ יִתְהוֹלְל֣וּ הָרֶ֔כֶב יִֽשְׁתַּקְשְׁק֖וּן בָּרְחֹב֑וֹת מַרְאֵיהֶן֙ כַּלַּפִּידִ֔ם כַּבְּרָקִ֖ים יְרוֹצֵֽצוּ׃",
+    "words": [
+      {
+        "surface": "בַּֽחוּצוֹת֙",
+        "lemma": "b/2351",
+        "morph": "HRd/Ncmpa"
+      },
+      {
+        "surface": "יִתְהוֹלְל֣וּ",
+        "lemma": "1984 b",
+        "morph": "HVri3mp"
+      },
+      {
+        "surface": "הָרֶ֔כֶב",
+        "lemma": "d/7393",
+        "morph": "HTd/Ncmsa"
+      },
+      {
+        "surface": "יִֽשְׁתַּקְשְׁק֖וּן",
+        "lemma": "8264",
+        "morph": "HVfi3mp/Sn"
+      },
+      {
+        "surface": "בָּרְחֹב֑וֹת",
+        "lemma": "b/7339",
+        "morph": "HRd/Ncfpa"
+      },
+      {
+        "surface": "מַרְאֵיהֶן֙",
+        "lemma": "4758",
+        "morph": "HNcmsc/Sp3fp"
+      },
+      {
+        "surface": "כַּלַּפִּידִ֔ם",
+        "lemma": "k/3940",
+        "morph": "HRd/Ncmpa"
+      },
+      {
+        "surface": "כַּבְּרָקִ֖ים",
+        "lemma": "k/1300 b",
+        "morph": "HRd/Ncmpa"
+      },
+      {
+        "surface": "יְרוֹצֵֽצוּ",
+        "lemma": "7323",
+        "morph": "HVoi3mp"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 5,
+    "wlcRef": "2:6",
+    "lang": "he",
+    "text": "יִזְכֹּר֙ אַדִּירָ֔יו יִכָּשְׁל֖וּ בַּהֲלִֽיכָתָ֑ם יְמַֽהֲרוּ֙ חֽוֹמָתָ֔הּ וְהֻכַ֖ן הַסֹּכֵֽךְ׃",
+    "words": [
+      {
+        "surface": "יִזְכֹּר֙",
+        "lemma": "2142",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "אַדִּירָ֔יו",
+        "lemma": "117",
+        "morph": "HAampc/Sp3ms"
+      },
+      {
+        "surface": "יִכָּשְׁל֖וּ",
+        "lemma": "3782",
+        "morph": "HVNi3mp"
+      },
+      {
+        "surface": "בַּהֲלִֽיכָתָ֑ם",
+        "lemma": "b/1979",
+        "morph": "HR/Ncfsc/Sp3mp"
+      },
+      {
+        "surface": "יְמַֽהֲרוּ֙",
+        "lemma": "4116 a",
+        "morph": "HVpi3mp"
+      },
+      {
+        "surface": "חֽוֹמָתָ֔הּ",
+        "lemma": "2346",
+        "morph": "HNcfsc/Sp3fs"
+      },
+      {
+        "surface": "וְהֻכַ֖ן",
+        "lemma": "c/3559 a",
+        "morph": "HC/VHp3ms"
+      },
+      {
+        "surface": "הַסֹּכֵֽךְ",
+        "lemma": "d/5526 d",
+        "morph": "HTd/Ncmsa"
+      }
+    ],
+    "variants": [
+      {
+        "ketiv": "בהלכותם",
+        "qere": "בַּהֲלִֽיכָתָ֑ם",
+        "lemma": "b/1979",
+        "morph": "HR/Ncfsc/Sp3mp"
+      }
+    ]
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 6,
+    "wlcRef": "2:7",
+    "lang": "he",
+    "text": "שַׁעֲרֵ֥י הַנְּהָר֖וֹת נִפְתָּ֑חוּ וְהַֽהֵיכָ֖ל נָמֽוֹג׃",
+    "words": [
+      {
+        "surface": "שַׁעֲרֵ֥י",
+        "lemma": "8179",
+        "morph": "HNcmpc"
+      },
+      {
+        "surface": "הַנְּהָר֖וֹת",
+        "lemma": "d/5104",
+        "morph": "HTd/Ncmpa"
+      },
+      {
+        "surface": "נִפְתָּ֑חוּ",
+        "lemma": "6605 a",
+        "morph": "HVNp3cp"
+      },
+      {
+        "surface": "וְהַֽהֵיכָ֖ל",
+        "lemma": "c/d/1964",
+        "morph": "HC/Td/Ncmsa"
+      },
+      {
+        "surface": "נָמֽוֹג",
+        "lemma": "4127",
+        "morph": "HVNp3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 7,
+    "wlcRef": "2:8",
+    "lang": "he",
+    "text": "וְהֻצַּ֖ב גֻּלְּתָ֣ה הֹֽעֲלָ֑תָה וְאַמְהֹתֶ֗יהָ מְנַֽהֲגוֹת֙ כְּק֣וֹל יוֹנִ֔ים מְתֹפְפֹ֖ת עַל־לִבְבֵהֶֽן׃",
+    "words": [
+      {
+        "surface": "וְהֻצַּ֖ב",
+        "lemma": "c/5324",
+        "morph": "HC/VHp3ms"
+      },
+      {
+        "surface": "גֻּלְּתָ֣ה",
+        "lemma": "1540",
+        "morph": "HVPp3fs"
+      },
+      {
+        "surface": "הֹֽעֲלָ֑תָה",
+        "lemma": "5927",
+        "morph": "HVHp3fs"
+      },
+      {
+        "surface": "וְאַמְהֹתֶ֗יהָ",
+        "lemma": "c/519",
+        "morph": "HC/Ncfpc/Sp3fs"
+      },
+      {
+        "surface": "מְנַֽהֲגוֹת֙",
+        "lemma": "5090 b",
+        "morph": "HVprfpa"
+      },
+      {
+        "surface": "כְּק֣וֹל",
+        "lemma": "k/6963 a",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "יוֹנִ֔ים",
+        "lemma": "3123",
+        "morph": "HNcfpa"
+      },
+      {
+        "surface": "מְתֹפְפֹ֖ת",
+        "lemma": "8608",
+        "morph": "HVmrfpa"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "לִבְבֵהֶֽן",
+        "lemma": "3824",
+        "morph": "HNcmpc/Sp3fp"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 8,
+    "wlcRef": "2:9",
+    "lang": "he",
+    "text": "וְנִינְוֵ֥ה כִבְרֵֽכַת־מַ֖יִם מִ֣ימֵי הִ֑יא וְהֵ֣מָּה נָסִ֔ים עִמְד֥וּ עֲמֹ֖דוּ וְאֵ֥ין מַפְנֶֽה׃",
+    "words": [
+      {
+        "surface": "וְנִינְוֵ֥ה",
+        "lemma": "c/5210",
+        "morph": "HC/Np"
+      },
+      {
+        "surface": "כִבְרֵֽכַת",
+        "lemma": "k/1295",
+        "morph": "HR/Ncfsc"
+      },
+      {
+        "surface": "מַ֖יִם",
+        "lemma": "4325",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "מִ֣ימֵי",
+        "lemma": "m/3117",
+        "morph": "HR/Ncmpc"
+      },
+      {
+        "surface": "הִ֑יא",
+        "lemma": "1931",
+        "morph": "HPp3fs"
+      },
+      {
+        "surface": "וְהֵ֣מָּה",
+        "lemma": "c/1992",
+        "morph": "HC/Pp3mp"
+      },
+      {
+        "surface": "נָסִ֔ים",
+        "lemma": "5127",
+        "morph": "HVqrmpa"
+      },
+      {
+        "surface": "עִמְד֥וּ",
+        "lemma": "5975",
+        "morph": "HVqv2mp"
+      },
+      {
+        "surface": "עֲמֹ֖דוּ",
+        "lemma": "5975",
+        "morph": "HVqv2mp"
+      },
+      {
+        "surface": "וְאֵ֥ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "מַפְנֶֽה",
+        "lemma": "6437",
+        "morph": "HVhrmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 9,
+    "wlcRef": "2:10",
+    "lang": "he",
+    "text": "בֹּ֥זּוּ כֶ֖סֶף בֹּ֣זּוּ זָהָ֑ב וְאֵ֥ין קֵ֨צֶה֙ לַתְּכוּנָ֔ה כָּבֹ֕ד מִכֹּ֖ל כְּלִ֥י חֶמְדָּֽה׃",
+    "words": [
+      {
+        "surface": "בֹּ֥זּוּ",
+        "lemma": "962",
+        "morph": "HVqv2mp"
+      },
+      {
+        "surface": "כֶ֖סֶף",
+        "lemma": "3701",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "בֹּ֣זּוּ",
+        "lemma": "962",
+        "morph": "HVqv2mp"
+      },
+      {
+        "surface": "זָהָ֑ב",
+        "lemma": "2091",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְאֵ֥ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "קֵ֨צֶה֙",
+        "lemma": "7097 b",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "לַתְּכוּנָ֔ה",
+        "lemma": "l/8498",
+        "morph": "HRd/Ncfsa"
+      },
+      {
+        "surface": "כָּבֹ֕ד",
+        "lemma": "3519",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "מִכֹּ֖ל",
+        "lemma": "m/3605",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "כְּלִ֥י",
+        "lemma": "3627",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "חֶמְדָּֽה",
+        "lemma": "2532 a",
+        "morph": "HNcfsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 10,
+    "wlcRef": "2:11",
+    "lang": "he",
+    "text": "בּוּקָ֥ה וּמְבוּקָ֖ה וּמְבֻלָּקָ֑ה וְלֵ֨ב נָמֵ֜ס וּפִ֣ק בִּרְכַּ֗יִם וְחַלְחָלָה֙ בְּכָל־מָתְנַ֔יִם וּפְנֵ֥י כֻלָּ֖ם קִבְּצ֥וּ פָארֽוּר׃",
+    "words": [
+      {
+        "surface": "בּוּקָ֥ה",
+        "lemma": "950",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "וּמְבוּקָ֖ה",
+        "lemma": "c/4003",
+        "morph": "HC/Ncfsa"
+      },
+      {
+        "surface": "וּמְבֻלָּקָ֑ה",
+        "lemma": "c/1110",
+        "morph": "HC/VPsfsa"
+      },
+      {
+        "surface": "וְלֵ֨ב",
+        "lemma": "c/3820 a",
+        "morph": "HC/Ncmsa"
+      },
+      {
+        "surface": "נָמֵ֜ס",
+        "lemma": "4549",
+        "morph": "HVNp3ms"
+      },
+      {
+        "surface": "וּפִ֣ק",
+        "lemma": "c/6375",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "בִּרְכַּ֗יִם",
+        "lemma": "1290",
+        "morph": "HNcfda"
+      },
+      {
+        "surface": "וְחַלְחָלָה֙",
+        "lemma": "c/2479",
+        "morph": "HC/Ncfsa"
+      },
+      {
+        "surface": "בְּכָל",
+        "lemma": "b/3605",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "מָתְנַ֔יִם",
+        "lemma": "4975",
+        "morph": "HNcmda"
+      },
+      {
+        "surface": "וּפְנֵ֥י",
+        "lemma": "c/6440",
+        "morph": "HC/Ncbpc"
+      },
+      {
+        "surface": "כֻלָּ֖ם",
+        "lemma": "3605",
+        "morph": "HNcmsc/Sp3mp"
+      },
+      {
+        "surface": "קִבְּצ֥וּ",
+        "lemma": "6908",
+        "morph": "HVpp3cp"
+      },
+      {
+        "surface": "פָארֽוּר",
+        "lemma": "6289",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 11,
+    "wlcRef": "2:12",
+    "lang": "he",
+    "text": "אַיֵּה֙ מְע֣וֹן אֲרָי֔וֹת וּמִרְעֶ֥ה ה֖וּא לַכְּפִרִ֑ים אֲשֶׁ֣ר הָלַךְ֩ אַרְיֵ֨ה לָבִ֥יא שָׁ֛ם גּ֥וּר אַרְיֵ֖ה וְאֵ֥ין מַחֲרִֽיד׃",
+    "words": [
+      {
+        "surface": "אַיֵּה֙",
+        "lemma": "346",
+        "morph": "HTi"
+      },
+      {
+        "surface": "מְע֣וֹן",
+        "lemma": "4583",
+        "morph": "HNcbsc"
+      },
+      {
+        "surface": "אֲרָי֔וֹת",
+        "lemma": "738 a",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "וּמִרְעֶ֥ה",
+        "lemma": "c/4829",
+        "morph": "HC/Ncmsa"
+      },
+      {
+        "surface": "ה֖וּא",
+        "lemma": "1931",
+        "morph": "HPp3ms"
+      },
+      {
+        "surface": "לַכְּפִרִ֑ים",
+        "lemma": "l/3715 a",
+        "morph": "HRd/Ncmpa"
+      },
+      {
+        "surface": "אֲשֶׁ֣ר",
+        "lemma": "834 a",
+        "morph": "HTr"
+      },
+      {
+        "surface": "הָלַךְ֩",
+        "lemma": "1980",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "אַרְיֵ֨ה",
+        "lemma": "738 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "לָבִ֥יא",
+        "lemma": "3833 c",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "שָׁ֛ם",
+        "lemma": "8033",
+        "morph": "HD"
+      },
+      {
+        "surface": "גּ֥וּר",
+        "lemma": "1482",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "אַרְיֵ֖ה",
+        "lemma": "738 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְאֵ֥ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "מַחֲרִֽיד",
+        "lemma": "2729",
+        "morph": "HVhrmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 12,
+    "wlcRef": "2:13",
+    "lang": "he",
+    "text": "אַרְיֵ֤ה טֹרֵף֙ בְּדֵ֣י גֹֽרוֹתָ֔יו וּמְחַנֵּ֖ק לְלִבְאֹתָ֑יו וַיְמַלֵּא־טֶ֣רֶף חֹרָ֔יו וּמְעֹֽנֹתָ֖יו טְרֵפָֽה׃",
+    "words": [
+      {
+        "surface": "אַרְיֵ֤ה",
+        "lemma": "738 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "טֹרֵף֙",
+        "lemma": "2963",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "בְּדֵ֣י",
+        "lemma": "b/1767",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "גֹֽרוֹתָ֔יו",
+        "lemma": "1484",
+        "morph": "HNcmpc/Sp3ms"
+      },
+      {
+        "surface": "וּמְחַנֵּ֖ק",
+        "lemma": "c/2614",
+        "morph": "HC/Vprmsa"
+      },
+      {
+        "surface": "לְלִבְאֹתָ֑יו",
+        "lemma": "l/3833 a",
+        "morph": "HR/Ncbpc/Sp3ms"
+      },
+      {
+        "surface": "וַיְמַלֵּא",
+        "lemma": "c/4390",
+        "morph": "HC/Vpw3ms"
+      },
+      {
+        "surface": "טֶ֣רֶף",
+        "lemma": "2964",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "חֹרָ֔יו",
+        "lemma": "2356",
+        "morph": "HNcmpc/Sp3ms"
+      },
+      {
+        "surface": "וּמְעֹֽנֹתָ֖יו",
+        "lemma": "c/4585",
+        "morph": "HC/Ncbpc/Sp3ms"
+      },
+      {
+        "surface": "טְרֵפָֽה",
+        "lemma": "2966",
+        "morph": "HNcfsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 2,
+    "verse": 13,
+    "wlcRef": "2:14",
+    "lang": "he",
+    "text": "הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וְהִבְעַרְתִּ֤י בֶֽעָשָׁן֙ רִכְבָּ֔הּ וּכְפִירַ֖יִךְ תֹּ֣אכַל חָ֑רֶב וְהִכְרַתִּ֤י מֵאֶ֨רֶץ֙ טַרְפֵּ֔ךְ וְלֹֽא־יִשָּׁמַ֥ע ע֖וֹד ק֥וֹל מַלְאָכֵֽכֵה׃",
+    "words": [
+      {
+        "surface": "הִנְנִ֣י",
+        "lemma": "2005",
+        "morph": "HTm/Sp1cs"
+      },
+      {
+        "surface": "אֵלַ֗יִךְ",
+        "lemma": "413",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "נְאֻם֙",
+        "lemma": "5002",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "יְהוָ֣ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "צְבָא֔וֹת",
+        "lemma": "6635 b",
+        "morph": "HNcbpa"
+      },
+      {
+        "surface": "וְהִבְעַרְתִּ֤י",
+        "lemma": "c/1197 a",
+        "morph": "HC/Vhp1cs"
+      },
+      {
+        "surface": "בֶֽעָשָׁן֙",
+        "lemma": "b/6227",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "רִכְבָּ֔הּ",
+        "lemma": "7393",
+        "morph": "HNcmsc/Sp3fs"
+      },
+      {
+        "surface": "וּכְפִירַ֖יִךְ",
+        "lemma": "c/3715 a",
+        "morph": "HC/Ncmpc/Sp2fs"
+      },
+      {
+        "surface": "תֹּ֣אכַל",
+        "lemma": "398",
+        "morph": "HVqi3fs"
+      },
+      {
+        "surface": "חָ֑רֶב",
+        "lemma": "2719",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "וְהִכְרַתִּ֤י",
+        "lemma": "c/3772",
+        "morph": "HC/Vhq1cs"
+      },
+      {
+        "surface": "מֵאֶ֨רֶץ֙",
+        "lemma": "m/776",
+        "morph": "HR/Ncbsa"
+      },
+      {
+        "surface": "טַרְפֵּ֔ךְ",
+        "lemma": "2964",
+        "morph": "HNcmsc/Sp2fs"
+      },
+      {
+        "surface": "וְלֹֽא",
+        "lemma": "c/3808",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "יִשָּׁמַ֥ע",
+        "lemma": "8085",
+        "morph": "HVNi3ms"
+      },
+      {
+        "surface": "ע֖וֹד",
+        "lemma": "5750",
+        "morph": "HD"
+      },
+      {
+        "surface": "ק֥וֹל",
+        "lemma": "6963 a",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "מַלְאָכֵֽכֵה",
+        "lemma": "4397",
+        "morph": "HNcmpc/Sp2fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 1,
+    "lang": "he",
+    "text": "ה֖וֹי עִ֣יר דָּמִ֑ים כֻּלָּ֗הּ כַּ֤חַשׁ פֶּ֨רֶק֙ מְלֵאָ֔ה לֹ֥א יָמִ֖ישׁ טָֽרֶף׃",
+    "words": [
+      {
+        "surface": "ה֖וֹי",
+        "lemma": "1945",
+        "morph": "HTj"
+      },
+      {
+        "surface": "עִ֣יר",
+        "lemma": "5892 b",
+        "morph": "HNcfsc"
+      },
+      {
+        "surface": "דָּמִ֑ים",
+        "lemma": "1818",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "כֻּלָּ֗הּ",
+        "lemma": "3605",
+        "morph": "HNcmsc/Sp3fs"
+      },
+      {
+        "surface": "כַּ֤חַשׁ",
+        "lemma": "3585",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "פֶּ֨רֶק֙",
+        "lemma": "6563",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מְלֵאָ֔ה",
+        "lemma": "4395",
+        "morph": "HAafsa"
+      },
+      {
+        "surface": "לֹ֥א",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "יָמִ֖ישׁ",
+        "lemma": "4185",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "טָֽרֶף",
+        "lemma": "2964",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 2,
+    "lang": "he",
+    "text": "ק֣וֹל שׁ֔וֹט וְק֖וֹל רַ֣עַשׁ אוֹפָ֑ן וְס֣וּס דֹּהֵ֔ר וּמֶרְכָּבָ֖ה מְרַקֵּדָֽה׃",
+    "words": [
+      {
+        "surface": "ק֣וֹל",
+        "lemma": "6963 a",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "שׁ֔וֹט",
+        "lemma": "7752",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְק֖וֹל",
+        "lemma": "c/6963 a",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "רַ֣עַשׁ",
+        "lemma": "7494",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "אוֹפָ֑ן",
+        "lemma": "212",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְס֣וּס",
+        "lemma": "c/5483 b",
+        "morph": "HC/Ncmsa"
+      },
+      {
+        "surface": "דֹּהֵ֔ר",
+        "lemma": "1725",
+        "morph": "HVqrmsa"
+      },
+      {
+        "surface": "וּמֶרְכָּבָ֖ה",
+        "lemma": "c/4818",
+        "morph": "HC/Ncfsa"
+      },
+      {
+        "surface": "מְרַקֵּדָֽה",
+        "lemma": "7540",
+        "morph": "HVprfsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 3,
+    "lang": "he",
+    "text": "פָּרָ֣שׁ מַעֲלֶ֗ה וְלַ֤הַב חֶ֨רֶב֙ וּבְרַ֣ק חֲנִ֔ית וְרֹ֥ב חָלָ֖ל וְכֹ֣בֶד פָּ֑גֶר וְאֵ֥ין קֵ֨צֶה֙ לַגְּוִיָּ֔ה וְכָשְׁל֖וּ בִּגְוִיָּתָֽם׃",
+    "words": [
+      {
+        "surface": "פָּרָ֣שׁ",
+        "lemma": "6571 b",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מַעֲלֶ֗ה",
+        "lemma": "5927",
+        "morph": "HVhrmsa"
+      },
+      {
+        "surface": "וְלַ֤הַב",
+        "lemma": "c/3851",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "חֶ֨רֶב֙",
+        "lemma": "2719",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "וּבְרַ֣ק",
+        "lemma": "c/1300 b",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "חֲנִ֔ית",
+        "lemma": "2595",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "וְרֹ֥ב",
+        "lemma": "c/7230",
+        "morph": "HC/Ncbsc"
+      },
+      {
+        "surface": "חָלָ֖ל",
+        "lemma": "2491 a",
+        "morph": "HAamsa"
+      },
+      {
+        "surface": "וְכֹ֣בֶד",
+        "lemma": "c/3514",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "פָּ֑גֶר",
+        "lemma": "6297",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְאֵ֥ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "קֵ֨צֶה֙",
+        "lemma": "7097 b",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "לַגְּוִיָּ֔ה",
+        "lemma": "l/1472",
+        "morph": "HRd/Ncfsa"
+      },
+      {
+        "surface": "וְכָשְׁל֖וּ",
+        "lemma": "c/3782",
+        "morph": "HC/Vqp3cp"
+      },
+      {
+        "surface": "בִּגְוִיָּתָֽם",
+        "lemma": "b/1472",
+        "morph": "HR/Ncfsc/Sp3mp"
+      }
+    ],
+    "variants": [
+      {
+        "ketiv": "יכשלו",
+        "qere": "וְכָשְׁל֖וּ",
+        "lemma": "c/3782",
+        "morph": "HC/Vqp3cp"
+      }
+    ]
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 4,
+    "lang": "he",
+    "text": "מֵרֹב֙ זְנוּנֵ֣י זוֹנָ֔ה ט֥וֹבַת חֵ֖ן בַּעֲלַ֣ת כְּשָׁפִ֑ים הַמֹּכֶ֤רֶת גּוֹיִם֙ בִּזְנוּנֶ֔יהָ וּמִשְׁפָּח֖וֹת בִּכְשָׁפֶֽיהָ׃",
+    "words": [
+      {
+        "surface": "מֵרֹב֙",
+        "lemma": "m/7230",
+        "morph": "HR/Ncbsc"
+      },
+      {
+        "surface": "זְנוּנֵ֣י",
+        "lemma": "2183",
+        "morph": "HNcmpc"
+      },
+      {
+        "surface": "זוֹנָ֔ה",
+        "lemma": "2181",
+        "morph": "HVqrfsa"
+      },
+      {
+        "surface": "ט֥וֹבַת",
+        "lemma": "2896 a",
+        "morph": "HAafsc"
+      },
+      {
+        "surface": "חֵ֖ן",
+        "lemma": "2580",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "בַּעֲלַ֣ת",
+        "lemma": "1172",
+        "morph": "HNcfsc"
+      },
+      {
+        "surface": "כְּשָׁפִ֑ים",
+        "lemma": "3785",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "הַמֹּכֶ֤רֶת",
+        "lemma": "d/4376",
+        "morph": "HTd/Vqrfsa"
+      },
+      {
+        "surface": "גּוֹיִם֙",
+        "lemma": "1471 a",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "בִּזְנוּנֶ֔יהָ",
+        "lemma": "b/2183",
+        "morph": "HR/Ncmpc/Sp3fs"
+      },
+      {
+        "surface": "וּמִשְׁפָּח֖וֹת",
+        "lemma": "c/4940",
+        "morph": "HC/Ncfpa"
+      },
+      {
+        "surface": "בִּכְשָׁפֶֽיהָ",
+        "lemma": "b/3785",
+        "morph": "HR/Ncmpc/Sp3fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 5,
+    "lang": "he",
+    "text": "הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וְגִלֵּיתִ֥י שׁוּלַ֖יִךְ עַל־פָּנָ֑יִךְ וְהַרְאֵיתִ֤י גוֹיִם֙ מַעְרֵ֔ךְ וּמַמְלָכ֖וֹת קְלוֹנֵֽךְ׃",
+    "words": [
+      {
+        "surface": "הִנְנִ֣י",
+        "lemma": "2005",
+        "morph": "HTm/Sp1cs"
+      },
+      {
+        "surface": "אֵלַ֗יִךְ",
+        "lemma": "413",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "נְאֻם֙",
+        "lemma": "5002",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "יְהוָ֣ה",
+        "lemma": "3068",
+        "morph": "HNp"
+      },
+      {
+        "surface": "צְבָא֔וֹת",
+        "lemma": "6635 b",
+        "morph": "HNcbpa"
+      },
+      {
+        "surface": "וְגִלֵּיתִ֥י",
+        "lemma": "c/1540",
+        "morph": "HC/Vpp1cs"
+      },
+      {
+        "surface": "שׁוּלַ֖יִךְ",
+        "lemma": "7757",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "פָּנָ֑יִךְ",
+        "lemma": "6440",
+        "morph": "HNcbpc/Sp2fs"
+      },
+      {
+        "surface": "וְהַרְאֵיתִ֤י",
+        "lemma": "c/7200",
+        "morph": "HC/Vhp1cs"
+      },
+      {
+        "surface": "גוֹיִם֙",
+        "lemma": "1471 a",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "מַעְרֵ֔ךְ",
+        "lemma": "4626",
+        "morph": "HNcmsc/Sp2fs"
+      },
+      {
+        "surface": "וּמַמְלָכ֖וֹת",
+        "lemma": "c/4467",
+        "morph": "HC/Ncfpa"
+      },
+      {
+        "surface": "קְלוֹנֵֽךְ",
+        "lemma": "7036",
+        "morph": "HNcmsc/Sp2fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 6,
+    "lang": "he",
+    "text": "וְהִשְׁלַכְתִּ֥י עָלַ֛יִךְ שִׁקֻּצִ֖ים וְנִבַּלְתִּ֑יךְ וְשַׂמְתִּ֖יךְ כְּרֹֽאִי׃",
+    "words": [
+      {
+        "surface": "וְהִשְׁלַכְתִּ֥י",
+        "lemma": "c/7993",
+        "morph": "HC/Vhp1cs"
+      },
+      {
+        "surface": "עָלַ֛יִךְ",
+        "lemma": "5921 a",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "שִׁקֻּצִ֖ים",
+        "lemma": "8251",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "וְנִבַּלְתִּ֑יךְ",
+        "lemma": "c/5034 a",
+        "morph": "HC/Vpp1cs/Sp2fs"
+      },
+      {
+        "surface": "וְשַׂמְתִּ֖יךְ",
+        "lemma": "c/7760 a",
+        "morph": "HC/Vqp1cs/Sp2fs"
+      },
+      {
+        "surface": "כְּרֹֽאִי",
+        "lemma": "k/7210",
+        "morph": "HR/Ncmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 7,
+    "lang": "he",
+    "text": "וְהָיָ֤ה כָל־רֹאַ֨יִךְ֙ יִדּ֣וֹד מִמֵּ֔ךְ וְאָמַר֙ שָׁדְּדָ֣ה נִֽינְוֵ֔ה מִ֖י יָנ֣וּד לָ֑הּ מֵאַ֛יִן אֲבַקֵּ֥שׁ מְנַחֲמִ֖ים לָֽךְ׃",
+    "words": [
+      {
+        "surface": "וְהָיָ֤ה",
+        "lemma": "c/1961",
+        "morph": "HC/Vqp3ms"
+      },
+      {
+        "surface": "כָל",
+        "lemma": "3605",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "רֹאַ֨יִךְ֙",
+        "lemma": "7200",
+        "morph": "HVqrmpc/Sp2fs"
+      },
+      {
+        "surface": "יִדּ֣וֹד",
+        "lemma": "5074",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "מִמֵּ֔ךְ",
+        "lemma": "4480 a",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "וְאָמַר֙",
+        "lemma": "c/559",
+        "morph": "HC/Vqp3ms"
+      },
+      {
+        "surface": "שָׁדְּדָ֣ה",
+        "lemma": "7703",
+        "morph": "HVPp3fs"
+      },
+      {
+        "surface": "נִֽינְוֵ֔ה",
+        "lemma": "5210",
+        "morph": "HNp"
+      },
+      {
+        "surface": "מִ֖י",
+        "lemma": "4310",
+        "morph": "HTi"
+      },
+      {
+        "surface": "יָנ֣וּד",
+        "lemma": "5110",
+        "morph": "HVqi3ms"
+      },
+      {
+        "surface": "לָ֑הּ",
+        "lemma": "l",
+        "morph": "HR/Sp3fs"
+      },
+      {
+        "surface": "מֵאַ֛יִן",
+        "lemma": "m/370",
+        "morph": "HR/Ti"
+      },
+      {
+        "surface": "אֲבַקֵּ֥שׁ",
+        "lemma": "1245",
+        "morph": "HVpi1cs"
+      },
+      {
+        "surface": "מְנַחֲמִ֖ים",
+        "lemma": "5162",
+        "morph": "HVprmpa"
+      },
+      {
+        "surface": "לָֽךְ",
+        "lemma": "l",
+        "morph": "HR/Sp2fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 8,
+    "lang": "he",
+    "text": "הֲתֵֽיטְבִי֙ מִנֹּ֣א אָמ֔וֹן הַיֹּֽשְׁבָה֙ בַּיְאֹרִ֔ים מַ֖יִם סָבִ֣יב לָ֑הּ אֲשֶׁר־חֵ֣יל יָ֔ם מִיָּ֖ם חוֹמָתָֽהּ׃",
+    "words": [
+      {
+        "surface": "הֲתֵֽיטְבִי֙",
+        "lemma": "i/3190",
+        "morph": "HTi/Vhi2fs"
+      },
+      {
+        "surface": "מִנֹּ֣א",
+        "lemma": "m/4996",
+        "morph": "HR/Np"
+      },
+      {
+        "surface": "אָמ֔וֹן",
+        "lemma": "528",
+        "morph": "HNp"
+      },
+      {
+        "surface": "הַיֹּֽשְׁבָה֙",
+        "lemma": "d/3427",
+        "morph": "HTd/Vqrfsa"
+      },
+      {
+        "surface": "בַּיְאֹרִ֔ים",
+        "lemma": "b/2975",
+        "morph": "HRd/Ncmpa"
+      },
+      {
+        "surface": "מַ֖יִם",
+        "lemma": "4325",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "סָבִ֣יב",
+        "lemma": "5439",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "לָ֑הּ",
+        "lemma": "l",
+        "morph": "HR/Sp3fs"
+      },
+      {
+        "surface": "אֲשֶׁר",
+        "lemma": "834 a",
+        "morph": "HTr"
+      },
+      {
+        "surface": "חֵ֣יל",
+        "lemma": "2426",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "יָ֔ם",
+        "lemma": "3220",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מִיָּ֖ם",
+        "lemma": "m/3220",
+        "morph": "HR/Ncmsa"
+      },
+      {
+        "surface": "חוֹמָתָֽהּ",
+        "lemma": "2346",
+        "morph": "HNcfsc/Sp3fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 9,
+    "lang": "he",
+    "text": "כּ֥וּשׁ עָצְמָ֛ה וּמִצְרַ֖יִם וְאֵ֣ין קֵ֑צֶה פּ֣וּט וְלוּבִ֔ים הָי֖וּ בְּעֶזְרָתֵֽךְ׃",
+    "words": [
+      {
+        "surface": "כּ֥וּשׁ",
+        "lemma": "3568 a",
+        "morph": "HNp"
+      },
+      {
+        "surface": "עָצְמָ֛ה",
+        "lemma": "6109",
+        "morph": "HNcfsc/Sp3fs"
+      },
+      {
+        "surface": "וּמִצְרַ֖יִם",
+        "lemma": "c/4714",
+        "morph": "HC/Np"
+      },
+      {
+        "surface": "וְאֵ֣ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "קֵ֑צֶה",
+        "lemma": "7097 b",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "פּ֣וּט",
+        "lemma": "6316",
+        "morph": "HNp"
+      },
+      {
+        "surface": "וְלוּבִ֔ים",
+        "lemma": "c/3864",
+        "morph": "HC/Ngmpa"
+      },
+      {
+        "surface": "הָי֖וּ",
+        "lemma": "1961",
+        "morph": "HVqp3cp"
+      },
+      {
+        "surface": "בְּעֶזְרָתֵֽךְ",
+        "lemma": "b/5833",
+        "morph": "HR/Ncfsc/Sp2fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 10,
+    "lang": "he",
+    "text": "גַּם־הִ֗יא לַגֹּלָה֙ הָלְכָ֣ה בַשֶּׁ֔בִי גַּ֧ם עֹלָלֶ֛יהָ יְרֻטְּשׁ֖וּ בְּרֹ֣אשׁ כָּל־חוּצ֑וֹת וְעַל־נִכְבַּדֶּ֨יהָ֙ יַדּ֣וּ גוֹרָ֔ל וְכָל־גְּדוֹלֶ֖יהָ רֻתְּק֥וּ בַזִּקִּֽים׃",
+    "words": [
+      {
+        "surface": "גַּם",
+        "lemma": "1571",
+        "morph": "HTa"
+      },
+      {
+        "surface": "הִ֗יא",
+        "lemma": "1931",
+        "morph": "HPp3fs"
+      },
+      {
+        "surface": "לַגֹּלָה֙",
+        "lemma": "l/1473",
+        "morph": "HRd/Ncfsa"
+      },
+      {
+        "surface": "הָלְכָ֣ה",
+        "lemma": "1980",
+        "morph": "HVqp3fs"
+      },
+      {
+        "surface": "בַשֶּׁ֔בִי",
+        "lemma": "b/7628 a",
+        "morph": "HRd/Ncbsa"
+      },
+      {
+        "surface": "גַּ֧ם",
+        "lemma": "1571",
+        "morph": "HTa"
+      },
+      {
+        "surface": "עֹלָלֶ֛יהָ",
+        "lemma": "5768",
+        "morph": "HNcmpc/Sp3fs"
+      },
+      {
+        "surface": "יְרֻטְּשׁ֖וּ",
+        "lemma": "7376",
+        "morph": "HVPi3mp"
+      },
+      {
+        "surface": "בְּרֹ֣אשׁ",
+        "lemma": "b/7218 a",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "כָּל",
+        "lemma": "3605",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "חוּצ֑וֹת",
+        "lemma": "2351",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "וְעַל",
+        "lemma": "c/5921 a",
+        "morph": "HC/R"
+      },
+      {
+        "surface": "נִכְבַּדֶּ֨יהָ֙",
+        "lemma": "3513",
+        "morph": "HVNsmpc/Sp3fs"
+      },
+      {
+        "surface": "יַדּ֣וּ",
+        "lemma": "3032",
+        "morph": "HVqp3cp"
+      },
+      {
+        "surface": "גוֹרָ֔ל",
+        "lemma": "1486",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "וְכָל",
+        "lemma": "c/3605",
+        "morph": "HC/Ncmsc"
+      },
+      {
+        "surface": "גְּדוֹלֶ֖יהָ",
+        "lemma": "1419 a",
+        "morph": "HAampc/Sp3fs"
+      },
+      {
+        "surface": "רֻתְּק֥וּ",
+        "lemma": "7576",
+        "morph": "HVPp3cp"
+      },
+      {
+        "surface": "בַזִּקִּֽים",
+        "lemma": "b/2131 b",
+        "morph": "HRd/Ncmpa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 11,
+    "lang": "he",
+    "text": "גַּם־אַ֣תְּ תִּשְׁכְּרִ֔י תְּהִ֖י נַֽעֲלָמָ֑ה גַּם־אַ֛תְּ תְּבַקְשִׁ֥י מָע֖וֹז מֵאוֹיֵֽב׃",
+    "words": [
+      {
+        "surface": "גַּם",
+        "lemma": "1571",
+        "morph": "HTa"
+      },
+      {
+        "surface": "אַ֣תְּ",
+        "lemma": "859 c",
+        "morph": "HPp2fs"
+      },
+      {
+        "surface": "תִּשְׁכְּרִ֔י",
+        "lemma": "7937",
+        "morph": "HVqi2fs"
+      },
+      {
+        "surface": "תְּהִ֖י",
+        "lemma": "1961",
+        "morph": "HVqi3fs"
+      },
+      {
+        "surface": "נַֽעֲלָמָ֑ה",
+        "lemma": "5956",
+        "morph": "HVNsfsa"
+      },
+      {
+        "surface": "גַּם",
+        "lemma": "1571",
+        "morph": "HTa"
+      },
+      {
+        "surface": "אַ֛תְּ",
+        "lemma": "859 c",
+        "morph": "HPp2fs"
+      },
+      {
+        "surface": "תְּבַקְשִׁ֥י",
+        "lemma": "1245",
+        "morph": "HVpi2fs"
+      },
+      {
+        "surface": "מָע֖וֹז",
+        "lemma": "4581",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "מֵאוֹיֵֽב",
+        "lemma": "m/341",
+        "morph": "HR/Vqrmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 12,
+    "lang": "he",
+    "text": "כָּ֨ל־מִבְצָרַ֔יִךְ תְּאֵנִ֖ים עִם־בִּכּוּרִ֑ים אִם־יִנּ֕וֹעוּ וְנָפְל֖וּ עַל־פִּ֥י אוֹכֵֽל׃",
+    "words": [
+      {
+        "surface": "כָּ֨ל",
+        "lemma": "3605",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "מִבְצָרַ֔יִךְ",
+        "lemma": "4013",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "תְּאֵנִ֖ים",
+        "lemma": "8384",
+        "morph": "HNcfpa"
+      },
+      {
+        "surface": "עִם",
+        "lemma": "5973 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "בִּכּוּרִ֑ים",
+        "lemma": "1061",
+        "morph": "HNcbpa"
+      },
+      {
+        "surface": "אִם",
+        "lemma": "518 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "יִנּ֕וֹעוּ",
+        "lemma": "5128",
+        "morph": "HVNi3mp"
+      },
+      {
+        "surface": "וְנָפְל֖וּ",
+        "lemma": "c/5307",
+        "morph": "HC/Vqp3cp"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "פִּ֥י",
+        "lemma": "6310",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "אוֹכֵֽל",
+        "lemma": "398",
+        "morph": "HVqrmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 13,
+    "lang": "he",
+    "text": "הִנֵּ֨ה עַמֵּ֤ךְ נָשִׁים֙ בְּקִרְבֵּ֔ךְ לְאֹ֣יְבַ֔יִךְ פָּת֥וֹחַ נִפְתְּח֖וּ שַׁעֲרֵ֣י אַרְצֵ֑ךְ אָכְלָ֥ה אֵ֖שׁ בְּרִיחָֽיִך׃",
+    "words": [
+      {
+        "surface": "הִנֵּ֨ה",
+        "lemma": "2009",
+        "morph": "HTm"
+      },
+      {
+        "surface": "עַמֵּ֤ךְ",
+        "lemma": "5971 a",
+        "morph": "HNcmsc/Sp2fs"
+      },
+      {
+        "surface": "נָשִׁים֙",
+        "lemma": "802",
+        "morph": "HNcfpa"
+      },
+      {
+        "surface": "בְּקִרְבֵּ֔ךְ",
+        "lemma": "b/7130",
+        "morph": "HR/Ncmsc/Sp2fs"
+      },
+      {
+        "surface": "לְאֹ֣יְבַ֔יִךְ",
+        "lemma": "l/341",
+        "morph": "HR/Vqrmpc/Sp2fs"
+      },
+      {
+        "surface": "פָּת֥וֹחַ",
+        "lemma": "6605 a",
+        "morph": "HVqa"
+      },
+      {
+        "surface": "נִפְתְּח֖וּ",
+        "lemma": "6605 a",
+        "morph": "HVNp3cp"
+      },
+      {
+        "surface": "שַׁעֲרֵ֣י",
+        "lemma": "8179",
+        "morph": "HNcmpc"
+      },
+      {
+        "surface": "אַרְצֵ֑ךְ",
+        "lemma": "776",
+        "morph": "HNcbsc/Sp2fs"
+      },
+      {
+        "surface": "אָכְלָ֥ה",
+        "lemma": "398",
+        "morph": "HVqp3fs"
+      },
+      {
+        "surface": "אֵ֖שׁ",
+        "lemma": "784",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "בְּרִיחָֽיִך",
+        "lemma": "1280",
+        "morph": "HNcmpc/Sp2fs"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 14,
+    "lang": "he",
+    "text": "מֵ֤י מָצוֹר֙ שַֽׁאֲבִי־לָ֔ךְ חַזְּקִ֖י מִבְצָרָ֑יִךְ בֹּ֧אִי בַטִּ֛יט וְרִמְסִ֥י בַחֹ֖מֶר הַחֲזִ֥יקִי מַלְבֵּֽן׃",
+    "words": [
+      {
+        "surface": "מֵ֤י",
+        "lemma": "4325",
+        "morph": "HNcmpc"
+      },
+      {
+        "surface": "מָצוֹר֙",
+        "lemma": "4692",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "שַֽׁאֲבִי",
+        "lemma": "7579",
+        "morph": "HVqv2fs"
+      },
+      {
+        "surface": "לָ֔ךְ",
+        "lemma": "l",
+        "morph": "HR/Sp2fs"
+      },
+      {
+        "surface": "חַזְּקִ֖י",
+        "lemma": "2388",
+        "morph": "HVpv2fs"
+      },
+      {
+        "surface": "מִבְצָרָ֑יִךְ",
+        "lemma": "4013",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "בֹּ֧אִי",
+        "lemma": "935",
+        "morph": "HVqv2fs"
+      },
+      {
+        "surface": "בַטִּ֛יט",
+        "lemma": "b/2916",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "וְרִמְסִ֥י",
+        "lemma": "c/7429",
+        "morph": "HC/Vqv2fs"
+      },
+      {
+        "surface": "בַחֹ֖מֶר",
+        "lemma": "b/2563 a",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "הַחֲזִ֥יקִי",
+        "lemma": "2388",
+        "morph": "HVhv2fs"
+      },
+      {
+        "surface": "מַלְבֵּֽן",
+        "lemma": "4404",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 15,
+    "lang": "he",
+    "text": "שָׁ֚ם תֹּאכְלֵ֣ךְ אֵ֔שׁ תַּכְרִיתֵ֣ךְ חֶ֔רֶב תֹּאכְלֵ֖ךְ כַּיָּ֑לֶק הִתְכַּבֵּ֣ד כַּיֶּ֔לֶק הִֽתְכַּבְּדִ֖י כָּאַרְבֶּֽה׃",
+    "words": [
+      {
+        "surface": "שָׁ֚ם",
+        "lemma": "8033",
+        "morph": "HD"
+      },
+      {
+        "surface": "תֹּאכְלֵ֣ךְ",
+        "lemma": "398",
+        "morph": "HVqi3fs/Sp2fs"
+      },
+      {
+        "surface": "אֵ֔שׁ",
+        "lemma": "784",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "תַּכְרִיתֵ֣ךְ",
+        "lemma": "3772",
+        "morph": "HVhi3fs/Sp2fs"
+      },
+      {
+        "surface": "חֶ֔רֶב",
+        "lemma": "2719",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "תֹּאכְלֵ֖ךְ",
+        "lemma": "398",
+        "morph": "HVqi3fs/Sp2fs"
+      },
+      {
+        "surface": "כַּיָּ֑לֶק",
+        "lemma": "k/3218",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "הִתְכַּבֵּ֣ד",
+        "lemma": "3513",
+        "morph": "HVtv2ms"
+      },
+      {
+        "surface": "כַּיֶּ֔לֶק",
+        "lemma": "k/3218",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "הִֽתְכַּבְּדִ֖י",
+        "lemma": "3513",
+        "morph": "HVtv2fs"
+      },
+      {
+        "surface": "כָּאַרְבֶּֽה",
+        "lemma": "k/697",
+        "morph": "HRd/Ncmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 16,
+    "lang": "he",
+    "text": "הִרְבֵּית֙ רֹֽכְלַ֔יִךְ מִכּוֹכְבֵ֖י הַשָּׁמָ֑יִם יֶ֥לֶק פָּשַׁ֖ט וַיָּעֹֽף׃",
+    "words": [
+      {
+        "surface": "הִרְבֵּית֙",
+        "lemma": "7235 a",
+        "morph": "HVhp2fs"
+      },
+      {
+        "surface": "רֹֽכְלַ֔יִךְ",
+        "lemma": "7402",
+        "morph": "HVqrmpc/Sp2fs"
+      },
+      {
+        "surface": "מִכּוֹכְבֵ֖י",
+        "lemma": "m/3556",
+        "morph": "HR/Ncmpc"
+      },
+      {
+        "surface": "הַשָּׁמָ֑יִם",
+        "lemma": "d/8064",
+        "morph": "HTd/Ncmpa"
+      },
+      {
+        "surface": "יֶ֥לֶק",
+        "lemma": "3218",
+        "morph": "HNcmsa"
+      },
+      {
+        "surface": "פָּשַׁ֖ט",
+        "lemma": "6584",
+        "morph": "HVqp3ms"
+      },
+      {
+        "surface": "וַיָּעֹֽף",
+        "lemma": "c/5774 a",
+        "morph": "HC/Vqw3ms"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 17,
+    "lang": "he",
+    "text": "מִנְּזָרַ֨יִךְ֙ כָּֽאַרְבֶּ֔ה וְטַפְסְרַ֖יִךְ כְּג֣וֹב גֹּבָ֑י הַֽחוֹנִ֤ים בַּגְּדֵרוֹת֙ בְּי֣וֹם קָרָ֔ה שֶׁ֤מֶשׁ זָֽרְחָה֙ וְנוֹדַ֔ד וְלֹֽא־נוֹדַ֥ע מְקוֹמ֖וֹ אַיָּֽם׃",
+    "words": [
+      {
+        "surface": "מִנְּזָרַ֨יִךְ֙",
+        "lemma": "4502",
+        "morph": "HNcmpc/Sp2fs"
+      },
+      {
+        "surface": "כָּֽאַרְבֶּ֔ה",
+        "lemma": "k/697",
+        "morph": "HRd/Ncmsa"
+      },
+      {
+        "surface": "וְטַפְסְרַ֖יִךְ",
+        "lemma": "c/2951",
+        "morph": "HC/Ncmpc/Sp2fs"
+      },
+      {
+        "surface": "כְּג֣וֹב",
+        "lemma": "k/1462 a",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "גֹּבָ֑י",
+        "lemma": "1462 b",
+        "morph": "HNcmpa"
+      },
+      {
+        "surface": "הַֽחוֹנִ֤ים",
+        "lemma": "d/2583",
+        "morph": "HTd/Vqrmpa"
+      },
+      {
+        "surface": "בַּגְּדֵרוֹת֙",
+        "lemma": "b/1448",
+        "morph": "HRd/Ncfpa"
+      },
+      {
+        "surface": "בְּי֣וֹם",
+        "lemma": "b/3117",
+        "morph": "HR/Ncmsc"
+      },
+      {
+        "surface": "קָרָ֔ה",
+        "lemma": "7135",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "שֶׁ֤מֶשׁ",
+        "lemma": "8121",
+        "morph": "HNcbsa"
+      },
+      {
+        "surface": "זָֽרְחָה֙",
+        "lemma": "2224",
+        "morph": "HVqp3fs"
+      },
+      {
+        "surface": "וְנוֹדַ֔ד",
+        "lemma": "c/5074",
+        "morph": "HC/VMp3ms"
+      },
+      {
+        "surface": "וְלֹֽא",
+        "lemma": "c/3808",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "נוֹדַ֥ע",
+        "lemma": "3045",
+        "morph": "HVNp3ms"
+      },
+      {
+        "surface": "מְקוֹמ֖וֹ",
+        "lemma": "4725",
+        "morph": "HNcmsc/Sp3ms"
+      },
+      {
+        "surface": "אַיָּֽם",
+        "lemma": "335",
+        "morph": "HTi/Sp3mp"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 18,
+    "lang": "he",
+    "text": "נָמ֤וּ רֹעֶ֨יךָ֙ מֶ֣לֶךְ אַשּׁ֔וּר יִשְׁכְּנ֖וּ אַדִּירֶ֑יךָ נָפֹ֧שׁוּ עַמְּךָ֛ עַל־הֶהָרִ֖ים וְאֵ֥ין מְקַבֵּֽץ׃",
+    "words": [
+      {
+        "surface": "נָמ֤וּ",
+        "lemma": "5123",
+        "morph": "HVqp3cp"
+      },
+      {
+        "surface": "רֹעֶ֨יךָ֙",
+        "lemma": "7462 b",
+        "morph": "HVqrmpc/Sp2ms"
+      },
+      {
+        "surface": "מֶ֣לֶךְ",
+        "lemma": "4428",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "אַשּׁ֔וּר",
+        "lemma": "804",
+        "morph": "HNp"
+      },
+      {
+        "surface": "יִשְׁכְּנ֖וּ",
+        "lemma": "7931",
+        "morph": "HVqi3mp"
+      },
+      {
+        "surface": "אַדִּירֶ֑יךָ",
+        "lemma": "117",
+        "morph": "HAampc/Sp2ms"
+      },
+      {
+        "surface": "נָפֹ֧שׁוּ",
+        "lemma": "6335 b",
+        "morph": "HVNp3cp"
+      },
+      {
+        "surface": "עַמְּךָ֛",
+        "lemma": "5971 a",
+        "morph": "HNcmsc/Sp2ms"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "הֶהָרִ֖ים",
+        "lemma": "d/2022",
+        "morph": "HTd/Ncmpa"
+      },
+      {
+        "surface": "וְאֵ֥ין",
+        "lemma": "c/369",
+        "morph": "HC/Tn"
+      },
+      {
+        "surface": "מְקַבֵּֽץ",
+        "lemma": "6908",
+        "morph": "HVprmsa"
+      }
+    ],
+    "variants": []
+  },
+  {
+    "book": "NAM",
+    "chapter": 3,
+    "verse": 19,
+    "lang": "he",
+    "text": "אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַכָּתֶ֑ךָ כֹּ֣ל ׀ שֹׁמְעֵ֣י שִׁמְעֲךָ֗ תָּ֤קְעוּ כַף֙ עָלֶ֔יךָ כִּ֗י עַל־מִ֛י לֹֽא־עָבְרָ֥ה רָעָתְךָ֖ תָּמִֽיד׃",
+    "words": [
+      {
+        "surface": "אֵין",
+        "lemma": "369",
+        "morph": "HTn"
+      },
+      {
+        "surface": "כֵּהָ֣ה",
+        "lemma": "3545",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "לְשִׁבְרֶ֔ךָ",
+        "lemma": "l/7667",
+        "morph": "HR/Ncmsc/Sp2ms"
+      },
+      {
+        "surface": "נַחְלָ֖ה",
+        "lemma": "2470 a",
+        "morph": "HVNsfsa"
+      },
+      {
+        "surface": "מַכָּתֶ֑ךָ",
+        "lemma": "4347",
+        "morph": "HNcfsc/Sp2ms"
+      },
+      {
+        "surface": "כֹּ֣ל",
+        "lemma": "3605",
+        "morph": "HNcmsc"
+      },
+      {
+        "surface": "שֹׁמְעֵ֣י",
+        "lemma": "8085",
+        "morph": "HVqrmpc"
+      },
+      {
+        "surface": "שִׁמְעֲךָ֗",
+        "lemma": "8088 b",
+        "morph": "HNcmsc/Sp2ms"
+      },
+      {
+        "surface": "תָּ֤קְעוּ",
+        "lemma": "8628",
+        "morph": "HVqp3cp"
+      },
+      {
+        "surface": "כַף֙",
+        "lemma": "3709",
+        "morph": "HNcfsa"
+      },
+      {
+        "surface": "עָלֶ֔יךָ",
+        "lemma": "5921 a",
+        "morph": "HR/Sp2ms"
+      },
+      {
+        "surface": "כִּ֗י",
+        "lemma": "3588 a",
+        "morph": "HC"
+      },
+      {
+        "surface": "עַל",
+        "lemma": "5921 a",
+        "morph": "HR"
+      },
+      {
+        "surface": "מִ֛י",
+        "lemma": "4310",
+        "morph": "HTi"
+      },
+      {
+        "surface": "לֹֽא",
+        "lemma": "3808",
+        "morph": "HTn"
+      },
+      {
+        "surface": "עָבְרָ֥ה",
+        "lemma": "5674 a",
+        "morph": "HVqp3fs"
+      },
+      {
+        "surface": "רָעָתְךָ֖",
+        "lemma": "7451 c",
+        "morph": "HNcfsc/Sp2ms"
+      },
+      {
+        "surface": "תָּמִֽיד",
+        "lemma": "8548",
+        "morph": "HNcmsa"
+      }
+    ],
+    "variants": []
+  }
+]

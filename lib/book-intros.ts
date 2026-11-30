@@ -476,6 +476,22 @@ export const OT_BOOK_INTROS: Record<string, BookIntro> = {
       'Bajo las alas de Yahvé: observa cómo la oración de Booz en 2:12 («que halles refugio bajo las alas de Yahvé») se cumple en 3:9 a través de la propia generosidad obediente de Booz.',
     ],
   },
+  OBA: {
+    book: 'OBA',
+    fullTitle: 'Libro de Abdías',
+    categoryLabel: 'Profetas Menores · 1 capítulo',
+    authorAndDate:
+      'Su nombre hebreo ʿŌbadyâ significa «siervo de Yahvé». El oráculo refleja la conmoción tras el saqueo de Jerusalén y la complicidad de Edom al aprovechar la caída de su pueblo hermano (vv. 10–14), contexto que la mayoría sitúa tras la destrucción babilónica del 586 a. C.',
+    audienceAndOccasion:
+      'Dirigido a Judá en medio del despojo y el exilio, responde al dolor de ver a Edom —descendiente de Esaú, «hermano» de Jacob— celebrar la tragedia de Sion, entregar a los fugitivos y repartirse el botín desde sus fortalezas montañosas en Sela.',
+    centralTheme:
+      'La soberanía moral de Yahvé alcanza a todas las naciones: la soberbia humana y la traición fraterna serán juzgadas con la misma medida de sus actos, pero el reino definitivo pertenecerá a Yahvé.',
+    readingKeys: [
+      'El libro más breve del Antiguo Testamento: en apenas 21 versículos condensa un juicio poético intenso contra Edom y una promesa de restauración para Israel.',
+      'Justicia retributiva (v. 15): «Como tú hiciste, se hará contigo» resume el principio ético del Día de Yahvé sobre todos los pueblos.',
+      'Cierre en el Reino (v. 21): el oráculo culmina más allá de la historia inmediata con la proclamación «y el reino será de Yahvé».',
+    ],
+  },
   JON: {
     book: 'JON',
     fullTitle: 'Libro de Jonás',
@@ -490,6 +506,38 @@ export const OT_BOOK_INTROS: Record<string, BookIntro> = {
       'Simetría en dos mitades: los capítulos 1–2 muestran a Jonás huyendo por mar frente a marineros paganos temerosos de Dios; los capítulos 3–4 lo muestran en tierra frente a ninivitas arrepentidos, cerrando con la pregunta abierta de Dios a Jonás (y al lector).',
       'Todo obedece menos el profeta: el viento, el mar, los marineros, el gran pez, los habitantes de Nínive, el ricino, el gusano y el viento solano responden de inmediato a la voz de Yahvé, mientras Jonás discute con la gracia divina.',
       'La señal de Jonás: en el capítulo 2 resuena la oración desde las profundidades del Seol, que Jesús retomará en Mateo 12:39–41 como signo profético de su muerte, resurrección y llamado al arrepentimiento.',
+    ],
+  },
+  NAM: {
+    book: 'NAM',
+    fullTitle: 'Libro de Nahúm',
+    categoryLabel: 'Profetas Menores · 3 capítulos',
+    authorAndDate:
+      'Nahúm («consuelo / consolador») procedía de Elcos. Profetizó entre la caída de Tebas/No-Amón en Egipto (663 a. C., citada en 3:8) y la destrucción definitiva de Nínive a manos de babilonios y medos (612 a. C.), muy probablemente en tiempos de Josías (ca. 630–615 a. C.).',
+    audienceAndOccasion:
+      'Tras más de un siglo de brutalidad imperial asiria sobre Judá e Israel —cuyo yugo describe como violencia, saqueo y terror—, Nahúm anuncia a un pueblo fatigado que el imperio opresor no es invencible ni eterno.',
+    centralTheme:
+      'Yahvé es paciente pero justo: el Dios que consoló y perdonó a Nínive cuando se arrepintió (Jonás) no deja impune su violencia sanguinaria reincidente, sino que derriba su trono para traer descanso a su pueblo.',
+    readingKeys: [
+      'Contraste directo con Jonás: ambos profetas tienen a Nínive como horizonte; Jonás revela la misericordia divina ante el arrepentimiento, y Nahúm el juicio inevitable ante la crueldad persistente.',
+      'Himno acróstico inicial (capítulo 1): abre con un poema alfabético parcial que exalta la majestad de Yahvé sobre la naturaleza antes de pasar al asedio vívido de la ciudad.',
+      'Pies de buenas noticias (1:15): la imagen del mensajero sobre los montes anunciando paz tras la caída del opresor resuena en Isaías 52:7 y Romanos 10:15.',
+    ],
+  },
+  HAG: {
+    book: 'HAG',
+    fullTitle: 'Libro de Hageo',
+    categoryLabel: 'Profetas Menores · 2 capítulos',
+    authorAndDate:
+      'Hageo («mi fiesta») fue el primer profeta del período persa postexílico. Sus cuatro oráculos llevan fechas exactas entre agosto y diciembre del año 520 a. C. (año segundo del rey persa Darío I), unos dieciocho años después del primer regreso desde Babilonia.',
+    audienceAndOccasion:
+      'La comunidad repatriada en Jerusalén —encabezada por el gobernador Zorobabel y el sumo sacerdote Josué— había abandonado la reconstrucción del templo por desánimo, oposición local y crisis agrícola, priorizando sus propias casas revestidas.',
+    centralTheme:
+      'Cuando el pueblo reordena sus prioridades alrededor de la presencia de Dios, Yahvé responde con la promesa «Yo estoy con ustedes» y asegura una gloria futura mayor para su casa.',
+    readingKeys: [
+      'Cuatro mensajes fechados al día: observa la precisión cronológica (1:1; 2:1, 10, 20) que ancla la palabra profética en la historia real de la restauración.',
+      '«Reflexionen bien en sus caminos» (1:5, 7; 2:15, 18): expresión clave para diagnosticar el estancamiento espiritual y material cuando se posterga lo esencial.',
+      'La gloria de la casa venidera (2:6–9) y el sello real (2:23): promesas que desbordan la modesta reconstrucción del segundo templo y apuntan a la sacudida escatológica y mesiánica (cf. Hebreos 12:26).',
     ],
   },
 };

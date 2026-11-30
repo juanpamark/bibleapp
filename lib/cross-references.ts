@@ -290,6 +290,30 @@ const CURATED_PARALLELS: Record<string, Array<{ book: string; chapter: number; v
     { book: 'MAT', chapter: 1, verse: 5 },
     { book: 'LUK', chapter: 3, verse: 32 },
   ],
+  'OBA_1_15': [
+    { book: 'GAL', chapter: 6, verse: 7 },
+    { book: 'REV', chapter: 18, verse: 6 },
+  ],
+  'OBA_1_21': [
+    { book: 'REV', chapter: 11, verse: 15 },
+    { book: 'MAT', chapter: 6, verse: 10 },
+  ],
+  'NAM_1_7': [
+    { book: '2TI', chapter: 2, verse: 19 },
+    { book: 'JHN', chapter: 10, verse: 14 },
+  ],
+  'NAM_1_15': [
+    { book: 'ROM', chapter: 10, verse: 15 },
+    { book: 'EPH', chapter: 6, verse: 15 },
+  ],
+  'HAG_2_6': [
+    { book: 'HEB', chapter: 12, verse: 26 },
+    { book: 'MAT', chapter: 24, verse: 29 },
+  ],
+  'HAG_2_23': [
+    { book: 'MAT', chapter: 1, verse: 12 },
+    { book: 'LUK', chapter: 3, verse: 27 },
+  ],
   'MAT_1_5': [
     { book: 'RUT', chapter: 4, verse: 21 },
     { book: 'RUT', chapter: 1, verse: 16 },

@@ -1,0 +1,170 @@
+[
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 1,
+    "greek_text": "חֲז֖וֹן עֹֽבַדְיָ֑ה כֹּֽה־אָמַר֩ אֲדֹנָ֨י יְהוִ֜ה לֶאֱד֗וֹם שְׁמוּעָ֨ה שָׁמַ֜עְנוּ מֵאֵ֤ת יְהוָה֙ וְצִיר֙ בַּגּוֹיִ֣ם שֻׁלָּ֔ח ק֛וּמוּ וְנָק֥וּמָה עָלֶיהָ לַמִּלְחָמָֽה׃",
+    "translation": "Visión de Abdías. Así ha dicho el Señor Yahvé acerca de Edom: «Hemos oído un mensaje de parte de Yahvé, y un emisario ha sido enviado entre las naciones: \"¡Levántense, y levantémonos contra ella para la guerra!\"».",
+    "translation_notes": "El título חֲזוֹן עֹבַדְיָה (ḥăzôn ʿŌbadyâ, «siervo de Yahvé») introduce el libro más breve del AT. Se emplea אֲדֹנָי יְהוִה (ʾĂdōnāy Yhwh, «Señor Yahvé») y el Pual perfecto שֻׁלָּח (šullāḥ, «ha sido enviado»). Históricamente alude a coaliciones árabes y vecinas contra Edom (cf. Jer 49:14)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 2,
+    "greek_text": "הִנֵּ֥ה קָטֹ֛ן נְתַתִּ֖יךָ בַּגּוֹיִ֑ם בָּז֥וּי אַתָּ֖ה מְאֹֽד׃",
+    "translation": "«Mira, pequeño te he hecho entre las naciones; muy despreciado eres tú.",
+    "translation_notes": "El presentativo הִנֵּה (hinnēh) abre el oráculo con el Qal perfecto profético נְתַתִּיךָ (nĕtattîkā, «te he hecho», de נָתַן). El participio pasivo Qal בָּזוּי (bāzûy, «despreciado») subraya la humillación de Edom frente a las potencias del Levante meridional."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 3,
+    "greek_text": "זְד֤וֹן לִבְּךָ֙ הִשִּׁיאֶ֔ךָ שֹׁכְנִ֥י בְחַגְוֵי־סֶּ֖לַע מְר֣וֹם שִׁבְתּ֑וֹ אֹמֵ֣ר בְּלִבּ֔וֹ מִ֥י יוֹרִדֵ֖נִי אָֽרֶץ׃",
+    "translation": "La soberbia de tu corazón te ha engañado, tú que habitas en las hendiduras de la peña, en la altura de su morada, que dice en su corazón: \"¿Quién me hará bajar a tierra?\".",
+    "translation_notes": "Destaca el Hiphil perfecto הִשִּׁיאֶךָ (hiššîʾekā, de נָשָׁא, «engañar») y el participio Qal con yod arcaica שֹׁכְנִי (šōkĕnî). בְּחַגְוֵי־סֶּלַע (bĕḥagwê-selaʿ) evoca las fortalezas rupestres de Sela en Edom, consideradas inexpugnables."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 4,
+    "greek_text": "אִם־תַּגְבִּ֣יהַּ כַּנֶּ֔שֶׁר וְאִם־בֵּ֥ין כּֽוֹכָבִ֖ים שִׂ֣ים קִנֶּ֑ךָ מִשָּׁ֥ם אוֹרִֽידְךָ֖ נְאֻם־יְהוָֽה׃",
+    "translation": "Aunque te eleves como el águila, y aunque entre las estrellas esté puesto tu nido, de allí te haré bajar —declara Yahvé—.",
+    "translation_notes": "La prótasis usa el Hiphil imperfecto תַּגְבִּיהַּ (tagbîah, «te eleves») y el participio pasivo Qal שִׂים (śîm, «puesto»). La apódosis Hiphil אוֹרִידְךָ (ʾôrîdĕkā, «te haré bajar») responde directamente al reto del v. 3 con el sello נְאֻם־יְהוָה."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 5,
+    "greek_text": "אִם־גַּנָּבִ֤ים בָּאֽוּ־לְךָ֙ אִם־שׁ֣וֹדְדֵי לַ֔יְלָה אֵ֣יךְ נִדְמֵ֔יתָה הֲל֥וֹא יִגְנְב֖וּ דַּיָּ֑ם אִם־בֹּֽצְרִים֙ בָּ֣אוּ לָ֔ךְ הֲל֖וֹא יַשְׁאִ֥ירוּ עֹלֵלֽוֹת׃",
+    "translation": "Si ladrones vinieran a ti, o saqueadores de noche —¡cómo has sido destruido!—, ¿acaso no robarían solo lo que les basta? Si vendimiadores vinieran a ti, ¿acaso no dejarían rebuscos?",
+    "translation_notes": "La exclamación en Niphal perfecto נִדְמֵיתָה (nidmêtâ, «has sido destruido/silenciado», de דָּמָה) interrumpe el paralelismo condicional. Las preguntas retóricas con הֲלוֹא contrastan el saqueo limitado y los rebuscos (עֹלֵלוֹת) con la ruina total de Edom."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 6,
+    "greek_text": "אֵ֚יךְ נֶחְפְּשׂ֣וּ עֵשָׂ֔ו נִבְע֖וּ מַצְפֻּנָֽיו׃",
+    "translation": "¡Cómo ha sido registrado Esaú, y rebuscados sus tesoros escondidos!",
+    "translation_notes": "Doble Niphal perfecto plural: נֶחְפְּשׂוּ (neḥpĕśû, «fueron registrados», concordando ad sensum con עֵשָׂו como pueblo) y נִבְעוּ (nibʿû, «fueron rebuscados»). מַצְפֻּנָיו (maṣpunāyw) alude a las riquezas acumuladas por Edom en las rutas caravaneras."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 7,
+    "greek_text": "עַֽד־הַגְּב֣וּל שִׁלְּח֗וּךָ כֹּ֚ל אַנְשֵׁ֣י בְרִיתֶ֔ךָ הִשִּׁיא֛וּךָ יָכְל֥וּ לְךָ֖ אַנְשֵׁ֣י שְׁלֹמֶ֑ךָ לַחְמְךָ֗ יָשִׂ֤ימוּ מָזוֹר֙ תַּחְתֶּ֔יךָ אֵ֥ין תְּבוּנָ֖ה בּֽוֹ׃",
+    "translation": "Hasta la frontera te han expulsado todos los hombres de tu alianza; te han engañado y han prevalecido contra ti los hombres de tu paz; los que comen tu pan ponen una trampa debajo de ti; no hay entendimiento en él.",
+    "translation_notes": "El Piel perfecto שִׁלְּחוּךָ (šillĕḥûkā) y el Hiphil הִשִּׁיאוּךָ (hiššîʾûkā) describen la traición de los אַנְשֵׁי בְרִיתֶךָ («aliados de pacto»). El sustantivo מָזוֹר (māzôr, «trampa/red») señala la perfidia de quienes compartían el pacto de hospitalidad con Edom."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 8,
+    "greek_text": "הֲל֛וֹא בַּיּ֥וֹם הַה֖וּא נְאֻם־יְהוָ֑ה וְהַאֲבַדְתִּ֤י חֲכָמִים֙ מֵֽאֱד֔וֹם וּתְבוּנָ֖ה מֵהַ֥ר עֵשָֽׂו׃",
+    "translation": "¿Acaso en aquel día —declara Yahvé— no haré perecer a los sabios de Edom, y el entendimiento del monte de Esaú?",
+    "translation_notes": "El Hiphil weqatal וְהַאֲבַדְתִּי (wĕhaʾăbadtî, «haré perecer») anuncia el juicio escatológico בַּיּוֹם הַהוּא («en aquel día»). En el Antiguo Oriente Próximo, Edom y Temán gozaban de gran prestigio sapiencial (cf. Jer 49:7; Job 2:11)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 9,
+    "greek_text": "וְחַתּ֥וּ גִבּוֹרֶ֖יךָ תֵּימָ֑ן לְמַ֧עַן יִכָּֽרֶת־אִ֛ישׁ מֵהַ֥ר עֵשָׂ֖ו מִקָּֽטֶל׃",
+    "translation": "Y serán aterrados tus valientes, oh Temán, a fin de que sea exterminado todo hombre del monte de Esaú por la matanza.",
+    "translation_notes": "El Qal weqatal וְחַתּוּ (wĕḥattû, de חָתַת, «aterrarse») se dirige a תֵּימָן (Têmān), región meridional edomita célebre por sus guerreros. El Niphal imperfecto יִכָּרֶת (yikkāret, «sea exterminado») anticipa el castigo por la violencia fratricida."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 10,
+    "greek_text": "מֵחֲמַ֛ס אָחִ֥יךָ יַעֲקֹ֖ב תְּכַסְּךָ֣ בוּשָׁ֑ה וְנִכְרַ֖תָּ לְעוֹלָֽם׃",
+    "translation": "Por la violencia contra tu hermano Jacob, te cubrirá la vergüenza, y serás exterminado para siempre.",
+    "translation_notes": "La preposición causal מֵחֲמַס (mēḥămas, «por la violencia») recuerda el parentesco ancestral entre Esaú y Jacob (Gn 25–36). El Piel imperfecto תְּכַסְּךָ (tĕkassĕkā, «te cubrirá») y el Niphal weqatal וְנִכְרַתָּ (wĕnikrattā) sellan la sentencia definitiva."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 11,
+    "greek_text": "בְּיוֹם֙ עֲמָֽדְךָ֣ מִנֶּ֔גֶד בְּי֛וֹם שְׁב֥וֹת זָרִ֖ים חֵיל֑וֹ וְנָכְרִ֞ים בָּ֣אוּ שְׁעָרָ֗יו וְעַל־יְרוּשָׁלִַ֨ם֙ יַדּ֣וּ גוֹרָ֔ל גַּם־אַתָּ֖ה כְּאַחַ֥ד מֵהֶֽם׃",
+    "translation": "En el día en que te quedaste parado enfrente, en el día en que extranjeros llevaron cautivo su ejército, y extraños entraron por sus puertas, y sobre Jerusalén echaron suerte, también tú fuiste como uno de ellos.",
+    "translation_notes": "Los infinitivos constructos Qal עֲמָדְךָ (ʿămādĕkā) y שְׁבוֹת (šĕbôt) evocan la caída de Jerusalén en 586 a. C. El texto masorético registra variante Ketiv/Qere: Ketiv שערו (šʿrw, singular «su puerta») y Qere שְׁעָרָיו (šĕʿārāyw, plural «sus puertas»), seguido aquí."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 12,
+    "greek_text": "וְאַל־תֵּ֤רֶא בְיוֹם־אָחִ֨יךָ֙ בְּי֣וֹם נָכְר֔וֹ וְאַל־תִּשְׂמַ֥ח לִבְנֵֽי־יְהוּדָ֖ה בְּי֣וֹם אָבְדָ֑ם וְאַל־תַּגְדֵּ֥ל פִּ֖יךָ בְּי֥וֹם צָרָֽה׃",
+    "translation": "Mas no debiste mirar el día de tu hermano, en el día de su infortunio, ni debiste alegrarte por los hijos de Judá en el día de su ruina, ni debiste engrandecer tu boca en el día de angustia.",
+    "translation_notes": "Serie de yusivos negativos con אַל (ʾal + imperfecto apocopado): Qal תֵּרֶא (tēreʾ, «mires» con deleite maligno), תִּשְׂמַח (tiśmaḥ, «te alegres») y Hiphil תַּגְדֵּל (tagdēl, «engrandezcas» la boca). En contexto retrospectivo expresan reproche por la conducta edomita de 586 a. C."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 13,
+    "greek_text": "אַל־תָּב֤וֹא בְשַֽׁעַר־עַמִּי֙ בְּי֣וֹם אֵידָ֔ם אַל־תֵּ֧רֶא גַם־אַתָּ֛ה בְּרָעָת֖וֹ בְּי֣וֹם אֵיד֑וֹ וְאַל־תִּשְׁלַ֥חְנָה בְחֵיל֖וֹ בְּי֥וֹם אֵידֽוֹ׃",
+    "translation": "No debiste entrar por la puerta de mi pueblo en el día de su calamidad, ni debiste mirar tampoco tú su desgracia en el día de su calamidad, ni echar mano a sus bienes en el día de su calamidad.",
+    "translation_notes": "La triple anáfora בְּיוֹם אֵידוֹ/אֵידָם (bĕyôm ʾêdô/ʾêdām, «en el día de su calamidad») intensifica la acusación. Destaca la forma verbal תִּשְׁלַחְנָה (tišlaḥnâ, Qal yusivo 2fp o forma enfática sobre Edom) aplicada al saqueo de חֵילוֹ («sus bienes»)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 14,
+    "greek_text": "וְאַֽל־תַּעֲמֹד֙ עַל־הַפֶּ֔רֶק לְהַכְרִ֖ית אֶת־פְּלִיטָ֑יו וְאַל־תַּסְגֵּ֥ר שְׂרִידָ֖יו בְּי֥וֹם צָרָֽה׃",
+    "translation": "Ni debiste pararte en la encrucijada para exterminar a sus fugitivos, ni entregar a sus sobrevivientes en el día de angustia.",
+    "translation_notes": "El Qal yusivo תַּעֲמֹד (taʿămōd) y el Hiphil yusivo תַּסְגֵּר (tasgēr, «entregues») denuncian la emboscada edomita en הַפֶּרֶק (happereq, «la encrucijada/paso estrecho») para cortar la huida (לְהַכְרִית, Hiphil infinitivo) de los refugiados de Judá tras la invasión babilónica."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 15,
+    "greek_text": "כִּֽי־קָר֥וֹב יוֹם־יְהוָ֖ה עַל־כָּל־הַגּוֹיִ֑ם כַּאֲשֶׁ֤ר עָשִׂ֨יתָ֙ יֵעָ֣שֶׂה לָּ֔ךְ גְּמֻלְךָ֖ יָשׁ֥וּב בְּרֹאשֶֽׁךָ׃",
+    "translation": "Porque cercano está el día de Yahvé sobre todas las naciones; como tú hiciste, se hará contigo; tu retribución volverá sobre tu cabeza.",
+    "translation_notes": "La conjunción כִּי introduce el motivo escatológico: יוֹם־יְהוָה (yôm-Yhwh, «día de Yahvé»). La ley del talión se expresa mediante el contraste entre Qal perfecto עָשִׂיתָ (ʿāśîtā, «hiciste») y Niphal imperfecto יֵעָשֶׂה (yēʿāśeh, «se hará») sobre גְּמֻלְךָ («tu retribución»)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 16,
+    "greek_text": "כִּ֗י כַּֽאֲשֶׁ֤ר שְׁתִיתֶם֙ עַל־הַ֣ר קָדְשִׁ֔י יִשְׁתּ֥וּ כָֽל־הַגּוֹיִ֖ם תָּמִ֑יד וְשָׁת֣וּ וְלָע֔וּ וְהָי֖וּ כְּל֥וֹא הָיֽוּ׃",
+    "translation": "Porque así como ustedes bebieron sobre mi santo monte, beberán todas las naciones continuamente; beberán y tragarán, y serán como si nunca hubieran sido.",
+    "translation_notes": "Cambio a segunda persona plural שְׁתִיתֶם (šĕtîtem, Qal perfecto 2mp, «ustedes bebieron») aludiendo al festín profano en Sión o a la copa de la ira. Los Qal weqatal וְשָׁתוּ וְלָעוּ (wĕšātû wĕlāʿû, «beberán y tragarán») culminan en la aniquilación total: כְּלוֹא הָיוּ."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 17,
+    "greek_text": "וּבְהַ֥ר צִיּ֛וֹן תִּהְיֶ֥ה פְלֵיטָ֖ה וְהָ֣יָה קֹ֑דֶשׁ וְיָֽרְשׁוּ֙ בֵּ֣ית יַֽעֲקֹ֔ב אֵ֖ת מוֹרָֽשֵׁיהֶם׃",
+    "translation": "Pero en el monte Sion habrá liberación, y será santo; y la casa de Jacob poseerá sus posesiones.",
+    "translation_notes": "Contraste con el v. 16: en הַר צִיּוֹן (har Ṣiyyôn) permanecerá פְלֵיטָה (pĕlêṭâ, «remanente escapado/liberación»). El Qal weqatal וְיָרְשׁוּ (wĕyārĕšû, «poseerán») con el objeto מוֹרָשֵׁיהֶם (môrāšêhem) anuncia la restauración territorial de Israel."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 18,
+    "greek_text": "וְהָיָה֩ בֵית־יַעֲקֹ֨ב אֵ֜שׁ וּבֵ֧ית יוֹסֵ֣ף לֶהָבָ֗ה וּבֵ֤ית עֵשָׂו֙ לְקַ֔שׁ וְדָלְק֥וּ בָהֶ֖ם וַאֲכָל֑וּם וְלֹֽא־יִֽהְיֶ֤ה שָׂרִיד֙ לְבֵ֣ית עֵשָׂ֔ו כִּ֥י יְהוָ֖ה דִּבֵּֽר׃",
+    "translation": "Y será la casa de Jacob fuego, y la casa de José llama, y la casa de Esaú rastrojo; arderán entre ellos y los consumirán, y no quedará sobreviviente alguno para la casa de Esaú, porque Yahvé ha hablado.",
+    "translation_notes": "Metáfora ígnea de juicio en tres casas: בֵית־יַעֲקֹב (Judá), בֵית יוֹסֵף (reino del norte) y בֵית עֵשָׂו (Edom como קַשׁ, «rastrojo»). Los Qal weqatal וְדָלְקוּ וַאֲכָלוּם culminan con la fórmula de certeza profética כִּי יְהוָה דִּבֵּר (Piel perfecto)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 19,
+    "greek_text": "וְיָרְשׁ֨וּ הַנֶּ֜גֶב אֶת־הַ֣ר עֵשָׂ֗ו וְהַשְּׁפֵלָה֙ אֶת־פְּלִשְׁתִּ֔ים וְיָרְשׁוּ֙ אֶת־שְׂדֵ֣ה אֶפְרַ֔יִם וְאֵ֖ת שְׂדֵ֣ה שֹׁמְר֑וֹן וּבִנְיָמִ֖ן אֶת־הַגִּלְעָֽד׃",
+    "translation": "Y los del Neguev poseerán el monte de Esaú, y los de la Sefelá a los filisteos; poseerán también el territorio de Efraín y el territorio de Samaria, y Benjamín poseerá Galaad.",
+    "translation_notes": "El Qal weqatal וְיָרְשׁוּ (wĕyārĕšû, «poseerán») traza la expansión hacia los cuatro puntos cardinales desde Judá: al sur hacia הַר עֵשָׂו desde el Neguev, al oeste desde la הַשְּׁפֵלָה (tierras bajas) sobre Filistea, al norte hacia Efraín-Samaria y al este hacia Galaad."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 20,
+    "greek_text": "וְגָלֻ֣ת הַֽחֵל־הַ֠זֶּה לִבְנֵ֨י יִשְׂרָאֵ֤ל אֲשֶֽׁר־כְּנַעֲנִים֙ עַד־צָ֣רְפַ֔ת וְגָלֻ֥ת יְרוּשָׁלִַ֖ם אֲשֶׁ֣ר בִּסְפָרַ֑ד יִֽרְשׁ֕וּ אֵ֖ת עָרֵ֥י הַנֶּֽגֶב׃",
+    "translation": "Y los exiliados de este ejército de los hijos de Israel, que están entre los cananeos hasta Sarepta, y los exiliados de Jerusalén que están en Sefarad, poseerán las ciudades del Neguev.",
+    "translation_notes": "El sustantivo constructo גָלוּת (gālût, «exiliados/diáspora») abarca tanto al norte en Fenicia hasta צָרְפַת (Ṣārĕpat, Sarepta, cf. 1 Re 17:9) como a los deportados de Jerusalén en סְפָרַד (Sĕpārad, asociada a Sardis en Lidia según inscripciones persas)."
+  },
+  {
+    "book": "OBA",
+    "chapter": 1,
+    "verse": 21,
+    "greek_text": "וְעָל֤וּ מֽוֹשִׁעִים֙ בְּהַ֣ר צִיּ֔וֹן לִשְׁפֹּ֖ט אֶת־הַ֣ר עֵשָׂ֑ו וְהָיְתָ֥ה לַֽיהוָ֖ה הַמְּלוּכָֽה׃",
+    "translation": "Y subirán libertadores al monte Sion para juzgar al monte de Esaú, y el reino será de Yahvé.",
+    "translation_notes": "El participio Hiphil plural מוֹשִׁעִים (môšiʿîm, «libertadores/salvadores») evoca la tradición de los jueces (cf. Jue 3:9) junto al infinitivo Qal לִשְׁפֹּט («para juzgar/gobernar»). El Qal weqatal וְהָיְתָה לַיהוָה הַמְּלוּכָה sella la soberanía teocrática universal."
+  }
+]

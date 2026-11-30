@@ -1,0 +1,306 @@
+[
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 1,
+    "greek_text": "בִּשְׁנַ֤ת שְׁתַּ֨יִם֙ לְדָרְיָ֣וֶשׁ הַמֶּ֔לֶךְ בַּחֹ֨דֶשׁ֙ הַשִּׁשִּׁ֔י בְּי֥וֹם אֶחָ֖ד לַחֹ֑דֶשׁ הָיָ֨ה דְבַר־יְהוָ֜ה בְּיַד־חַגַּ֣י הַנָּבִ֗יא אֶל־זְרֻבָּבֶ֤ל בֶּן־שְׁאַלְתִּיאֵל֙ פַּחַ֣ת יְהוּדָ֔ה וְאֶל־יְהוֹשֻׁ֧עַ בֶּן־יְהוֹצָדָ֛ק הַכֹּהֵ֥ן הַגָּד֖וֹל לֵאמֹֽר׃",
+    "translation": "En el año segundo del rey Darío, en el mes sexto, el día primero del mes, vino la palabra de Yahvé por medio del profeta Hageo a Zorobabel, hijo de Sealtiel, gobernador de Judá, y a Josué, hijo de Josadac, el sumo sacerdote, diciendo:",
+    "translation_notes": "Datación persa precisa: בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ (bišnaṯ šəttayim ləDāryāweš) ubica el oráculo el 1 de elul del año 2 de Darío I (29 de agosto de 520 a. C.). El título acadio-arameo פַּחַת יְהוּדָה (paḥaṯ Yəhûḏāh) designa al gobernador provincial de Yehud bajo administración aqueménida, junto al sumo sacerdote Josué."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 2,
+    "greek_text": "כֹּ֥ה אָמַ֛ר יְהוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר הָעָ֤ם הַזֶּה֙ אָֽמְר֔וּ לֹ֥א עֶת־בֹּ֛א עֶת־בֵּ֥ית יְהוָ֖ה לְהִבָּנֽוֹת׃",
+    "translation": "«Así ha dicho Yahvé de los ejércitos: “Este pueblo ha dicho: ‘No ha llegado el tiempo, el tiempo de que la casa de Yahvé sea edificada’”».",
+    "translation_notes": "La fórmula de mensajero כֹּה אָמַר יְהוָה צְבָאוֹת (kōh ʾāmar Yhwh ṣəḇāʾôṯ) introduce la cita del pueblo con doble estado constructo עֶת־בֹּא עֶת־בֵּית יְהוָה (ʿeṯ-bōʾ ʿeṯ-bêṯ Yhwh). El infinitivo constructo Niphal לְהִבָּנוֹת (ləhibbānôṯ, de בנה) expresa voz pasiva: «ser edificada»."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 3,
+    "greek_text": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה בְּיַד־חַגַּ֥י הַנָּבִ֖יא לֵאמֹֽר׃",
+    "translation": "Entonces vino la palabra de Yahvé por medio del profeta Hageo, diciendo:",
+    "translation_notes": "El wayyiqtol Qal וַיְהִי (wayhî, de היה) reanuda el hilo profético tras la excusa popular de 520 a. C. La locución בְּיַד־חַגַּי (bəyaḏ-Ḥaggay, literalmente «por mano de Hageo») emplea el sustantivo constructo יַד como preposición instrumental de mediación profética."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 4,
+    "greek_text": "הַעֵ֤ת לָכֶם֙ אַתֶּ֔ם לָשֶׁ֖בֶת בְּבָתֵּיכֶ֣ם סְפוּנִ֑ים וְהַבַּ֥יִת הַזֶּ֖ה חָרֵֽב׃",
+    "translation": "«¿Es acaso tiempo para ustedes mismos de habitar en sus casas artesonadas, mientras esta casa está en ruinas?»",
+    "translation_notes": "La interrogativa retórica הַעֵת לָכֶם אַתֶּם (haʿēṯ lāḵem ʾattem) duplica enfáticamente el pronombre 2mp para contrastar la comodidad privada con el templo en ruinas. El participio pasivo Qal סְפוּנִים (səpûnîm, de ספן) describe techos o muros revestidos de madera, frente al adjetivo חָרֵב (ḥārēḇ, «asolada/en ruinas»)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 5,
+    "greek_text": "וְעַתָּ֕ה כֹּ֥ה אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת שִׂ֥ימוּ לְבַבְכֶ֖ם עַל־דַּרְכֵיכֶֽם׃",
+    "translation": "Ahora bien, así ha dicho Yahvé de los ejércitos: «Pongan su corazón sobre sus caminos.",
+    "translation_notes": "La partícula וְעַתָּה (wəʿattāh) marca la transición del reproche al llamado reflexivo en el contexto posexílico de 520 a. C. El imperativo Qal 2mp שִׂימוּ (śîmû, de שׂים) unido a לְבַבְכֶם (ləḇaḇḵem, «su corazón») constituye un modismo hebreo de discernimiento atento sobre la propia conducta."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 6,
+    "greek_text": "זְרַעְתֶּ֨ם הַרְבֵּ֜ה וְהָבֵ֣א מְעָ֗ט אָכ֤וֹל וְאֵין־לְשָׂבְעָה֙ שָׁת֣וֹ וְאֵין־לְשָׁכְרָ֔ה לָב֖וֹשׁ וְאֵין־לְחֹ֣ם ל֑וֹ וְהַ֨מִּשְׂתַּכֵּ֔ר מִשְׂתַּכֵּ֖ר אֶל־צְר֥וֹר נָקֽוּב׃",
+    "translation": "Han sembrado mucho, pero cosechan poco; comen, pero no hasta saciarse; beben, pero no hasta embriagarse; se visten, pero nadie entra en calor; y el que trabaja a jornal echa su jornal en bolsa rota».",
+    "translation_notes": "Tras el perfecto Qal זְרַעְתֶּם (zəraʿtem), el profeta encadena infinitivos absolutos (הַרְבֵּה Hiphil, הָבֵא Hiphil, אָכוֹל, שָׁתוֹ, לָבוֹשׁ Qal) para describir frustración agraria continua. El participio Hitpael מִשְׂתַּכֵּר (miśtakkēr, de שׂכר) remata con la imagen de צְרוֹר נָקוּב (ṣərôr nāqûḇ, «bolsa perforada»)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 7,
+    "greek_text": "כֹּ֥ה אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת שִׂ֥ימוּ לְבַבְכֶ֖ם עַל־דַּרְכֵיכֶֽם׃",
+    "translation": "Así ha dicho Yahvé de los ejércitos: «Pongan su corazón sobre sus caminos.",
+    "translation_notes": "Repetición literal de la fórmula de apertura e imperativo Qal שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם (śîmû ləḇaḇḵem ʿal-darḵêḵem) del v. 5. En la retórica de Hageo (520 a. C.), esta inclusio enfática prepara la orden concreta de reconstrucción del templo en el v. 8."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 8,
+    "greek_text": "עֲל֥וּ הָהָ֛ר וַהֲבֵאתֶ֥ם עֵ֖ץ וּבְנ֣וּ הַבָּ֑יִת וְאֶרְצֶה־בּ֥וֹ וְאֶכָּבְדָ֖ה אָמַ֥ר יְהוָֽה׃",
+    "translation": "Suban al monte, traigan madera y edifiquen la casa; así me complaceré en ella y seré glorificado, ha dicho Yahvé.",
+    "translation_notes": "Tres imperativos Qal 2mp (עֲלוּ ʿălû, וַהֲבֵאתֶם wəqatal Hiphil de בוא, וּבְנוּ ûḇənû) ordenan reiniciar las obras en 520 a. C. Aquí ocurre la única variante Ketiv/Qere del libro: el Ketiv lee ואכבד (sin ה final), mientras el Qere vocaliza el cohorativo Niphal וְאֶכָּבְדָה (wəʾekkāḇəḏāh, «y seré glorificado»)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 9,
+    "greek_text": "פָּנֹ֤ה אֶל־הַרְבֵּה֙ וְהִנֵּ֣ה לִמְעָ֔ט וַהֲבֵאתֶ֥ם הַבַּ֖יִת וְנָפַ֣חְתִּי ב֑וֹ יַ֣עַן מֶ֗ה נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת יַ֗עַן בֵּיתִי֙ אֲשֶׁר־ה֣וּא חָרֵ֔ב וְאַתֶּ֥ם רָצִ֖ים אִ֥ישׁ לְבֵיתֽוֹ׃",
+    "translation": "Esperaban mucho, y he aquí que resultó poco; y lo que trajeron a casa, yo lo disipé de un soplo. ¿Por qué?, declara Yahvé de los ejércitos. Por causa de mi casa, que está en ruinas, mientras ustedes corren cada uno hacia su propia casa.",
+    "translation_notes": "El infinitivo absoluto Qal פָּנֹה (pānōh, «volver la mirada/esperar») abre el contraste con וְהִנֵּה לִמְעָט (wəhinnēh limʿāṭ). El perfecto Qal וְנָפַחְתִּי (wənāp̄aḥtî, de נפח, «soplar») opone la acción divina al afán egoísta expresado por el participio Qal רָצִים (rāṣîm, de רוץ, «corren»)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 10,
+    "greek_text": "עַל־כֵּ֣ן עֲלֵיכֶ֔ם כָּלְא֥וּ שָמַ֖יִם מִטָּ֑ל וְהָאָ֖רֶץ כָּלְאָ֥ה יְבוּלָֽהּ׃",
+    "translation": "Por eso, por causa de ustedes, los cielos retuvieron el rocío y la tierra retuvo su fruto.",
+    "translation_notes": "La partícula causal עַל־כֵּן (ʿal-kēn) enlaza la negligencia hacia el templo con la sequía de Judá en 520 a. C. El verbo כָּלָא (kālāʾ, Qal perfecto כָּלְאוּ 3cp y כָּלְאָה 3fs) personifica a los cielos y la tierra reteniendo el rocío (מִטָּל, miṭṭāl) y la cosecha (יְבוּלָהּ, yəḇûlāh)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 11,
+    "greek_text": "וָאֶקְרָ֨א חֹ֜רֶב עַל־הָאָ֣רֶץ וְעַל־הֶהָרִ֗ים וְעַל־הַדָּגָן֙ וְעַל־הַתִּיר֣וֹשׁ וְעַל־הַיִּצְהָ֔ר וְעַ֛ל אֲשֶׁ֥ר תּוֹצִ֖יא הָאֲדָמָ֑ה וְעַל־הָֽאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַ֖ל כָּל־יְגִ֥יעַ כַּפָּֽיִם׃",
+    "translation": "Y llamé a la sequía sobre la tierra y sobre los montes, sobre el grano, sobre el mosto, sobre el aceite virgen y sobre lo que produce el suelo; sobre el ser humano, sobre el ganado y sobre todo el trabajo de las manos».",
+    "translation_notes": "El wayyiqtol Qal וָאֶקְרָא (wāʾeqrāʾ) introduce un juego de palabras entre חֹרֶב (ḥōreḇ, «sequía») y el adjetivo חָרֵב (ḥārēḇ, «en ruinas») de los vv. 4 y 9. El imperfecto Hiphil תּוֹצִיא (tôṣîʾ, de יצא) describe la producción agrícola amenazada junto con la tríada clásica de grano, mosto y aceite."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 12,
+    "greek_text": "וַיִּשְׁמַ֣ע זְרֻבָּבֶ֣ל ׀ בֶּֽן־שַׁלְתִּיאֵ֡ל וִיהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְכֹ֣ל ׀ שְׁאֵרִ֣ית הָעָ֗ם בְּקוֹל֙ יְהוָ֣ה אֱלֹֽהֵיהֶ֔ם וְעַל־דִּבְרֵי֙ חַגַּ֣י הַנָּבִ֔יא כַּאֲשֶׁ֥ר שְׁלָח֖וֹ יְהוָ֣ה אֱלֹהֵיהֶ֑ם וַיִּֽירְא֥וּ הָעָ֖ם מִפְּנֵ֥י יְהוָֽה׃",
+    "translation": "Entonces escucharon Zorobabel, hijo de Sealtiel, Josué, hijo de Josadac, el sumo sacerdote, y todo el remanente del pueblo la voz de Yahvé su Dios y las palabras del profeta Hageo, conforme lo había enviado Yahvé su Dios; y el pueblo temió delante de Yahvé.",
+    "translation_notes": "El wayyiqtol Qal singular וַיִּשְׁמַע (wayyišmaʿ) concuerda con el primer sujeto y rige tanto בְּקוֹל (bəqôl) como עַל־דִּבְרֵי (ʿal-diḇrê). Nótese la grafía abreviada שַׁלְתִּיאֵל (Šaltîʾēl, frente a שְׁאַלְתִּיאֵל en 1:1) y la respuesta reverente וַיִּירְאוּ (wayyîrəʾû, Qal de ירא) de la comunidad posexílica."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 13,
+    "greek_text": "וַ֠יֹּאמֶר חַגַּ֞י מַלְאַ֧ךְ יְהוָ֛ה בְּמַלְאֲכ֥וּת יְהוָ֖ה לָעָ֣ם לֵאמֹ֑ר אֲנִ֥י אִתְּכֶ֖ם נְאֻם־יְהוָֽה׃",
+    "translation": "Y habló Hageo, mensajero de Yahvé, en misión de Yahvé al pueblo, diciendo: «Yo estoy con ustedes», declara Yahvé.",
+    "translation_notes": "Hageo recibe el título único en los profetas de מַלְאַךְ יְהוָה (malʾaḵ Yhwh, «mensajero de Yahvé») actuando בְּמַלְאֲכוּת יְהוָה (bəmalʾăḵûṯ Yhwh, «en comisión/misión de Yahvé»). La cláusula nominal אֲנִי אִתְּכֶם (ʾănî ʾittəḵem) sella el respaldo divino inmediato tras la obediencia del v. 12."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 14,
+    "greek_text": "וַיָּ֣עַר יְהוָ֡ה אֶת־רוּחַ֩ זְרֻבָּבֶ֨ל בֶּן־שַׁלְתִּיאֵ֜ל פַּחַ֣ת יְהוּדָ֗ה וְאֶת־ר֨וּחַ֙ יְהוֹשֻׁ֤עַ בֶּן־יְהוֹצָדָק֙ הַכֹּהֵ֣ן הַגָּד֔וֹל וְֽאֶת־ר֔וּחַ כֹּ֖ל שְׁאֵרִ֣ית הָעָ֑ם וַיָּבֹ֨אוּ֙ וַיַּעֲשׂ֣וּ מְלָאכָ֔ה בְּבֵית־יְהוָ֥ה צְבָא֖וֹת אֱלֹהֵיהֶֽם׃",
+    "translation": "Así despertó Yahvé el espíritu de Zorobabel, hijo de Sealtiel, gobernador de Judá, y el espíritu de Josué, hijo de Josadac, el sumo sacerdote, y el espíritu de todo el remanente del pueblo; y vinieron y realizaron la obra en la casa de Yahvé de los ejércitos, su Dios,",
+    "translation_notes": "El wayyiqtol Hiphil וַיָּעַר (wayyāʿar, de עור, «despertar/impulsar») atribuye a Yahvé la movilización del espíritu (רוּחַ, rûaḥ) de líderes y pueblo. La pareja verbal וַיָּבֹאוּ וַיַּעֲשׂוּ (wayyāḇōʾû wayyaʿăśû, Qal) marca el inicio efectivo de la reconstrucción del segundo templo."
+  },
+  {
+    "book": "HAG",
+    "chapter": 1,
+    "verse": 15,
+    "greek_text": "בְּי֨וֹם עֶשְׂרִ֧ים וְאַרְבָּעָ֛ה לַחֹ֖דֶשׁ בַּשִּׁשִּׁ֑י בִּשְׁנַ֥ת שְׁתַּ֖יִם לְדָרְיָ֥וֶשׁ הַמֶּֽלֶךְ׃",
+    "translation": "el día veinticuatro del mes sexto, en el año segundo del rey Darío.",
+    "translation_notes": "El colofón cronológico בְּיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ בַּשִּׁשִּׁי (bəyôm ʿeśrîm wəʾarbāʿāh laḥōḏeš baššiššî) fija la reanudación de las obras el 24 de elul del año 2 de Darío I (21 de septiembre de 520 a. C.), veintitrés días después del primer oráculo."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 1,
+    "greek_text": "בַּשְּׁבִיעִ֕י בְּעֶשְׂרִ֥ים וְאֶחָ֖ד לַחֹ֑דֶשׁ הָיָה֙ דְּבַר־יְהוָ֔ה בְּיַד־חַגַּ֥י הַנָּבִ֖יא לֵאמֹֽר׃",
+    "translation": "En el mes séptimo, el veintiuno del mes, vino la palabra de Yahvé por medio del profeta Hageo, diciendo:",
+    "translation_notes": "El ordinal בַּשְּׁבִיעִי (baššəḇîʿî, «en el séptimo») sitúa este segundo bloque profético el 21 de tishrí del año 2 de Darío I (17 de octubre de 520 a. C.), séptimo día de la fiesta de los Tabernáculos, apenas un mes después de reiniciadas las obras."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 2,
+    "greek_text": "אֱמָר־נָ֗א אֶל־זְרֻבָּבֶ֤ל בֶּן־שַׁלְתִּיאֵל֙ פַּחַ֣ת יְהוּדָ֔ה וְאֶל־יְהוֹשֻׁ֥עַ בֶּן־יְהוֹצָדָ֖ק הַכֹּהֵ֣ן הַגָּד֑וֹל וְאֶל־שְׁאֵרִ֥ית הָעָ֖ם לֵאמֹֽר׃",
+    "translation": "«Habla, por favor, a Zorobabel, hijo de Sealtiel, gobernador de Judá, y a Josué, hijo de Josadac, el sumo sacerdote, y al remanente del pueblo, diciendo:",
+    "translation_notes": "El imperativo Qal אֱמָר־נָא (ʾĕmār-nāʾ) dirige el mensaje a la tríada civil, sacerdotal y comunitaria de Yehud en 520 a. C. Se mantiene la forma ortográfica שַׁלְתִּיאֵל (Šaltîʾēl) junto al título administrativo persa פַּחַת יְהוּדָה (paḥaṯ Yəhûḏāh) y שְׁאֵרִית הָעָם (šəʾērîṯ hāʿām)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 3,
+    "greek_text": "מִ֤י בָכֶם֙ הַנִּשְׁאָ֔ר אֲשֶׁ֤ר רָאָה֙ אֶת־הַבַּ֣יִת הַזֶּ֔ה בִּכְבוֹד֖וֹ הָרִאשׁ֑וֹן וּמָ֨ה אַתֶּ֜ם רֹאִ֤ים אֹתוֹ֙ עַ֔תָּה הֲל֥וֹא כָמֹ֛הוּ כְּאַ֖יִן בְּעֵינֵיכֶֽם׃",
+    "translation": "¿Quién queda entre ustedes que haya visto esta casa en su gloria primera? ¿Y cómo la ven ahora? ¿No es ante sus ojos como nada en comparación con aquella?",
+    "translation_notes": "El participio Niphal הַנִּשְׁאָר (hannnišʾār, de שׁאר) interpela a los ancianos que sobrevivieron al exilio y recordaban el templo salomónico destruido en 586 a. C. La comparación לֹא כָמֹהוּ כְּאַיִן (hălôʾ ḵāmōhû kəʾayin) recoge el desánimo ante los modestos cimientos de 520 a. C."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 4,
+    "greek_text": "וְעַתָּ֣ה חֲזַ֣ק זְרֻבָּבֶ֣ל ׀ נְאֻם־יְהוָ֡ה וַחֲזַ֣ק יְהוֹשֻׁ֣עַ בֶּן־יְהוֹצָדָק֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וַחֲזַ֨ק כָּל־עַ֥ם הָאָ֛רֶץ נְאֻם־יְהוָ֖ה וַֽעֲשׂ֑וּ כִּֽי־אֲנִ֣י אִתְּכֶ֔ם נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃",
+    "translation": "Pero ahora, esfuérzate, Zorobabel —declara Yahvé—; y esfuérzate, Josué, hijo de Josadac, sumo sacerdote; y esfuérzate, todo el pueblo de la tierra —declara Yahvé—, y trabajen, porque yo estoy con ustedes, declara Yahvé de los ejércitos.",
+    "translation_notes": "Triple exhortación con el imperativo Qal 2ms חֲזַק (ḥăzaq, de חזק, «sé fuerte/esfuérzate») dirigida a cada estamento, culminando en el plural וַעֲשׂוּ (waʿăśû, «y trabajen»). La frase כָּל־עַם הָאָרֶץ (kol-ʿam hāʾāreṣ) designa aquí al conjunto de la comunidad judía trabajadora."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 5,
+    "greek_text": "אֶֽת־הַדָּבָ֞ר אֲשֶׁר־כָּרַ֤תִּי אִתְּכֶם֙ בְּצֵאתְכֶ֣ם מִמִּצְרַ֔יִם וְרוּחִ֖י עֹמֶ֣דֶת בְּתוֹכְכֶ֑ם אַל־תִּירָֽאוּ׃",
+    "translation": "Conforme a la palabra que pacté con ustedes cuando salieron de Egipto, mi Espíritu permanece en medio de ustedes; no teman».",
+    "translation_notes": "El perfecto Qal כָּרַתִּי (kārattî, «corté/pacté») evoca la alianza sinaítica tras la salida de Egipto (בְּצֵאתְכֶם, infinitivo constructo Qal de יצא). El participio femenino Qal עֹמֶדֶת (ʿōmeḏeṯ, «permanece en pie») con רוּחִי (rûḥî) fundamenta el yusivo de aliento אַל־תִּירָאוּ (ʾal-tîrāʾû)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 6,
+    "greek_text": "כִּ֣י כֹ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת ע֥וֹד אַחַ֖ת מְעַ֣ט הִ֑יא וַאֲנִ֗י מַרְעִישׁ֙ אֶת־הַשָּׁמַ֣יִם וְאֶת־הָאָ֔רֶץ וְאֶת־הַיָּ֖ם וְאֶת־הֶחָרָבָֽה׃",
+    "translation": "Porque así ha dicho Yahvé de los ejércitos: «Una vez más, dentro de poco, yo haré estremecer los cielos y la tierra, el mar y la tierra seca.",
+    "translation_notes": "La locución temporal עוֹד אַחַת מְעַט הִיא (ʿôḏ ʾaḥaṯ məʿaṭ hîʾ) anuncia una inminente intervención cósmica sobre el trasfondo de las convulsiones del Imperio persa al inicio del reinado de Darío I (522–520 a. C.). El participio Hiphil מַרְעִישׁ (marʿîš, de רעשׁ) indica acción causativa inminente."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 7,
+    "greek_text": "וְהִרְעַשְׁתִּי֙ אֶת־כָּל־הַגּוֹיִ֔ם וּבָ֖אוּ חֶמְדַּ֣ת כָּל־הַגּוֹיִ֑ם וּמִלֵּאתִ֞י אֶת־הַבַּ֤יִת הַזֶּה֙ כָּב֔וֹד אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת׃",
+    "translation": "Y haré estremecer a todas las naciones, y vendrán las riquezas deseadas de todas las naciones, y llenaré de gloria esta casa», ha dicho Yahvé de los ejércitos.",
+    "translation_notes": "El weqatal Hiphil וְהִרְעַשְׁתִּי (wəhirʿaštî) extiende la sacudida a las naciones, mientras וּבָאוּ (ûḇāʾû, Qal 3cp) concuerda ad sensum con el colectivo חֶמְדַּת כָּל־הַגּוֹיִם (ḥemdaṯ kol-haggôyim, «lo preciado/tesoros de todas las naciones»). El Piel וּמִלֵּאתִי (ûmillēʾtî) promete plenitud de כָּבוֹד (kāḇôḏ)."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 8,
+    "greek_text": "לִ֥י הַכֶּ֖סֶף וְלִ֣י הַזָּהָ֑ב נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃",
+    "translation": "«Mía es la plata y mío es el oro», declara Yahvé de los ejércitos.",
+    "translation_notes": "Dos cláusulas nominales paralelas con anteposición enfática del posesivo לִי (lî, «mía/mío») reivindican la soberanía absoluta de Yahvé sobre los metales preciosos (הַכֶּסֶף hakkesep̄ y הַזָּהָב hazzāhāḇ), desmintiendo la pobreza percibida por la comunidad en 520 a. C."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 9,
+    "greek_text": "גָּד֣וֹל יִֽהְיֶ֡ה כְּבוֹד֩ הַבַּ֨יִת הַזֶּ֤ה הָאַֽחֲרוֹן֙ מִן־הָ֣רִאשׁ֔וֹן אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת וּבַמָּק֤וֹם הַזֶּה֙ אֶתֵּ֣ן שָׁל֔וֹם נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃",
+    "translation": "«La gloria postrera de esta casa será mayor que la primera», ha dicho Yahvé de los ejércitos; «y en este lugar daré paz», declara Yahvé de los ejércitos.",
+    "translation_notes": "La construcción comparativa גָּדוֹל יִהְיֶה ... מִן־הָרִאשׁוֹן (gāḏôl yihyeh ... min-hāriʾšôn) contrasta el esplendor del segundo templo con el primero. El imperfecto Qal אֶתֵּן (ʾettēn, de נתן) culmina con la promesa de שָׁלוֹם (šālôm, «paz/bienestar integral») en Sión."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 10,
+    "greek_text": "בְּעֶשְׂרִ֤ים וְאַרְבָּעָה֙ לַתְּשִׁיעִ֔י בִּשְׁנַ֥ת שְׁתַּ֖יִם לְדָרְיָ֑וֶשׁ הָיָה֙ דְּבַר־יְהוָ֔ה אֶל־חַגַּ֥י הַנָּבִ֖יא לֵאמֹֽר׃",
+    "translation": "El veinticuatro del mes noveno, en el año segundo de Darío, vino la palabra de Yahvé al profeta Hageo, diciendo:",
+    "translation_notes": "Nueva datación bajo el reinado de Darío I: el 24 de kisleu del año 2 (18 de diciembre de 520 a. C.), dos meses después del oráculo anterior. Esta fecha coincide con las lluvias tempranas de invierno y con la colocación ceremonial de los cimientos referida en el v. 18."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 11,
+    "greek_text": "כֹּ֥ה אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת שְׁאַל־נָ֧א אֶת־הַכֹּהֲנִ֛ים תּוֹרָ֖ה לֵאמֹֽר׃",
+    "translation": "«Así ha dicho Yahvé de los ejércitos: Pide, por favor, una instrucción legal a los sacerdotes, diciendo:",
+    "translation_notes": "El imperativo Qal שְׁאַל־נָא (šəʾal-nāʾ, «pregunta/pide») solicita a los sacerdotes una תּוֹרָה (tôrāh, «instrucción/dictamen ritual»). El verbo שׁאל rige doble acusativo: la persona consultada (הַכֹּהֲנִים) y la materia jurídica consultada."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 12,
+    "greek_text": "הֵ֣ן ׀ יִשָּׂא־אִ֨ישׁ בְּשַׂר־קֹ֜דֶשׁ בִּכְנַ֣ף בִּגְד֗וֹ וְנָגַ֣ע בִּ֠כְנָפוֹ אֶל־הַלֶּ֨חֶם וְאֶל־הַנָּזִ֜יד וְאֶל־הַיַּ֧יִן וְאֶל־שֶׁ֛מֶן וְאֶל־כָּל־מַאֲכָ֖ל הֲיִקְדָּ֑שׁ וַיַּעֲנ֧וּ הַכֹּהֲנִ֛ים וַיֹּאמְר֖וּ לֹֽא׃",
+    "translation": "Si alguien lleva carne consagrada en el borde de su manto y con su borde toca pan, guiso, vino, aceite o cualquier alimento, ¿quedará consagrado?». Y respondieron los sacerdotes y dijeron: «No».",
+    "translation_notes": "La partícula condicional הֵן (hēn) plantea un caso casuístico sobre transferencia de santidad desde בְּשַׂר־קֹדֶשׁ (bəśar-qōḏeš, «carne sacrificial»). El imperfecto Qal interrogativo הֲיִקְדָּשׁ (hăyiqdāš, de קדשׁ) recibe un rotundo לֹא (lōʾ): la santidad ritual no se transmite en segundo grado."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 13,
+    "greek_text": "וַיֹּ֣אמֶר חַגַּ֔י אִם־יִגַּ֧ע טְמֵא־נֶ֛פֶשׁ בְּכָל־אֵ֖לֶּה הֲיִטְמָ֑א וַיַּעֲנ֧וּ הַכֹּהֲנִ֛ים וַיֹּאמְר֖וּ יִטְמָֽא׃",
+    "translation": "Entonces dijo Hageo: «Si alguien impuro por contacto con un cadáver toca cualquiera de estas cosas, ¿quedará impuro?». Y respondieron los sacerdotes y dijeron: «Quedará impuro».",
+    "translation_notes": "La expresión constructa טְמֵא־נֶפֶשׁ (ṭəmēʾ-nep̄eš, «impuro por cadáver») alude a la impureza mayor por contacto con un muerto (cf. Nm 19:11–22). Frente al caso del v. 12, el imperfecto Qal יִטְמָא (yiṭmāʾ, de טמא) confirma que la impureza sí es altamente contagiosa."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 14,
+    "greek_text": "וַיַּ֨עַן חַגַּ֜י וַיֹּ֗אמֶר כֵּ֣ן הָֽעָם־הַ֠זֶּה וְכֵן־הַגּ֨וֹי הַזֶּ֤ה לְפָנַי֙ נְאֻם־יְהוָ֔ה וְכֵ֖ן כָּל־מַעֲשֵׂ֣ה יְדֵיהֶ֑ם וַאֲשֶׁ֥ר יַקְרִ֛יבוּ שָׁ֖ם טָמֵ֥א הֽוּא׃",
+    "translation": "Respondió entonces Hageo y dijo: «Así es este pueblo y así es esta nación delante de mí —declara Yahvé—, y así es toda la obra de sus manos; y lo que allí ofrecen, impuro es.",
+    "translation_notes": "La analogía sacerdotal se aplica mediante כֵּן (kēn, «así») a הָעָם־הַזֶּה (hāʿām-hazzeh) y הַגּוֹי הַזֶּה (haggôy hazzeh) antes de la restauración cultual de diciembre de 520 a. C. El imperfecto Hiphil יַקְרִיבוּ (yaqrîḇû, de קרב, «ofrecen en sacrificio») señala que sus ofrendas en el altar improvisado quedaban contaminadas."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 15,
+    "greek_text": "וְעַתָּה֙ שִֽׂימוּ־נָ֣א לְבַבְכֶ֔ם מִן־הַיּ֥וֹם הַזֶּ֖ה וָמָ֑עְלָה מִטֶּ֧רֶם שֽׂוּם־אֶ֛בֶן אֶל־אֶ֖בֶן בְּהֵיכַ֥ל יְהוָֽה׃",
+    "translation": "Ahora bien, pongan, por favor, su corazón desde este día en adelante, desde antes de ponerse piedra sobre piedra en el templo de Yahvé:",
+    "translation_notes": "El imperativo Qal שִׂימוּ־נָא לְבַבְכֶם (śîmû-nāʾ ləḇaḇḵem) marca un punto de inflexión temporal: מִן־הַיּוֹם הַזֶּה וָמָעְלָה (min-hayyôm hazzeh wāmāʿəlāh, con ה locativo, «de este día en adelante»). El infinitivo constructo Qal שׂוּם (śûm) recuerda la etapa previa a colocar piedra sobre piedra."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 16,
+    "greek_text": "מִֽהְיוֹתָ֥ם בָּא֙ אֶל־עֲרֵמַ֣ת עֶשְׂרִ֔ים וְהָיְתָ֖ה עֲשָׂרָ֑ה בָּ֣א אֶל־הַיֶּ֗קֶב לַחְשֹׂף֙ חֲמִשִּׁ֣ים פּוּרָ֔ה וְהָיְתָ֖ה עֶשְׂרִֽים׃",
+    "translation": "desde cuando uno venía al montón de veinte medidas y había diez; venía al lagar para sacar cincuenta cántaros de la cuba y había veinte.",
+    "translation_notes": "La construcción מִהְיוֹתָם (mihyôṯām, infinitivo constructo Qal de היה con sufijo 3mp) introduce la retrospectiva de las cosechas mermadas antes de diciembre de 520 a. C. El infinitivo Qal לַחְשֹׂף (laḥśōp̄, «sacar/trasvasar») y פּוּרָה (pûrāh, medida o cuba del lagar) ilustran una merma superior al cincuenta por ciento."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 17,
+    "greek_text": "הִכֵּ֨יתִי אֶתְכֶ֜ם בַּשִּׁדָּפ֤וֹן וּבַיֵּֽרָקוֹן֙ וּבַבָּרָ֔ד אֵ֖ת כָּל־מַעֲשֵׂ֣ה יְדֵיכֶ֑ם וְאֵין־אֶתְכֶ֥ם אֵלַ֖י נְאֻם־יְהוָֽה׃",
+    "translation": "Los herí con tizón, con añublo y con granizo en toda la obra de sus manos, pero ustedes no se volvieron a mí, declara Yahvé.",
+    "translation_notes": "El perfecto Hiphil הִכֵּיתִי (hikkêṯî, de נכה, «herí») describe las plagas agrícolas בַּשִּׁדָּפוֹן וּבַיֵּרָקוֹן (baššiddāp̄ôn ûḇayyērāqôn, «tizón y añublo/amarillamiento»). La cláusula elíptica וְאֵין־אֶתְכֶם אֵלַי (wəʾên-ʾeṯḵem ʾēlay, con marcador de objeto אֵת) expresa ausencia total de retorno hacia Yahvé."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 18,
+    "greek_text": "שִׂימוּ־נָ֣א לְבַבְכֶ֔ם מִן־הַיּ֥וֹם הַזֶּ֖ה וָמָ֑עְלָה מִיּוֹם֩ עֶשְׂרִ֨ים וְאַרְבָּעָ֜ה לַתְּשִׁיעִ֗י לְמִן־הַיּ֛וֹם אֲשֶׁר־יֻסַּ֥ד הֵֽיכַל־יְהוָ֖ה שִׂ֥ימוּ לְבַבְכֶֽם׃",
+    "translation": "Pongan, por favor, su corazón desde este día en adelante, desde el día veinticuatro del mes noveno, desde el día en que fueron echados los cimientos del templo de Yahvé; pongan su corazón en ello:",
+    "translation_notes": "El marco reiterado de שִׂימוּ־נָא לְבַבְכֶם (śîmû-nāʾ ləḇaḇḵem) fija el 24 de kisleu (18 de diciembre de 520 a. C.) como hito fundacional. El perfecto Pual יֻסַּד (yussaḏ, de יסד, «fue cimentado») indica la ceremonia de refundación litúrgica del segundo templo."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 19,
+    "greek_text": "הַע֤וֹד הַזֶּ֨רַע֙ בַּמְּגוּרָ֔ה וְעַד־הַגֶּ֨פֶן וְהַתְּאֵנָ֧ה וְהָרִמּ֛וֹן וְעֵ֥ץ הַזַּ֖יִת לֹ֣א נָשָׂ֑א מִן־הַיּ֥וֹם הַזֶּ֖ה אֲבָרֵֽךְ׃",
+    "translation": "¿Acaso está aún la semilla en el granero? Ni siquiera la vid, la higuera, el granado ni el olivo han dado fruto aún; pero desde este día los bendeciré».",
+    "translation_notes": "La interrogativa הַעוֹד הַזֶּרַע בַּמְּגוּרָה (haʿôḏ hazzeraʿ bamməḡûrāh) recuerda que en diciembre de 520 a. C. el grano ya estaba sembrado y los árboles aún no brotaban. Sin embargo, el imperfecto Piel אֲבָרֵךְ (ʾăḇārēḵ, de ברך, «bendeciré») promete fertilidad inmediata desde ese mismo día."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 20,
+    "greek_text": "וַיְהִ֨י דְבַר־יְהוָ֤ה ׀ שֵׁנִית֙ אֶל־חַגַּ֔י בְּעֶשְׂרִ֧ים וְאַרְבָּעָ֛ה לַחֹ֖דֶשׁ לֵאמֹֽר׃",
+    "translation": "Y vino la palabra de Yahvé por segunda vez a Hageo el veinticuatro del mes, diciendo:",
+    "translation_notes": "El adverbio ordinal שֵׁנִית (šēnîṯ, «por segunda vez») señala un segundo oráculo recibido en la misma jornada del 24 de kisleu del año 2 de Darío I (18 de diciembre de 520 a. C.). Mientras el discurso anterior se dirigía a toda la comunidad, este se reserva para su líder davídico."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 21,
+    "greek_text": "אֱמֹ֕ר אֶל־זְרֻבָּבֶ֥ל פַּֽחַת־יְהוּדָ֖ה לֵאמֹ֑ר אֲנִ֣י מַרְעִ֔ישׁ אֶת־הַשָּׁמַ֖יִם וְאֶת־הָאָֽרֶץ׃",
+    "translation": "«Habla a Zorobabel, gobernador de Judá, diciendo: “Yo haré estremecer los cielos y la tierra,",
+    "translation_notes": "El imperativo Qal אֱמֹר (ʾĕmōr) se dirige exclusivamente a זְרֻבָּבֶל פַּחַת־יְהוּדָה (Zərubbāḇel paḥaṯ-Yəhûḏāh). El participio Hiphil מַרְעִישׁ (marʿîš, de רעשׁ) retoma el motivo teofánico del v. 6 para anunciar un vuelco político en el escenario imperial de Darío I."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 22,
+    "greek_text": "וְהָֽפַכְתִּי֙ כִּסֵּ֣א מַמְלָכ֔וֹת וְהִ֨שְׁמַדְתִּ֔י חֹ֖זֶק מַמְלְכ֣וֹת הַגּוֹיִ֑ם וְהָפַכְתִּ֤י מֶרְכָּבָה֙ וְרֹ֣כְבֶ֔יהָ וְיָרְד֤וּ סוּסִים֙ וְרֹ֣כְבֵיהֶ֔ם אִ֖ישׁ בְּחֶ֥רֶב אָחִֽיו׃",
+    "translation": "trastornaré el trono de los reinos y destruiré la fuerza de los reinos de las naciones; trastornaré los carros y a quienes los montan, y caerán caballos y sus jinetes, cada uno por la espada de su hermano.",
+    "translation_notes": "Cadena de weqatal en Qal (וְהָפַכְתִּי wəhāp̄aḵtî, «trastornaré»; וְיָרְדוּ wəyārəḏû, «caerán») y Hiphil (וְהִשְׁמַדְתִּי wəhišmaḏtî, «destruiré»). La imagen de carros, caballos y autodestrucción fraterna (אִישׁ בְּחֶרֶב אָחִיו) evoca el lenguaje de la guerra santa contra los imperios."
+  },
+  {
+    "book": "HAG",
+    "chapter": 2,
+    "verse": 23,
+    "greek_text": "בַּיּ֣וֹם הַה֣וּא נְאֻם־יְהוָ֣ה צְבָא֡וֹת אֶ֠קָּחֲךָ זְרֻבָּבֶ֨ל בֶּן־שְׁאַלְתִּיאֵ֤ל עַבְדִּי֙ נְאֻם־יְהוָ֔ה וְשַׂמְתִּ֖יךָ כַּֽחוֹתָ֑ם כִּֽי־בְךָ֣ בָחַ֔רְתִּי נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃",
+    "translation": "En aquel día —declara Yahvé de los ejércitos—, te tomaré a ti, Zorobabel, hijo de Sealtiel, siervo mío —declara Yahvé—, y te pondré como anillo de sellar, porque a ti te he elegido, declara Yahvé de los ejércitos”».",
+    "translation_notes": "Triple fórmula נְאֻם־יְהוָה (nəʾum-Yhwh) sella el oráculo escatológico de 520 a. C. Con los verbos Qal אֶקָּחֲךָ (ʾeqqāḥăḵā, de לקח), וְשַׂמְתִּיךָ (wəśamtîḵā, de שׂים) y בָחַרְתִּי (ḇāḥartî, de בחר), Yahvé rehabilita a Zorobabel como חוֹתָם (ḥôṯām, «anillo de sellar»), revirtiendo la maldición sobre Joaquín en Jr 22:24."
+  }
+]
